@@ -21,7 +21,8 @@ Atualmente, o {{ site.title }} não utiliza cookies nem outras tecnologias de ra
 para coletar informações sobre você. No entanto, observe que o seguinte:
 
 - **DISQUS**: O {{ site.title }} utiliza o serviço de fórum "DISQUS" para permitir interações
-e discussões entre os usuários. O "DISQUS" pode usar cookies e tecnologias de rastreamento para
+e discussões entre os usuários. Os comentários só são carregados quando você clica em
+"Ver comentários"; antes disso, nenhum dado é enviado ao "DISQUS". Depois do clique, o "DISQUS" pode usar cookies e tecnologias de rastreamento para
 melhorar a funcionalidade do fórum e personalizar a experiência do usuário. Recomendamos que
 você consulte a [política de privacidade](https://help.disqus.com/en/articles/1717155-use-of-cookies)
 do "DISQUS" para entender como eles tratam os dados dos usuários.

@@ -1,14 +1,35 @@
+<!-- Disqus is only contacted after the reader clicks the button -->
 <section class="disqus">
-  <div id="disqus_thread"></div>
-  <script type="text/javascript">
-    var disqus_shortname = '{{site.disqus}}';
-    var disqus_developer = 0;
-    (function() {
-      var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
-      dsq.src = window.location.protocol + '//' + disqus_shortname + '.disqus.com/embed.js';
-      (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
+  <h2 class="h4">Comentários</h2>
+  <div id="disqus_thread">
+    <div id="comments-consent" hidden>
+      <p>Os comentários usam o Disqus, um serviço externo que pode usar cookies e rastrear sua navegação. Ele só é carregado se você clicar no botão. <a class="comments-policy" href="{{ site.baseurl }}/politica-de-privacidade/">Política de privacidade</a></p>
+      <button type="button" class="btn btn-dark" id="load-comments">Ver comentários</button>
+    </div>
+    <noscript>Ative o JavaScript para ver os comentários.</noscript>
+  </div>
+  <p id="comments-status" role="status"></p>
+  <script>
+    (function () {
+      var button = document.getElementById('load-comments');
+      var status = document.getElementById('comments-status');
+      document.getElementById('comments-consent').hidden = false;
+      button.addEventListener('click', function () {
+        button.disabled = true;
+        status.textContent = 'Carregando comentários…';
+        var script = document.createElement('script');
+        script.src = 'https://{{ site.disqus }}.disqus.com/embed.js';
+        script.setAttribute('data-timestamp', String(Date.now()));
+        script.onload = function () {
+          status.textContent = '';
+        };
+        script.onerror = function () {
+          script.remove();
+          button.disabled = false;
+          status.textContent = 'Não foi possível carregar os comentários. Verifique sua conexão ou o bloqueador de anúncios e tente de novo.';
+        };
+        document.head.appendChild(script);
+      });
     })();
   </script>
-  <noscript>Please enable JavaScript to view the <a href="http://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
-  <a href="http://disqus.com" class="dsq-brlink">comments powered by <span class="logo-disqus">Disqus</span></a>
 </section>

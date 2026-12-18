@@ -312,3 +312,13 @@ a:focus-visible,
     scroll-behavior: auto;
   }
 }
+
+/* Comments */
+
+.comments-policy {
+  text-decoration: underline;
+}
+
+#comments-status {
+  margin-top: 12px;
+}
