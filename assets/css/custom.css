@@ -328,10 +328,6 @@ a:focus-visible,
 
 .share-whatsapp,
 .share-whatsapp:hover {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 16px;
   color: #fff;
   background: #0b6b4f;
 }
@@ -380,4 +376,34 @@ a:focus-visible,
   .related-post strong {
     margin-top: 0;
   }
+}
+
+/* Cite and share */
+
+.post-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.post-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.citation-box {
+  margin-top: 16px;
+  padding: 20px;
+  border-radius: 8px;
+  background: #e6f5fe;
+}
+
+.citation-box p {
+  overflow-wrap: anywhere;
+}
+
+#copy-status {
+  display: inline-block;
+  margin: 8px 0 0 8px;
 }
