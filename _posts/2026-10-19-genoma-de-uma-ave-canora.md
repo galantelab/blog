@@ -39,7 +39,7 @@ caminho.
 ## Por que o diamante-mandarim?
 
 <figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/21-2.png" alt="Fig2">
+  <img src="{{ site.baseurl }}/assets/images/21-2.jpg" alt="Fig2">
 </figure>
 
 Se você nunca ouviu falar dele, o **diamante-mandarim** é aquele passarinho
@@ -80,7 +80,7 @@ direta do francês “diamant mandarin”, usado havia muito tempo pelos ornitó
 para essa espécie.
 
 <figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/21-3.png" alt="Fig3">
+  <img src="{{ site.baseurl }}/assets/images/21-3.jpg" alt="Fig3">
 </figure>
 
 ## O Vertebrate Genomes Project (VGP)

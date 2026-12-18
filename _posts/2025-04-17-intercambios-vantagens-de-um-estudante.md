@@ -90,7 +90,7 @@ fácil, a passeio, qualquer um faria, não é mesmo? Mas você não é qualquer
 um e essa não seria a viagem da sua vida!
 
 <figure id="fig2" style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/12-2.png" alt="Fig2">
+  <img src="{{ site.baseurl }}/assets/images/12-2.jpg" alt="Fig2">
   <figcaption>
     <b>Figura 2</b>: O sonho de estudar no exterior só depende de você!
   </figcaption>
@@ -274,7 +274,7 @@ com ele)! Essa experiência me mostrou claramente o **poder da convicção**;
 aprender</mark>.
 
 <figure id="fig3" style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/12-3.png" alt="Fig3">
+  <img src="{{ site.baseurl }}/assets/images/12-3.jpg" alt="Fig3">
   <figcaption>
     <b>Figura 3</b>: Um feliz estudante de graduação em seu local de estágio (arquivo pessoal).
   </figcaption>
