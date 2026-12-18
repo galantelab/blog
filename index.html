@@ -1,66 +1,112 @@
 ---
-title: Página inicial
+title: Bioinformática e genômica em linguagem acessível
+description: >-
+  Blog de divulgação científica do Galantelab: genoma, câncer, genes saltadores
+  e bioinformática explicados em português por quem faz a pesquisa.
 layout: default
-background: '/img/bg-index.jpg'
 ---
 
-<!-- Home Intro
+{% comment %}
+  Destaque: o post mais recente com "featured: true"; se não houver, o mais recente.
+{% endcomment %}
+{% assign destaque = site.posts | where: "featured", true | first %}
+{% unless destaque %}{% assign destaque = site.posts.first %}{% endunless %}
+
+{% if paginator.page == 1 %}
+<!-- Intro + featured post
 ================================================== -->
-{% if page.url == "/" %}
-<div class="rounded mb-5 hero py-5 text-center text-md-left">
-  <div class="container-xxl bd-gutter">
-    <div class="row flex-lg-row-reverse align-items-center justify-content-between">
-      <div class="col-6 mx-auto col-lg-5 mx-lg-0">
-        <img src="{{site.baseurl}}/assets/images/intro.png" class="img-fluid my-3 mx-auto" alt="Galantelab" width="450" height="340">
-      </div>
-      <div class="col-lg-7">
-        <h1 class="font-weight-bold serif-font">Traduzindo o Código da Vida para uma linguagem acessível</h1>
-        <p class="lead font-weight-normal mb-4">Bem-vindo ao nosso espaço dedicado à divulgação científica através da lente fascinante da bioinformática!</p>
-        <a href="{{site.baseurl}}/quem-somos" class="btn btn-dark text-white px-5 btn-lg">Saiba mais</a>
-      </div>
-    </div>
+<section class="hero home-hero rounded">
+  <div class="home-hero-text">
+    <h1 class="serif-font">Traduzindo o Código da Vida para uma linguagem acessível</h1>
+    <p>Genoma, câncer e bioinformática explicados por quem faz a pesquisa.</p>
+    <p class="home-hero-links">
+      <a href="#comece" class="btn btn-dark text-white">Comece por aqui</a>
+      <a href="#artigos" class="home-link">Ver todos os artigos</a>
+    </p>
   </div>
-</div>
+  <a class="home-featured" href="{{ destaque.url | relative_url }}">
+    {% if destaque.image %}
+    <img src="{{ site.baseurl }}/{{ destaque.image }}" alt="" width="730" height="383">
+    {% endif %}
+    <span class="home-featured-text">
+      <span class="post-meta">{% if destaque.featured %}Em destaque{% else %}Artigo mais recente{% endif %} · {% include /functions/reading_time.html content=destaque.content %}</span>
+      <strong class="serif-font">{{ destaque.title }}</strong>
+    </span>
+  </a>
+</section>
+
+<!-- Where to start
+================================================== -->
+<section class="home-section" id="comece">
+  <h2 class="serif-font">Novo por aqui? Comece por estas perguntas</h2>
+  <div class="row">
+    {% for item in site.data.inicio.comece %}
+    {% assign post = site.posts | where: "slug", item.slug | first %}
+    {% if post %}
+    <div class="col-md-4">
+      <a class="home-start" href="{{ post.url | relative_url }}">
+        <strong class="serif-font">{{ item.pergunta }}</strong>
+        <span class="post-meta">{% include /functions/reading_time.html content=post.content %}</span>
+      </a>
+    </div>
+    {% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+<!-- Topics
+================================================== -->
+<section class="home-section">
+  <h2 class="serif-font">Explore por tema</h2>
+  <ul class="home-topics">
+    {% for tema in site.data.inicio.temas %}
+    {% if site.categories[tema] %}
+    <li><a href="{{ site.baseurl }}/categorias/#{{ tema | slugify }}">{{ tema }} <span>{{ site.categories[tema].size }}</span></a></li>
+    {% endif %}
+    {% endfor %}
+    <li><a class="home-topics-all" href="{{ site.baseurl }}/categorias/">Todos os temas</a></li>
+  </ul>
+</section>
 {% endif %}
 
-<!-- Featured
+<!-- Posts
 ================================================== -->
-<section class="row">
-  {% for post in site.posts %}
-      {% if post.featured == true %}
-          <div class="col-md-4 mb-5">
-          {% include postbox.html %}
-          </div>
-      {% endif %}
-  {% endfor %}
+<section class="home-section" id="artigos">
+  {% if paginator.page == 1 %}
+  <h2 class="serif-font">Mais artigos</h2>
+  {% else %}
+  <h1 class="h2 serif-font">Artigos, página {{ paginator.page }}</h1>
+  {% endif %}
+  <div class="row">
+    {% for post in paginator.posts %}
+    {% unless post.url == destaque.url %}
+    <div class="col-md-6 col-lg-4 mb-5">
+      {% include postbox.html %}
+    </div>
+    {% endunless %}
+    {% endfor %}
   </div>
+  {% if paginator.total_pages > 1 %}
+  <div class="bottompagination">
+    <span class="navigation">
+      {% include pagination.html %}
+    </span>
+  </div>
+  {% endif %}
 </section>
 
-<!-- Posts List with Sidebar (except featured)
+{% if paginator.page == 1 %}
+<!-- About
 ================================================== -->
-<section class="row">
-  <!-- Remove sidebar: Increase col-sm-8 to col-sm-12 -->
-  <div class="col-sm-12">
-    <div class="row">
-      {% for post in paginator.posts %}
-      {% unless post.featured == true %}
-      <div class="col-md-6 mb-5">
-        {% include postbox.html %}
-      </div>
-      {% endunless %}
-      {% endfor %}
-    </div>
-    <!-- Pagination -->
-    <div class="bottompagination">
-      <span class="navigation" role="navigation">
-          {% include pagination.html %}
-      </span>
-    </div>
+<section class="home-about rounded">
+  <img src="{{ site.baseurl }}/assets/images/intro.png" alt="Logotipo do Galantes Lab" width="584" height="590" loading="lazy">
+  <div>
+    <h2 class="serif-font">Quem escreve</h2>
+    <p>Somos um grupo de bioinformática fundado em 2011 e hoje sediado no Instituto de Ensino e Pesquisa do Hospital Sírio-Libanês. Estudamos genomas, câncer e elementos móveis do DNA, e contamos aqui o que descobrimos.</p>
+    <p class="home-hero-links">
+      <a class="home-link" href="{{ site.baseurl }}/quem-somos/">Conheça o grupo</a>
+      <a class="home-link" href="{{ site.baseurl }}/fale-conosco/">Mande sua pergunta</a>
+    </p>
   </div>
-  <!-- Remove sidebar -->
-  {% comment %}
-  <div class="col-sm-4">
-    {% include sidebar.html %}
-  </div>
-  {% endcomment %}
 </section>
+{% endif %}

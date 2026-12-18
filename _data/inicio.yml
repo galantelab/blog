@@ -1,0 +1,24 @@
+# Conteúdo da página inicial
+
+# "Comece por aqui": artigos introdutórios.
+# slug = nome do arquivo em _posts, sem a data e sem ".md"
+comece:
+
+- pergunta: "O que a bioinformática faz?"
+  slug: "a-importancia-da-bioinformatica-e-biologia-computacional-nas-ciencias-biologicas"
+
+- pergunta: "O que aprendemos ao ler o genoma humano?"
+  slug: "a-odisseia-do-projeto-genoma-humano"
+
+- pergunta: "O que são os genes saltadores?"
+  slug: "o-que-sao-os-genes-saltadores"
+
+# "Explore por tema": precisa ser idêntico à categoria usada nos posts
+temas:
+- "Câncer"
+- "DNA"
+- "Elementos Transponíveis"
+- "Retrocópia"
+- "Genética"
+- "Bioinformática"
+- "Carreira"

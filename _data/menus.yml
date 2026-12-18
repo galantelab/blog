@@ -9,6 +9,9 @@ topmenu:
 - title: Página inicial
   url: ""
 
+- title: Temas
+  url: "categorias/"
+
 - title: Quem somos
   url: "quem-somos/"
 
