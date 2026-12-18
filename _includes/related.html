@@ -1,0 +1,38 @@
+{% comment %}
+  "Leia também": os 3 artigos com mais categorias em comum. Se faltarem,
+  completa com os mais recentes. O anterior e o próximo já aparecem acima.
+{% endcomment %}
+{% assign related = "" | split: "" %}
+{% assign levels = "6,5,4,3,2,1,0" | split: "," %}
+{% for level in levels %}
+  {% assign wanted = level | plus: 0 %}
+  {% for post in site.posts %}
+    {% if related.size >= 3 %}{% break %}{% endif %}
+    {% if post.url == page.url or post.url == page.previous.url or post.url == page.next.url %}{% continue %}{% endif %}
+    {% assign shared = 0 %}
+    {% for category in post.categories %}
+      {% if page.categories contains category %}{% assign shared = shared | plus: 1 %}{% endif %}
+    {% endfor %}
+    {% if shared == wanted %}{% assign related = related | push: post %}{% endif %}
+  {% endfor %}
+{% endfor %}
+{% if related.size > 0 %}
+<section class="related">
+  <h2 class="h4">Leia também</h2>
+  <div class="row">
+    {% for post in related %}
+    <div class="col-md-4">
+      <a class="related-post" href="{{ post.url | relative_url }}">
+        {% if post.image %}
+        <img class="rounded" src="{{ site.baseurl }}/{{ post.image }}" alt="" width="730" height="383" loading="lazy">
+        {% endif %}
+        <span>
+          <strong class="serif-font">{{ post.title }}</strong>
+          <span class="post-meta">{% include /functions/reading_time.html content=post.content %}</span>
+        </span>
+      </a>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

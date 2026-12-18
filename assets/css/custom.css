@@ -323,3 +323,61 @@ a:focus-visible,
 #comments-status {
   margin-top: 12px;
 }
+
+/* Share and related posts */
+
+.share-whatsapp,
+.share-whatsapp:hover {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  color: #fff;
+  background: #0b6b4f;
+}
+
+.share-whatsapp:hover {
+  background: #084f3a;
+}
+
+.related {
+  margin-top: 3rem;
+}
+
+.related h2 {
+  margin-bottom: 16px;
+}
+
+.related-post {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.related-post strong {
+  display: block;
+  margin: 10px 0 4px;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.related-post .post-meta {
+  display: block;
+}
+
+.related-post:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+  .related-post {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 14px;
+    align-items: start;
+  }
+
+  .related-post strong {
+    margin-top: 0;
+  }
+}

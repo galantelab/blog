@@ -88,6 +88,8 @@ post_class: post-template
       </div>
     </div>
 
+    {% include share.html %}
+
     <!-- Prev/Next -->
     <div class="row PageNavigation mt-4 prevnextlinks d-flex justify-content-between">
       {% if page.previous.url %}
@@ -124,6 +126,8 @@ post_class: post-template
       </div>
     </div>
     {% endif %}
+
+    {% include related.html %}
 
     <!-- Begin Comments
     ================================================== -->
