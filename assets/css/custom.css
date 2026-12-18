@@ -303,7 +303,8 @@ a:focus-visible,
   }
 
   .home-about img {
-    width: 110px;
+    width: 130px;
+    justify-self: center;
   }
 }
 
