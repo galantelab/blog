@@ -1,0 +1,15 @@
+---
+layout: default
+title: Buscar
+description: Busque artigos do blog do Galantelab por assunto, autor ou palavra.
+permalink: /busca/
+---
+
+<div class="col-lg-8 mx-auto px-0">
+  <h1 class="serif-font">Buscar no blog</h1>
+  {% include busca.html %}
+  <noscript><p>A busca precisa de JavaScript. Você também pode navegar pelos <a class="home-link" href="{{ site.baseurl }}/categorias/">temas</a>.</p></noscript>
+  <p class="search-status" id="search-status" role="status"></p>
+  <ol class="search-results" id="search-results"></ol>
+  <p><a class="home-link" href="{{ site.baseurl }}/categorias/">Ver todos os temas</a></p>
+</div>

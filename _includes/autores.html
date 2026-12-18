@@ -1,0 +1,19 @@
+{% assign author_pages = site.pages | where: "layout", "autor" | sort: "title" %}
+<section class="home-section" id="autores">
+  <h2 class="serif-font">Quem escreve no blog</h2>
+  <ul class="author-list">
+    {% for item in author_pages %}
+    {% assign author = site.authors[item.autor] %}
+    {% assign posts = site.posts | where: "author", item.autor %}
+    <li>
+      <a href="{{ item.url | relative_url }}">
+        <img src="{{ site.baseurl }}/{{ author.avatar }}" alt="" width="64" height="64" loading="lazy">
+        <span>
+          <strong>{{ author.display_name }}</strong>
+          <span class="post-meta">{{ posts.size }} {% if posts.size == 1 %}artigo{% else %}artigos{% endif %}</span>
+        </span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

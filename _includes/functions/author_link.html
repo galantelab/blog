@@ -1,0 +1,8 @@
+{%- comment -%} Nome do autor, com link se ele tiver página em pages/autores {%- endcomment -%}
+{%- assign link_author = site.authors[include.id] -%}
+{%- assign link_page = site.pages | where: "autor", include.id | first -%}
+{%- if link_page and include.id -%}
+<a class="author-link" href="{{ link_page.url | relative_url }}">{{ link_author.display_name }}</a>
+{%- else -%}
+{{ link_author.display_name | default: site.author }}
+{%- endif -%}

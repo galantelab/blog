@@ -22,16 +22,12 @@ post_class: post-template
     <!-- End Featured Image -->
     <div class="mainheading">
       <!-- Post Categories -->
-      <div class="after-post-tags">
-        <ul class="tags">
-          {% assign sortedCategories = page.categories | sort %}
-          {% for category in sortedCategories %}
-          <li>
-            <a href="{{ site.baseurl }}/categorias#{{ category | slugify }}">{{ category }}</a>
-          </li>
-          {% endfor %}
-        </ul>
-      </div>
+      <ul class="home-topics post-topics" aria-label="Temas deste artigo">
+        {% assign sortedCategories = page.categories | sort %}
+        {% for category in sortedCategories %}
+        <li><a href="{{ site.baseurl }}/categorias/#{{ category | slugify }}">{{ category }}</a></li>
+        {% endfor %}
+      </ul>
       <!-- Post Title -->
       <h1 class="posttitle">{{ page.title }}</h1>
     </div>
@@ -87,7 +83,7 @@ post_class: post-template
         <img class="author-thumb" src="{{site.baseurl}}/{{author.avatar}}" alt="{{ author.display_name }}">
       </div>
       <div class="col-md-9 col-lg-10">
-        <p>{{ author.display_name }} <span class="author-description">{{ author.description }}</span></p>
+        <p>{% include /functions/author_link.html id=page.author %} <span class="author-description">{{ author.description }}</span></p>
       </div>
     </div>
     {% endif %}

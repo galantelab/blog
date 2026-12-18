@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{% comment %}
+  Página de autor. Para criar uma nova, copie um arquivo de pages/autores e troque
+  o id (o mesmo de "authors" em _config.yml), o nome e o endereço.
+{% endcomment %}
+{% assign author = site.authors[page.autor] %}
+{% assign posts = site.posts | where: "author", page.autor %}
+
+<header class="author-header rounded">
+  <img src="{{ site.baseurl }}/{{ author.avatar }}" alt="" width="160" height="160">
+  <div>
+    <h1 class="serif-font">{{ author.display_name }}</h1>
+    <p>{{ author.description }}</p>
+  </div>
+</header>
+
+{% if posts.size > 0 %}
+<section class="home-section">
+  <h2 class="serif-font">Artigos publicados</h2>
+  <div class="row">
+    {% for post in posts %}
+    <div class="col-md-6 col-lg-4 mb-5">
+      {% include postbox.html %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<p><a class="home-link" href="{{ site.baseurl }}/quem-somos/#autores">Conheça todos os autores</a></p>

@@ -39,7 +39,7 @@
           </a>
 
           <div class="d-flex align-items-center">
-            <span class="ml-3 text-muted small d-none d-md-inline">Siga-nos</span>
+            <span class="ml-3 text-muted small d-none d-md-inline d-lg-none d-xl-inline">Siga-nos</span>
 
             <a class="d-inline-block social-icon" target="_blank" rel="noopener" aria-label="Galantelab no Twitter" href="{{site.social.twitter}}">
               <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" fill="currentColor" class="bi bi-twitter" viewBox="0 0 16 16">
@@ -53,11 +53,18 @@
             </a>
           </div>
 
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Abrir menu">
-            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-three-dots-vertical" viewBox="0 0 16 16">
-              <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0zm0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0zm0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/>
-            </svg>
-          </button>
+          <div class="d-flex align-items-center d-lg-none">
+            <a class="header-search-icon" href="{{ site.baseurl }}/busca/" aria-label="Buscar no blog">
+              <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+              </svg>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Abrir menu">
+              <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-three-dots-vertical" viewBox="0 0 16 16">
+                <path d="M9.5 13a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0zm0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0zm0-5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/>
+              </svg>
+            </button>
+          </div>
 
           <div class="collapse navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav ml-auto font-weight-bold d-flex align-items-center">
@@ -67,9 +74,28 @@
               </li>
               {% endfor %}
             </ul>
+            <form class="header-search d-none d-lg-flex{% if page.url == "/busca/" %} invisible{% endif %}" role="search" action="{{ site.baseurl }}/busca/">
+              <label class="sr-only" for="busca-topo">Buscar no blog</label>
+              <input type="search" id="busca-topo" placeholder="Buscar" autocomplete="off">
+              <button type="submit" aria-label="Buscar">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+                </svg>
+              </button>
+            </form>
           </div>
         </div>
       </nav>
+      {% unless page.url == "/busca/" %}
+      <!-- Busca em telas pequenas: aberta pela lupa -->
+      <div class="search-panel d-lg-none" id="search-panel" hidden>
+        <form class="container search-panel-form" role="search" action="{{ site.baseurl }}/busca/">
+          <label class="sr-only" for="busca-painel">Buscar no blog</label>
+          <input class="form-control" type="search" id="busca-painel" placeholder="Ex.: câncer" autocomplete="off" enterkeyhint="search">
+          <button class="btn btn-dark" type="submit">Buscar</button>
+        </form>
+      </div>
+      {% endunless %}
     </div>
     <!--End menu-->
 
@@ -98,6 +124,7 @@
     <script src="{{ site.baseurl }}/assets/js/bootstrap.min.js"></script>
     <script src="{{ site.baseurl }}/assets/js/theme.js"></script>
     <script src="{{ site.baseurl }}/assets/js/date.js"></script>
+    <script src="{{ site.baseurl }}/assets/js/busca.js"></script>
 
   </body>
 </html>
