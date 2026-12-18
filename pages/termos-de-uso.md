@@ -2,7 +2,6 @@
 layout: page
 title: Termos de uso
 permalink: /termos-de-uso/
-comments: false
 ---
 
 Bem-vindo ao blog do {{ site.title }}!
@@ -23,32 +22,35 @@ Você pode reproduzir o conteúdo do blog, desde que respeite a licença
 Isso significa que você deve atribuir o devido crédito ao blog {{ site.title }} e ao autor original
 ao compartilhar ou reproduzir o conteúdo.
 
-### Fórum de Discussão
+### Perguntas dos Leitores
 
-O {{ site.title }} oferece um fórum de discussão para interação com outros usuários.
-Ao participar do fórum, você concorda em respeitar as diretrizes de conduta a seguir.
+Você pode enviar perguntas aos pesquisadores pelo formulário ao final de cada artigo. As perguntas
+são lidas pela equipe antes de qualquer publicação, e podemos selecionar quais serão respondidas
+e publicadas. O uso dos seus dados está descrito na
+[Política de privacidade]({{ site.baseurl }}/politica-de-privacidade/).
 
-**Respeito e Tolerância**: Não serão toleradas postagens ou comentários que sejam machistas,
-racistas, xenofóbicos, antissemitas, homofóbicos ou que violem os direitos humanos
+**Respeito e Tolerância**: Não serão publicadas mensagens que sejam machistas,
+racistas, xenofóbicas, antissemitas, homofóbicas ou que violem os direitos humanos
 e a dignidade de qualquer indivíduo ou grupo.
 
-**Opiniões Pessoais**: As opiniões expressas por usuários no fórum são de responsabilidade
-exclusiva dos autores e não refletem necessariamente as opiniões do {{ site.title }}.
+**Saúde**: Os artigos e as respostas têm caráter educativo e não substituem a consulta com um
+profissional de saúde.
 
 ### Responsabilidade e Limitações
 
 Todo o conteúdo do {{ site.title }} é fornecido apenas para fins informativos e educacionais.
 Não nos responsabilizamos por quaisquer decisões tomadas com base nas informações disponíveis neste site.
 
-O {{ site.title }} não se responsabiliza por quaisquer comentários, opiniões ou conteúdos gerados
-pelos usuários no fórum de discussão.
+O {{ site.title }} não se responsabiliza por opiniões expressas nas perguntas enviadas
+pelos leitores.
 
 ### Alterações nos Termos
 
-Reservamos o direito de atualizar ou modificar estes termos a qualquer momento, sem aviso prévio.
-É sua responsabilidade verificar periodicamente esta página para se manter informado sobre as alterações.
+Podemos atualizar estes termos quando o blog mudar. A data abaixo indica a última atualização.
+
+Última atualização: 18 de dezembro de 2026.
 
 ### Contato
 
 Se tiver alguma dúvida ou preocupação sobre estes termos e condições, entre em contato conosco através
-da página [{{ site.url }}{{ site.baseurl }}/fale-conosco]({{ site.baseurl }}/fale-conosco).
+da página [Fale conosco]({{ site.baseurl }}/fale-conosco/).

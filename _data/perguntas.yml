@@ -1,0 +1,16 @@
+# Perguntas dos leitores publicadas nos artigos.
+#
+# Publique somente se o e-mail recebido trouxer "publicar: sim".
+# Nunca inclua o e-mail do leitor aqui: o repositório guarda o histórico.
+#
+# A chave é o nome do arquivo em _posts, sem a data e sem ".md".
+# "autor" é o identificador usado em _config.yml (authors).
+#
+# Exemplo (remova os "#" para usar):
+#
+# o-que-sao-os-genes-saltadores:
+#   - nome: "Maria"
+#     pergunta: "Todos os seres vivos têm genes saltadores?"
+#     autor: dmombach
+#     resposta: >
+#       Escreva a resposta aqui. Pode ter mais de uma linha.

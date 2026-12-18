@@ -1,0 +1,54 @@
+<!-- Reader questions: published ones come from _data/perguntas.yml -->
+<section class="questions" id="perguntas">
+  {% assign questions = site.data.perguntas[page.slug] %}
+  {% if questions %}
+  <h2 class="h4">Perguntas dos leitores</h2>
+  {% for item in questions %}
+  {% assign expert = site.authors[item.autor] %}
+  <div class="question">
+    <p class="question-text">{{ item.pergunta | escape }}</p>
+    <p class="post-meta">{{ item.nome | escape }}</p>
+    <div class="question-answer">{{ item.resposta | markdownify }}</div>
+    <p class="post-meta">Resposta de {{ expert.display_name | default: site.title }}</p>
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  <h2 class="h4">Pergunte aos pesquisadores</h2>
+  <p>Ficou com alguma dúvida sobre este artigo? Escreva para nós. As melhores perguntas podem ser publicadas aqui, com a resposta.</p>
+  <button class="btn btn-dark question-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#question-form" aria-expanded="false" aria-controls="question-form">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+      <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/>
+      <path d="M5.255 5.786a.237.237 0 0 0 .241.247h.825c.138 0 .248-.113.266-.25.09-.656.54-1.134 1.342-1.134.686 0 1.314.343 1.314 1.168 0 .635-.374.927-.965 1.371-.673.489-1.206 1.06-1.168 1.987l.003.217a.25.25 0 0 0 .25.246h.811a.25.25 0 0 0 .25-.25v-.105c0-.718.273-.927 1.01-1.486.609-.463 1.244-.977 1.244-2.056 0-1.511-1.276-2.241-2.673-2.241-1.267 0-2.655.59-2.75 2.286zm1.557 5.763c0 .533.425.927 1.01.927.609 0 1.028-.394 1.028-.927 0-.552-.42-.94-1.029-.94-.584 0-1.009.388-1.009.94z"/>
+    </svg>
+    Fazer uma pergunta
+  </button>
+  <div id="question-form" class="collapse">
+    <form class="question-form" action="https://formspree.io/f/{{ site.formspree }}" method="POST">
+      <input type="hidden" name="_language" value="{{ site.lang }}">
+      <input type="hidden" name="_subject" value="Pergunta no blog: {{ page.title | escape }}">
+      <input type="hidden" name="artigo" value="{{ page.url | absolute_url }}">
+      <input class="question-trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form-group">
+        <label for="question-message">Sua pergunta</label>
+        <textarea class="form-control" id="question-message" name="message" rows="4" required></textarea>
+      </div>
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label for="question-name">Nome</label>
+          <input class="form-control" id="question-name" type="text" name="name" autocomplete="name" required>
+        </div>
+        <div class="form-group col-md-6">
+          <label for="question-email">E-mail (opcional, para receber a resposta)</label>
+          <input class="form-control" id="question-email" type="email" name="email" autocomplete="email">
+        </div>
+      </div>
+      <label class="question-consent">
+        <input type="checkbox" name="publicar" value="sim">
+        <span>Autorizo a publicação da minha pergunta e do meu nome neste artigo. O e-mail nunca é publicado.</span>
+      </label>
+      <button class="btn btn-dark" type="submit">Enviar pergunta</button>
+      <p class="post-meta mt-3">O envio é feito pelo Formspree, um serviço externo. <a href="{{ site.baseurl }}/politica-de-privacidade/">Política de privacidade</a></p>
+    </form>
+  </div>
+</section>

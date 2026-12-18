@@ -2,66 +2,64 @@
 layout: page
 title: Política de privacidade
 permalink: /politica-de-privacidade/
-comments: false
 ---
 
-Bem-vindo à Política de privacidade do {{ site.title }}. Nesta página, explicamos como coletamos,
-usamos e protegemos as informações pessoais dos usuários deste site. Ao usar este site, você
-concorda com os termos desta política.
+Esta página explica quais informações pessoais o blog do {{ site.title }} recebe, para que
+são usadas e como você pode pedir a correção ou a exclusão delas.
 
-### Coleta de Informações
+### Em Resumo
 
-O {{ site.title }} coleta informações pessoais de forma limitada e somente quando necessário
-para melhorar sua experiência de uso e interação com nosso conteúdo. Não coletamos informações
-sensíveis sem o seu consentimento explícito.
+- Você pode ler todo o blog sem se identificar.
+- Não usamos cookies, anúncios nem ferramentas de análise de audiência.
+- Só recebemos seu nome, seu e-mail e sua mensagem se você os enviar por um formulário.
+- Seu e-mail nunca é publicado.
 
-### Cookies e Tecnologias de Rastreamento
+### Informações que Você Envia
 
-Atualmente, o {{ site.title }} não utiliza cookies nem outras tecnologias de rastreamento
-para coletar informações sobre você. No entanto, observe que o seguinte:
+O blog tem dois formulários: o da página [Fale conosco]({{ site.baseurl }}/fale-conosco/) e o de
+perguntas, ao final de cada artigo. Por eles, recebemos o nome, a mensagem e o e-mail informados.
+No formulário de perguntas, o e-mail é opcional e recebemos também o título e o endereço do artigo.
 
-- **DISQUS**: O {{ site.title }} utiliza o serviço de fórum "DISQUS" para permitir interações
-e discussões entre os usuários. Os comentários só são carregados quando você clica em
-"Ver comentários"; antes disso, nenhum dado é enviado ao "DISQUS". Depois do clique, o "DISQUS" pode usar cookies e tecnologias de rastreamento para
-melhorar a funcionalidade do fórum e personalizar a experiência do usuário. Recomendamos que
-você consulte a [política de privacidade](https://help.disqus.com/en/articles/1717155-use-of-cookies)
-do "DISQUS" para entender como eles tratam os dados dos usuários.
-- **Formspree**: O {{ site.title }} utiliza o serviço externo de formulários "Formspree"
-para coletar informações enviadas através de formulários de contato. O "Formspree" pode coletar
-informações como nome, endereço de e-mail e conteúdo da mensagem para fins de comunicação e resposta.
-Consulte a [política de privacidade](https://formspree.io/legal/privacy-policy/) do "Formspree" para
-obter informações detalhadas sobre como eles processam e protegem os dados dos usuários.
+Usamos essas informações apenas para:
 
-### Uso de Informações
+- Ler e responder a sua mensagem;
+- Publicar a sua pergunta no artigo, com a resposta, se você autorizar.
 
-As informações pessoais que podem ser coletadas pelo {{ site.title }} são usadas apenas para
-os seguintes fins:
+Por favor, não envie informações sensíveis, como exames, diagnósticos ou outros dados de saúde,
+seus ou de outras pessoas.
 
-- Melhorar a experiência do usuário no site;
-- Responder a perguntas, comentários ou consultas enviadas por você;
-- Manter um ambiente seguro e livre de conteúdo inadequado no fórum de discussão.
+### Publicação de Perguntas
 
-### Compartilhamento de Informações
+Só publicamos a sua pergunta, com o nome que você informou, se você marcar a autorização no
+formulário. Você pode pedir a remoção a qualquer momento. Nesse caso, retiramos a pergunta da
+página, mas cópias podem continuar no histórico de versões do blog ou em outros sites.
 
-O {{ site.title }} não compartilha suas informações pessoais com terceiros, exceto quando
-necessário para cumprir obrigações legais ou quando expressamente autorizado por você.
+### Serviços Externos
 
-### Links para Sites Externos
+O {{ site.title }} não vende suas informações pessoais. Para funcionar, o blog depende de dois
+serviços externos, que seguem suas próprias políticas de privacidade:
 
-O {{ site.title }} pode conter links para sites externos ou serviços de terceiros.
-Esta política de privacidade se aplica apenas a este site. Ao acessar sites externos,
-recomendamos que você consulte suas políticas de privacidade individuais para entender
-como eles coletam e tratam suas informações.
+- **GitHub Pages**: hospeda o blog. O GitHub registra o endereço IP dos visitantes por motivos de
+segurança. Consulte a [declaração de privacidade do GitHub](https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement).
+- **Formspree**: recebe as mensagens enviadas pelos formulários e as encaminha para nós. Ele só é
+usado quando você envia uma mensagem, e trata os dados nos Estados Unidos e em outros países onde
+atua. Consulte a [política de privacidade do Formspree](https://formspree.io/legal/privacy-policy/).
+
+Também podemos fornecer informações quando isso for necessário para cumprir obrigações legais.
+
+### Links para Outros Sites
+
+O blog contém links para outros sites, incluindo o botão de compartilhamento no WhatsApp. Esses
+sites só são acessados quando você clica, e esta política não se aplica a eles.
 
 ### Seus Direitos
 
-Você tem o direito de acessar, corrigir ou excluir quaisquer informações pessoais que
-tenhamos coletado sobre você. Se desejar exercer esses direitos ou tiver alguma dúvida
-sobre nossas práticas de privacidade, entre em contato conosco através da página
-[{{ site.url }}{{ site.baseurl }}/fale-conosco]({{ site.baseurl }}/fale-conosco).
+A Lei Geral de Proteção de Dados (LGPD) garante a você o direito de acessar, corrigir ou excluir
+as informações pessoais que temos sobre você, e de retirar uma autorização. Para isso, escreva
+para nós pela página [Fale conosco]({{ site.baseurl }}/fale-conosco/).
 
 ### Alterações nesta Política
 
-Reservamos o direito de atualizar ou modificar esta Política de privacidade a qualquer momento,
-sem aviso prévio. Recomendamos que você verifique esta página periodicamente para se manter
-informado sobre as mudanças.
+Podemos atualizar esta política quando o blog mudar. A data abaixo indica a última atualização.
+
+Última atualização: 18 de dezembro de 2026.

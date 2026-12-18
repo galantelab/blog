@@ -314,16 +314,6 @@ a:focus-visible,
   }
 }
 
-/* Comments */
-
-.comments-policy {
-  text-decoration: underline;
-}
-
-#comments-status {
-  margin-top: 12px;
-}
-
 /* Share and related posts */
 
 .share-whatsapp,
@@ -386,7 +376,8 @@ a:focus-visible,
   gap: 12px;
 }
 
-.post-actions .btn {
+.post-actions .btn,
+.question-toggle {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -406,4 +397,69 @@ a:focus-visible,
 #copy-status {
   display: inline-block;
   margin: 8px 0 0 8px;
+}
+
+/* Reader questions */
+
+.questions {
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.question {
+  margin-bottom: 24px;
+  padding: 20px;
+  border-radius: 8px;
+  background: #e6f5fe;
+}
+
+.question-text {
+  margin-bottom: 4px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.question-answer {
+  margin: 14px 0 6px;
+}
+
+.question-answer p:last-child {
+  margin-bottom: 0;
+}
+
+.question-form {
+  padding-top: 24px;
+}
+
+.question-form label {
+  margin-bottom: 4px;
+}
+
+.question-form .form-control {
+  border-color: #8a949e;
+  border-radius: 4px;
+}
+
+.question-form .question-consent {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: 16px 0;
+  line-height: 1.5;
+}
+
+.question-consent input {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-top: 4px;
+}
+
+.question-form a {
+  text-decoration: underline;
+}
+
+.question-trap {
+  display: none;
 }

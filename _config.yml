@@ -9,7 +9,6 @@ url: "https://galantelab.github.io"
 logo: assets/images/logo.png
 favicon: assets/images/favicon.ico
 paginate: 30
-disqus: galantelab-blog
 formspree: xeqbgnlg
 feed_items: 10
 feed_update_period: daily
