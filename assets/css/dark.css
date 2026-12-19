@@ -1,0 +1,236 @@
+/*
+ * Tema escuro (rascunho). Só muda cores; o tema claro não é afetado.
+ * O atributo data-theme é definido no <head> e por assets/js/tema.js.
+ */
+:root[data-theme="dark"] {
+  --fundo: #0f1a2a;
+  --caixa: #1a2a40;
+  --destaque: #17405f;
+  --texto: #d7dfe8;
+  --titulo: #f1f5f9;
+  --suave: #a9b7c7;
+  --borda: #3a4e68;
+  --azul: #83ccf7;
+  --tinta: #10223a;
+  color-scheme: dark;
+}
+
+[data-theme="dark"] body,
+[data-theme="dark"] .navigation-wrap,
+[data-theme="dark"] .pagination {
+  color: var(--texto);
+  background: var(--fundo);
+}
+
+[data-theme="dark"] .start-header.scroll-on {
+  box-shadow: 0 1px 0 var(--borda);
+}
+
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4,
+[data-theme="dark"] h5,
+[data-theme="dark"] h6,
+[data-theme="dark"] .h2,
+[data-theme="dark"] .h4,
+[data-theme="dark"] .prevnextlinks .thepostlink {
+  color: var(--titulo);
+}
+
+[data-theme="dark"] .text-dark,
+[data-theme="dark"] a.text-dark:hover,
+[data-theme="dark"] a.text-dark:focus {
+  color: var(--titulo) !important;
+}
+
+[data-theme="dark"] .text-muted,
+[data-theme="dark"] a.text-muted:hover {
+  color: var(--suave) !important;
+}
+
+[data-theme="dark"] .post-meta,
+[data-theme="dark"] .post-top-meta .author-description,
+[data-theme="dark"] .home-topics span,
+[data-theme="dark"] blockquote {
+  color: var(--suave);
+}
+
+[data-theme="dark"] .article-post,
+[data-theme="dark"] .navbar-toggler,
+[data-theme="dark"] .header-search button {
+  color: var(--texto);
+}
+
+[data-theme="dark"] .border-bottom,
+[data-theme="dark"] .prevnextlinks,
+[data-theme="dark"] .prevnextlinks .rightborder,
+[data-theme="dark"] .author-thumb,
+[data-theme="dark"] .search-results li,
+[data-theme="dark"] blockquote,
+[data-theme="dark"] hr {
+  border-color: var(--borda) !important;
+}
+
+/* Caixas */
+
+[data-theme="dark"] .card {
+  background: none;
+}
+
+[data-theme="dark"] .home-start,
+[data-theme="dark"] .citation-box,
+[data-theme="dark"] .question,
+[data-theme="dark"] .author-header {
+  background: var(--caixa);
+}
+
+[data-theme="dark"] .home-hero,
+[data-theme="dark"] .home-about {
+  color: var(--titulo);
+  background: var(--destaque);
+}
+
+[data-theme="dark"] .home-featured {
+  color: var(--titulo);
+  background: var(--caixa);
+}
+
+[data-theme="dark"] .alert {
+  color: var(--texto);
+  border-color: var(--azul) !important;
+  background: var(--caixa);
+}
+
+/* Botões e temas */
+
+[data-theme="dark"] .btn-dark,
+[data-theme="dark"] .btn-dark:hover,
+[data-theme="dark"] .btn-dark:focus,
+[data-theme="dark"] .btn-dark:not(:disabled):not(.disabled):active {
+  color: var(--tinta) !important;
+  border-color: var(--azul);
+  background: var(--azul);
+}
+
+[data-theme="dark"] .btn-dark:hover {
+  border-color: #b3e0fb;
+  background: #b3e0fb;
+}
+
+[data-theme="dark"] .btn-outline-dark {
+  color: var(--titulo);
+  border-color: var(--suave);
+}
+
+[data-theme="dark"] .btn-outline-dark:hover,
+[data-theme="dark"] .home-topics a:not(.home-topics-all):hover,
+[data-theme="dark"] .home-topics a:not(.home-topics-all):hover span {
+  color: var(--tinta);
+  background: var(--azul);
+}
+
+[data-theme="dark"] .home-topics a:not(.home-topics-all) {
+  border-color: #6f86a3;
+}
+
+[data-theme="dark"] .badge-dark {
+  color: var(--titulo);
+  background: var(--caixa);
+}
+
+[data-theme="dark"] a:focus-visible,
+[data-theme="dark"] .btn:focus-visible {
+  outline-color: var(--azul);
+}
+
+/* Textos dos artigos */
+
+[data-theme="dark"] .article-post a:hover {
+  color: var(--tinta);
+}
+
+[data-theme="dark"] mark {
+  color: #fff3c4;
+  background: #57480f;
+}
+
+[data-theme="dark"] .search-results mark {
+  color: #fff;
+  background: #1f5f8b;
+}
+
+[data-theme="dark"] code {
+  color: #ffb3cf;
+}
+
+[data-theme="dark"] figcaption {
+  color: var(--suave);
+  opacity: 1;
+}
+
+[data-theme="dark"] .post-table table {
+  background-color: var(--caixa);
+}
+
+[data-theme="dark"] .post-table caption {
+  color: var(--suave);
+}
+
+[data-theme="dark"] .post-table th,
+[data-theme="dark"] .post-table td {
+  border-color: var(--borda);
+}
+
+[data-theme="dark"] .post-table th {
+  color: var(--titulo);
+  background-color: var(--destaque);
+}
+
+[data-theme="dark"] .post-table td:nth-child(3) {
+  color: #81c995;
+}
+
+[data-theme="dark"] .post-table td:nth-child(4) {
+  color: #ff9c94;
+}
+
+/* Gráficos e desenhos: moldura clara, para linhas e textos pretos aparecerem */
+[data-theme="dark"] .article-post img[src$=".png"] {
+  padding: 10px;
+  background: #fff;
+}
+
+/* Figuras e capas um pouco mais escuras, para o branco não ofuscar. O contraste vem
+   antes do brilho: na ordem inversa, ele clarearia o branco de novo. */
+[data-theme="dark"] .article-post img,
+[data-theme="dark"] .featured-image,
+[data-theme="dark"] .card img,
+[data-theme="dark"] .home-featured img,
+[data-theme="dark"] .related-post img,
+[data-theme="dark"] .thepostlink img {
+  filter: contrast(1.08) brightness(0.82);
+}
+
+[data-theme="dark"] footer a img {
+  filter: invert(1);
+}
+
+/* Formulários */
+
+[data-theme="dark"] .form-control,
+[data-theme="dark"] .form-control:focus,
+[data-theme="dark"] .header-search {
+  color: var(--titulo);
+  border-color: #6f86a3;
+  background: var(--caixa);
+}
+
+[data-theme="dark"] .header-search input {
+  color: var(--titulo);
+}
+
+[data-theme="dark"] ::placeholder {
+  color: var(--suave);
+  opacity: 1;
+}

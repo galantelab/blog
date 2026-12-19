@@ -750,3 +750,58 @@ a:focus-visible,
 .bibliography a {
   overflow-wrap: anywhere;
 }
+
+/* Botão de tema claro/escuro */
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 auto;
+  padding: 10px;
+  border: 0;
+  color: inherit;
+  font-weight: 700;
+  background: none;
+}
+
+.theme-toggle[hidden],
+.theme-sun,
+[data-theme="dark"] .theme-moon {
+  display: none;
+}
+
+[data-theme="dark"] .theme-sun {
+  display: block;
+}
+
+@media (min-width: 992px) {
+  .theme-toggle {
+    margin: 0 -10px 0 4px;
+  }
+
+  /* No computador, só o ícone aparece; o nome fica para leitores de tela */
+  .theme-toggle span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  .header-search {
+    width: 160px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .header-search {
+    width: 125px;
+  }
+
+  .navbar .nav-link {
+    padding-right: 10px !important;
+    padding-left: 10px !important;
+  }
+}
