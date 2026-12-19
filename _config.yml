@@ -24,6 +24,7 @@ ganalytics: ""
 scholar:
   style: associacao-brasileira-de-normas-tecnicas
   sort_by: author
+  bibliography_template: '{{reference}}{% if entry.doi %} DOI: <a href="https://doi.org/{{ entry.doi }}">{{ entry.doi }}</a>.{% endif %}'
 exclude:
   - Gemfile
   - Gemfile.lock
@@ -77,9 +78,9 @@ authors:
       projetos de pesquisa (como estes que apresentamos
       aqui)
   dmombach:
-    name: Daniela Mombach
-    display_name: Daniela Mombach
-    citation_name: Mombach, Daniela
+    name: Daniela Moreira Mombach
+    display_name: Daniela Moreira Mombach
+    citation_name: Mombach, Daniela Moreira
     orcid: https://orcid.org/0000-0002-9227-5583
     lattes: http://lattes.cnpq.br/8686541504655520
     scholar: https://scholar.google.com/citations?user=5ARahCQAAAAJ
@@ -100,9 +101,9 @@ authors:
       Pós-doutorando no Galantelab estudando a
       expressão de retroelementos no câncer
   ndalessandre:
-    name: Nathália D' Alessandre
-    display_name: Nathália D' Alessandre
-    citation_name: D' Alessandre, Nathália
+    name: Nathália Da Roz D'Alessandre
+    display_name: Nathália Da Roz D'Alessandre
+    citation_name: D'Alessandre, Nathália Da Roz
     orcid: https://orcid.org/0009-0001-7332-0182
     lattes: http://lattes.cnpq.br/4125672351303695
     scholar: https://scholar.google.com/citations?hl=pt-PT&user=oS5NMGoAAAAJ&view_op=list_works

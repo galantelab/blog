@@ -1,0 +1,55 @@
+---
+layout: null
+permalink: /feed.xml
+---
+{%- comment -%}
+  Feed do blog, usado por leitores de notícias e pelo Rogue Scholar (DOIs).
+  Substitui o do jekyll-feed para incluir todos os artigos, o nome completo e o
+  ORCID dos autores, a licença e as referências.
+{%- endcomment -%}
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="{{ site.lang }}">
+  <generator uri="https://jekyllrb.com/" version="{{ jekyll.version }}">Jekyll</generator>
+  <link href="{{ page.url | absolute_url }}" rel="self" type="application/atom+xml"/>
+  <link href="{{ '/' | absolute_url }}" rel="alternate" type="text/html" hreflang="{{ site.lang }}"/>
+  <link href="https://creativecommons.org/licenses/by/4.0/" rel="license"/>
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  <id>{{ page.url | absolute_url }}</id>
+  <title>{{ site.title | xml_escape }}</title>
+  <subtitle>{{ site.description | xml_escape }}</subtitle>
+  <icon>{{ site.favicon | absolute_url }}</icon>
+  <logo>{{ site.logo | absolute_url }}</logo>
+  <rights>https://creativecommons.org/licenses/by/4.0/</rights>
+  {%- assign src_abs = 'src="' | append: site.url | append: '/' -%}
+  {%- assign href_abs = 'href="' | append: site.url | append: '/' -%}
+  {%- for post in site.posts %}
+  {%- assign author = site.authors[post.author] -%}
+  {%- assign refs = "" -%}
+  {%- assign parts = post.output | split: "<!-- referencias -->" -%}
+  {%- if parts.size == 2 %}{% assign refs = parts[1] | split: "<!-- /referencias -->" | first %}{% endif %}
+  <entry>
+    <title>{{ post.title | strip_html | normalize_whitespace | xml_escape }}</title>
+    <link href="{{ post.url | absolute_url }}" rel="alternate" type="text/html"/>
+    <link href="https://creativecommons.org/licenses/by/4.0/" rel="license"/>
+    <id>{{ post.id | absolute_url | xml_escape }}</id>
+    <published>{{ post.date | date_to_xmlschema }}</published>
+    <updated>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</updated>
+    <author>
+      <name>{{ author.name | default: site.author | xml_escape }}</name>
+      {%- if author.orcid %}
+      <uri>{{ author.orcid }}</uri>
+      {%- endif %}
+    </author>
+    {%- for category in post.categories %}
+    <category term="{{ category | xml_escape }}"/>
+    {%- endfor %}
+    <rights>https://creativecommons.org/licenses/by/4.0/</rights>
+    <summary>{{ post.excerpt | strip_html | normalize_whitespace | xml_escape }}</summary>
+    {%- if post.image %}
+    <media:thumbnail url="{{ post.image | absolute_url }}"/>
+    <media:content medium="image" url="{{ post.image | absolute_url }}"/>
+    {%- endif %}
+    <content type="html" xml:base="{{ post.url | absolute_url }}">{{ post.content | append: refs | replace: 'src="/', src_abs | replace: 'href="/', href_abs | strip | xml_escape }}</content>
+  </entry>
+  {%- endfor %}
+</feed>

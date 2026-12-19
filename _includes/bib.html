@@ -3,6 +3,8 @@
 {% endcapture %}
 {% assign bib_trimmed = bib | strip_html | strip %}
 {% if bib_trimmed != "" %}
+  <!-- referencias -->
   <h2>Referências</h2>
   {{ bib | replace: "Tradução: Tradução: ", "Tradução: " }}
+  <!-- /referencias -->
 {% endif %}

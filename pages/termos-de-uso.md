@@ -14,13 +14,15 @@ Se você não concordar com esses termos, pedimos que não utilize este site.
 O {{ site.title }} é um blog de divulgação científica sem fins lucrativos, dedicado a fornecer
 informações educativas e de acesso livre.
 
-Você pode acessar, visualizar e compartilhar livremente o conteúdo do blog para fins pessoais,
-educacionais e não comerciais.
+Você pode acessar, visualizar e compartilhar livremente o conteúdo do blog.
 
 Você pode reproduzir o conteúdo do blog, desde que respeite a licença
 [Creative Commons Atribuição 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/deed.pt_BR).
 Isso significa que você deve atribuir o devido crédito ao blog {{ site.title }} e ao autor original
 ao compartilhar ou reproduzir o conteúdo.
+
+Imagens e figuras creditadas a outras pessoas ou instituições não estão incluídas nessa licença
+e seguem as condições definidas por seus autores.
 
 ### Perguntas dos Leitores
 
@@ -48,7 +50,7 @@ pelos leitores.
 
 Podemos atualizar estes termos quando o blog mudar. A data abaixo indica a última atualização.
 
-Última atualização: 18 de dezembro de 2026.
+Última atualização: 19 de dezembro de 2026.
 
 ### Contato
 
