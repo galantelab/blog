@@ -11,6 +11,7 @@ são usadas e como você pode pedir a correção ou a exclusão delas.
 
 - Você pode ler todo o blog sem se identificar.
 - Não usamos cookies, anúncios nem ferramentas de análise de audiência.
+- Se você escolher o tema claro ou escuro, essa preferência fica salva apenas no seu navegador.
 - Só recebemos seu nome, seu e-mail e sua mensagem se você os enviar por um formulário.
 - Seu e-mail nunca é publicado.
 
@@ -62,4 +63,4 @@ para nós pela página [Fale conosco]({{ site.baseurl }}/fale-conosco/).
 
 Podemos atualizar esta política quando o blog mudar. A data abaixo indica a última atualização.
 
-Última atualização: 18 de dezembro de 2026.
+Última atualização: 19 de dezembro de 2026.
