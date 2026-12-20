@@ -51,31 +51,6 @@ post_class: post-template
 
     {% include cite.html %}
 
-    <!-- Prev/Next -->
-    <div class="row PageNavigation mt-4 prevnextlinks d-flex justify-content-between">
-      {% if page.previous.url %}
-      <div class="col-md-6 rightborder pl-0">
-        <a class="thepostlink" href="{{ page.previous.url | absolute_url }}">
-          {% if page.previous.image %}
-          <img class="rounded pb-1" src="{{ site.baseurl }}/{{ page.previous.image }}" alt="{{ page.previous.title }}">
-          {% endif %}
-          &laquo; {{ page.previous.title }}
-        </a>
-      </div>
-      {% endif %}
-      {% if page.next.url %}
-      <div class="col-md-6 text-right pr-0">
-        <a class="thepostlink" href="{{page.next.url | absolute_url}}">
-          {% if page.next.image %}
-          <img class="rounded pb-1" src="{{ site.baseurl }}/{{ page.next.image }}" alt="{{ page.next.title }}">
-          {% endif %}
-          {{ page.next.title }} &raquo;
-        </a>
-      </div>
-      {% endif %}
-    </div>
-    <!-- End Prev/Next -->
-
     <!-- Author Box -->
     {% if page.author %}
     <div class="row post-top-meta">
@@ -91,6 +66,25 @@ post_class: post-template
     {% include related.html %}
 
     {% include perguntas.html %}
+
+    <!-- Prev/Next -->
+    {% if page.previous.url or page.next.url %}
+    <nav class="post-nav" aria-label="Artigo anterior e próximo">
+      {% if page.previous.url %}
+      <a class="post-nav-prev" rel="prev" href="{{ page.previous.url | relative_url }}">
+        <span class="post-meta"><span aria-hidden="true">&larr;</span> Artigo anterior</span>
+        <strong class="serif-font">{{ page.previous.title }}</strong>
+      </a>
+      {% endif %}
+      {% if page.next.url %}
+      <a class="post-nav-next" rel="next" href="{{ page.next.url | relative_url }}">
+        <span class="post-meta">Próximo artigo <span aria-hidden="true">&rarr;</span></span>
+        <strong class="serif-font">{{ page.next.title }}</strong>
+      </a>
+      {% endif %}
+    </nav>
+    {% endif %}
+    <!-- End Prev/Next -->
 
   </div>
   <!-- End Post -->

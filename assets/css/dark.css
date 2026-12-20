@@ -33,8 +33,7 @@
 [data-theme="dark"] h5,
 [data-theme="dark"] h6,
 [data-theme="dark"] .h2,
-[data-theme="dark"] .h4,
-[data-theme="dark"] .prevnextlinks .thepostlink {
+[data-theme="dark"] .h4 {
   color: var(--titulo);
 }
 
@@ -63,8 +62,6 @@
 }
 
 [data-theme="dark"] .border-bottom,
-[data-theme="dark"] .prevnextlinks,
-[data-theme="dark"] .prevnextlinks .rightborder,
 [data-theme="dark"] .author-thumb,
 [data-theme="dark"] .search-results li,
 [data-theme="dark"] blockquote,
@@ -79,6 +76,7 @@
 }
 
 [data-theme="dark"] .home-start,
+[data-theme="dark"] .post-nav a,
 [data-theme="dark"] .citation-box,
 [data-theme="dark"] .question,
 [data-theme="dark"] .author-header {
@@ -207,8 +205,7 @@
 [data-theme="dark"] .featured-image,
 [data-theme="dark"] .card img,
 [data-theme="dark"] .home-featured img,
-[data-theme="dark"] .related-post img,
-[data-theme="dark"] .thepostlink img {
+[data-theme="dark"] .related-post img {
   filter: contrast(1.08) brightness(0.82);
 }
 
