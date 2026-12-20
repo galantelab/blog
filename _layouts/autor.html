@@ -5,7 +5,7 @@ layout: default
   Página de autor. Para criar uma nova, copie um arquivo de pages/autores e troque
   o id (o mesmo de "authors" em _config.yml), o nome e o endereço.
 {% endcomment %}
-{% assign author = site.authors[page.autor] %}
+{% assign author = site.data.authors[page.autor] %}
 {% assign posts = site.posts | where: "author", page.autor %}
 
 <header class="author-header rounded">

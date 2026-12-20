@@ -3,7 +3,7 @@
   <h2 class="serif-font">Quem escreve no blog</h2>
   <ul class="author-list">
     {% for item in author_pages %}
-    {% assign author = site.authors[item.autor] %}
+    {% assign author = site.data.authors[item.autor] %}
     {% assign posts = site.posts | where: "author", item.autor %}
     <li>
       <a href="{{ item.url | relative_url }}">

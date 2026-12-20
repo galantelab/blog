@@ -23,7 +23,7 @@ permalink: /feed.xml
   {%- assign src_abs = 'src="' | append: site.url | append: '/' -%}
   {%- assign href_abs = 'href="' | append: site.url | append: '/' -%}
   {%- for post in site.posts %}
-  {%- assign author = site.authors[post.author] -%}
+  {%- assign author = site.data.authors[post.author] -%}
   {%- assign refs = "" -%}
   {%- assign parts = post.output | split: "<!-- referencias -->" -%}
   {%- if parts.size == 2 %}{% assign refs = parts[1] | split: "<!-- /referencias -->" | first %}{% endif %}

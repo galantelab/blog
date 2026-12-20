@@ -1,0 +1,20 @@
+{% comment %}
+  Dados para o Google Acadêmico (Google Scholar), lidos só nos artigos.
+  O autor vem de _data/authors.yml. Quando houver DOI, basta pôr "doi:" no artigo.
+{% endcomment %}
+{%- if page.layout == "post" -%}
+{%- assign scholar_author = site.data.authors[page.author] %}
+<meta name="citation_title" content="{{ page.title | strip_html | escape }}">
+<meta name="citation_author" content="{{ scholar_author.citation_name | default: scholar_author.name | default: site.author | escape }}">
+{%- if scholar_author.orcid %}
+<meta name="citation_author_orcid" content="{{ scholar_author.orcid }}">
+{%- endif %}
+<meta name="citation_publication_date" content="{{ page.date | date: '%Y/%m/%d' }}">
+<meta name="citation_journal_title" content="{{ site.title | escape }}">
+<meta name="citation_language" content="pt">
+<meta name="citation_fulltext_html_url" content="{{ page.url | absolute_url }}">
+{%- if page.doi %}
+<meta name="citation_doi" content="{{ page.doi }}">
+{%- endif %}
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+{%- endif %}

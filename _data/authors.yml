@@ -1,0 +1,190 @@
+# Autores do blog. A chave (ex.: tmiller) é a usada em "author:" nos artigos.
+# Os plugins do Jekyll (como o jekyll-seo-tag) procuram os autores aqui.
+tmiller:
+  name: Thiago Luiz Araujo Miller
+  display_name: Thiago L. A. Miller
+  citation_name: Miller, Thiago L. A.
+  orcid: https://orcid.org/0000-0003-4256-8158
+  lattes: http://lattes.cnpq.br/8711569630849168
+  scholar: https://scholar.google.com/citations?user=FrKgTwUAAAAJ
+  avatar: assets/images/tmiller.jpg
+  description: >
+    Formado em Engenharia Biotecnológica pela
+    UNESP de Assis e Doutor em Ciências pelo
+    Instituto de Química da USP. Atualmente
+    trabalha como Pós-doutorando no laboratório
+    Galantelab
+pgalante:
+  name: Pedro Alexandre Favoretto Galante
+  display_name: Pedro A. F. Galante
+  citation_name: Galante, Pedro A. F.
+  orcid: https://orcid.org/0000-0002-4820-4155
+  lattes: http://lattes.cnpq.br/7088671536375473
+  scholar: https://scholar.google.com/citations?user=-5x8qCwAAAAJ
+  avatar: assets/images/pgalante.jpg
+  description: >
+    Sou um cientista! Minha formação acadêmica se
+    iniciou com uma graduação em Ciências
+    Moleculares (USP) e Doutorado em Bioquímica e
+    Biologia Molecular (USP). Em seguida, fiz um
+    pós-doutorado na Universidade de Harvard (EUA).
+    Atuei como Pesquisador Pleno no Ludwig Institute
+    for Cancer Research e integrei a diretoria da
+    Associação Brasileira de Bioinformática e
+    Biologia Computacional. Atualmente, sou
+    Pesquisador Sênior no Instituto Sírio-Libanês
+    de Ensino e Pesquisa e coordeno - como adjunto -
+    o Programa de Pós-graduação em Ciências da
+    Saúde do Hospital Sírio-Libanês. Também sou
+    um apaixonado por ciclismo (MTB e de estrada) e
+    atividade física no geral. Meu dia a dia é
+    liderar este grupo fantástico (Galante's lab) de
+    cientistas excepcionais nos nossos diversos
+    projetos de pesquisa (como estes que apresentamos
+    aqui)
+dmombach:
+  name: Daniela Moreira Mombach
+  display_name: Daniela Moreira Mombach
+  citation_name: Mombach, Daniela Moreira
+  orcid: https://orcid.org/0000-0002-9227-5583
+  lattes: http://lattes.cnpq.br/8686541504655520
+  scholar: https://scholar.google.com/citations?user=5ARahCQAAAAJ
+  avatar: assets/images/dmombach.jpg
+  description: >
+    Bióloga e doutoranda em genética e biologia
+    molecular com foco no estudo de elementos
+    transponíveis no câncer
+garantes:
+  name: Gabriel Arantes dos Santos
+  display_name: Gabriel A. dos Santos
+  citation_name: dos Santos, Gabriel A.
+  orcid: https://orcid.org/0000-0003-1602-9193
+  lattes: http://lattes.cnpq.br/1990352204259007
+  scholar: https://scholar.google.com/citations?user=m8EJhIsAAAAJ
+  avatar: assets/images/garantes.jpg
+  description: >
+    Pós-doutorando no Galantelab estudando a
+    expressão de retroelementos no câncer
+ndalessandre:
+  name: Nathália Da Roz D'Alessandre
+  display_name: Nathália Da Roz D'Alessandre
+  citation_name: D'Alessandre, Nathália Da Roz
+  orcid: https://orcid.org/0009-0001-7332-0182
+  lattes: http://lattes.cnpq.br/4125672351303695
+  scholar: https://scholar.google.com/citations?hl=pt-PT&user=oS5NMGoAAAAJ&view_op=list_works
+  avatar: assets/images/ndalessandre.jpg
+  description: >
+    Bióloga e doutoranda no Galantelab,
+    dedicando-se ao estudo de elementos
+    transponíveis no câncer, com foco
+    em HERV-K
+voliveira:
+  name: Vitoria Regina Lima de Oliveira
+  display_name: Vitoria R. L. de Oliveira
+  citation_name: de Oliveira, Vitoria R. L.
+  orcid: https://orcid.org/0009-0005-4873-8199
+  lattes: http://lattes.cnpq.br/3385091896174684
+  avatar: assets/images/voliveira.jpg
+  description: >
+    Graduanda de Engenharia Biotecnológica
+    na UNESP de Assis e aluna de iniciação
+    científica no Galantelab, dedicando-se
+    ao estudo de reguladores da expressão
+    gênica
+hconceicao:
+  name: Helena Beatriz Conceição
+  display_name: Helena B. Conceição
+  citation_name: Conceição, Helena B.
+  orcid: https://orcid.org/0000-0003-3876-5407
+  lattes: http://lattes.cnpq.br/4754128353094506
+  scholar: https://scholar.google.com/citations?user=vQDsExYAAAAJ
+  avatar: assets/images/hconceicao.jpg
+  description: >
+    Doutora em Bioinformática. Atualmente
+    Pós-doutoranda no Galantelab, dedica-se
+    ao estudo das retrocópias em humanos e
+    outros organismos
+fferreira:
+  name: Filipe Ferreira dos Santos
+  display_name: Filipe F. dos Santos
+  citation_name: dos Santos, Filipe F.
+  orcid: https://orcid.org/0000-0003-2335-463X
+  lattes: http://lattes.cnpq.br/6612612497538358
+  scholar: https://scholar.google.com/citations?user=MUz0eH8AAAAJ
+  avatar: assets/images/fferreira.jpg
+  description: >
+    Olá, apaixonados por ciência! Me formei em Ciências
+    Biológicas (UNIFESP), seguido do Mestrado em
+    Bioinformática (Ciências da Saúde) no Hospital
+    Sírio-Libanês, orientado pelo Dr. Pedro A.F. Galante.
+    Agora, sigo no Doutorado em Bioquímica e Biologia Molecular
+    (USP). Tive a oportunidade de fazer uma graduação sanduíche
+    em Bioinformática na University of Cincinnati (Ciência sem
+    Fronteiras) e um intercâmbio de pesquisa na University of
+    California San Diego (UCSD), ambas nos EUA. Amo estudar a
+    genética molecular do câncer e de doenças infecciosas,
+    usando dados OMICs, bioestatística e programação para
+    desenvolver ferramentas e bancos de dados. Além do DNA e
+    genes, também adoro jogar futebol, praticar esportes de
+    areia e conviver com animais. Sejam bem-vindos(as)!
+lcoliveira:
+  name: Lorraine Christine de Oliveira
+  display_name: Lorraine C. Oliveira
+  citation_name: Oliveira, Lorraine C.
+  orcid: https://orcid.org/0009-0007-3735-934X
+  lattes: http://lattes.cnpq.br/7611365469300375
+  avatar: assets/images/lcoliveira.jpg
+  description: >
+    Sou cientista apaixonada pelo que faço. Graduada em
+    Ciências com habilitação em Biologia pela Universidade
+    Federal de São Paulo (UNIFESP), atualmente sou mestranda
+    em Bioinformática na Universidade de São Paulo (USP),
+    onde desenvolvo minha pesquisa no laboratório do Dr.
+    Pedro Galante. Investigo o fascinante universo das
+    retrocópias e seus impactos evolutivos nas mais diversas
+    espécies. Além disso, atuo como visiting scholar na Blue
+    Marble Space, onde uno minha paixão por bioinformática e
+    ciências espaciais, buscando compreender, por meio da
+    biologia computacional, os mistérios que envolvem a vida
+    no universo. ✨
+echaves:
+  name: Elisa França Chaves
+  display_name: Elisa F. Chaves
+  citation_name: Chaves, Elisa F.
+  orcid: https://orcid.org/0000-0002-8176-586X
+  lattes: http://lattes.cnpq.br/0700295438555427
+  scholar: https://scholar.google.com/citations?user=XySakewAAAAJ
+  avatar: assets/images/echaves.jpg
+  description: >
+    Formada em Medicina pela Universidade Federal de Minas Gerais
+    com especialização em Genética Médica pelo Hospital das Clínicas da USP.
+    Atualmente desenvolve sua tese de doutorado pelo programa de Ciências da
+    Saúde do Hospital Sírio-Libanês.
+gguardia:
+  name: Gabriela Der Agopian Guardia
+  display_name: Gabriela D. A. Guardia
+  citation_name: Guardia, Gabriela D. A.
+  orcid: https://orcid.org/0000-0002-1789-2768
+  lattes: http://lattes.cnpq.br/4532425744836258
+  scholar: https://scholar.google.com/citations?user=XgeYv3oAAAAJ
+  avatar: assets/images/gguardia.jpg
+  description: >
+    Doutora em Bioinformática pela Universidade de São Paulo (USP).
+    Atualmente, dedica-se ao estudo dos impactos do splicing alternativo
+    na tumorigênese no Centro de Oncologia Molecular
+    do Hospital Sírio-Libanês.
+lfarina:
+  name: Lucas Farina Lima
+  display_name: Lucas F. Lima
+  citation_name: Lima, Lucas F.
+  orcid: https://orcid.org/0000-0003-1169-6173
+  lattes: http://lattes.cnpq.br/4906639681290696
+  avatar: assets/images/lfarina.jpg
+  description: >
+    Médico formado pela Universidade do Oeste Paulista e mestrando no
+    programa interunidades de Bioinformática da Universidade de
+    São Paulo (USP). Atualmente, dedica-se ao estudo de mecanismos
+    genômicos e de expressão gênica envolvidos na doença de Alzheimer,
+    aplicando ferramentas de inteligência artificial e modelos de
+    linguagem para integrar dados clínicos e computacionais e compreender
+    a progressão das demências.

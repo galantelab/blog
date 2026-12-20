@@ -4,7 +4,7 @@
   {% if questions %}
   <h2 class="h4">Perguntas dos leitores</h2>
   {% for item in questions %}
-  {% assign expert = site.authors[item.autor] %}
+  {% assign expert = site.data.authors[item.autor] %}
   <div class="question">
     <p class="question-text">{{ item.pergunta | escape }}</p>
     <p class="post-meta">{{ item.nome | escape }}</p>
