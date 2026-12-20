@@ -1,0 +1,42 @@
+{% comment %}
+  "Neste artigo": links para as seções (## no Markdown) e subseções (###) do
+  artigo, feitos a partir dos subtítulos. Aparece em artigos com 2 seções ou
+  mais. As referências entram no fim da lista, se houver.
+{% endcomment %}
+{%- assign toc_count = 0 -%}
+{%- capture toc_items -%}
+  {%- assign toc_parts = content | split: '<h2' -%}
+  {%- for part in toc_parts offset: 1 -%}
+    {%- assign toc_attrs = part | split: '>' | first -%}
+    {%- unless toc_attrs contains 'id="' %}{% continue %}{% endunless -%}
+    {%- assign toc_id = toc_attrs | split: 'id="' | last | split: '"' | first -%}
+    {%- assign toc_head = part | split: '</h2>' -%}
+    {%- assign toc_title = toc_head[0] | remove_first: toc_attrs | remove_first: '>' | strip_html | strip -%}
+    {%- assign toc_count = toc_count | plus: 1 %}
+    <li><a href="#{{ toc_id }}">{{ toc_title }}</a>
+      {%- assign toc_subs = toc_head[1] | split: '<h3' -%}
+      {%- if toc_subs.size > 1 %}
+      <ul>
+        {%- for sub in toc_subs offset: 1 -%}
+          {%- assign sub_attrs = sub | split: '>' | first -%}
+          {%- unless sub_attrs contains 'id="' %}{% continue %}{% endunless -%}
+          {%- assign sub_id = sub_attrs | split: 'id="' | last | split: '"' | first -%}
+          {%- assign sub_title = sub | split: '</h3>' | first | remove_first: sub_attrs | remove_first: '>' | strip_html | strip %}
+        <li><a href="#{{ sub_id }}">{{ sub_title }}</a></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </li>
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if toc_count >= 2 -%}
+<details class="post-toc">
+  <summary>Neste artigo <span class="post-meta">{{ toc_count }} seções</span></summary>
+  <ol>
+    {{- toc_items }}
+    {%- if content contains 'class="citation"' %}
+    <li class="post-toc-refs"><a href="#referencias">Referências</a></li>
+    {%- endif %}
+  </ol>
+</details>
+{%- endif -%}

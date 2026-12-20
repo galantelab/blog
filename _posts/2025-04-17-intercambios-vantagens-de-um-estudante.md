@@ -32,12 +32,6 @@ populares entre os estudantes brasileiros.
   </figcaption>
 </figure>
 
-## SUMÁRIO
-{:.no_toc}
-
-- This will become a table of contents.
-{:toc}
-
 ## A viagem (acadêmica) dos sonhos: você está pronto?
 
 Imagine que você está planejando a viagem dos seus sonhos ([Figura 2](#fig2)).
@@ -557,7 +551,6 @@ novas histórias, aprendizados e uma nova versão de si mesmo.</mark>
 ☐ <ins>Boa viagem - e bons estudos!</ins><br/>
 
 ## Abreviações
-{:.no_toc}
 
 | COVID-19&nbsp;&nbsp;&nbsp;&nbsp; | Coronavirus Disease 2019 |
 | mRNA     | RNA mensageiro |
