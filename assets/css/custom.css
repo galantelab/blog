@@ -805,3 +805,132 @@ a:focus-visible,
     padding-left: 10px !important;
   }
 }
+
+/* Leitura no celular: margens de 20px e texto de 18px */
+
+@media (max-width: 767px) {
+  .container {
+    width: 100%;
+    max-width: 100%;
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .navbar {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  /* Alinha os três pontos do menu, e não a área de toque, à margem */
+  .navbar .navbar-toggler {
+    margin-right: -14px;
+  }
+
+  .layout-page main > .col-lg-8 {
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  .article-post {
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  .mainheading h1.posttitle {
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+  }
+
+  /* Os subtítulos acompanham o título, para não ficarem maiores que ele */
+  .article-post h2 {
+    font-size: 1.6rem;
+  }
+
+  .article-post h3 {
+    font-size: 1.4rem;
+  }
+
+  .article-post h4 {
+    font-size: 1.2rem;
+  }
+
+  .article-post ul,
+  .article-post ol:not(.bibliography) {
+    padding-left: 28px;
+  }
+
+  blockquote {
+    margin-left: 0;
+  }
+
+  figcaption {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  /* A tabela rola para o lado; a legenda cabe inteira na tela */
+  .post-table caption {
+    max-width: calc(100vw - 40px);
+    margin-left: 0;
+    text-align: left;
+  }
+}
+
+/* Tablets e celulares deitados: o texto usa a tela, até a largura do computador */
+
+@media (max-width: 1199px) {
+  .layout-post main > .row {
+    justify-content: center;
+  }
+
+  .layout-post main > .row > .col-sm-2 {
+    display: none;
+  }
+
+  .layout-post main > .row > .col-sm-8 {
+    flex: 0 0 100%;
+    max-width: 760px; /* 730px de texto + 15px de cada lado */
+  }
+
+  .layout-page main > .col-lg-8 {
+    max-width: 730px;
+    padding-right: 0;
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 991px) {
+  /* Ícones sociais ao lado do logo; a lupa e o menu ficam à direita */
+  .navbar .navbar-brand + div {
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .container {
+    width: 100%;
+    max-width: 100%;
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  .navbar {
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  .navbar .navbar-toggler {
+    margin-right: -22px;
+  }
+}
+
+/* Com a letra menor do celular, a linha também é um pouco mais curta */
+@media (max-width: 767px) {
+  .layout-post main > .row > .col-sm-8 {
+    max-width: 710px;
+  }
+
+  .layout-page main > .col-lg-8 {
+    max-width: 680px;
+  }
+}
