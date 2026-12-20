@@ -50,8 +50,9 @@ Também podemos fornecer informações quando isso for necessário para cumprir 
 
 ### Links para Outros Sites
 
-O blog contém links para outros sites, incluindo o botão de compartilhamento no WhatsApp. Esses
-sites só são acessados quando você clica, e esta política não se aplica a eles.
+O blog contém links para outros sites, incluindo os de compartilhamento (WhatsApp, Telegram,
+Facebook, LinkedIn, Bluesky e X). Esses sites só são acessados quando você clica, e esta política
+não se aplica a eles.
 
 ### Seus Direitos
 
@@ -63,4 +64,4 @@ para nós pela página [Fale conosco]({{ site.baseurl }}/fale-conosco/).
 
 Podemos atualizar esta política quando o blog mudar. A data abaixo indica a última atualização.
 
-Última atualização: 19 de dezembro de 2026.
+Última atualização: 20 de dezembro de 2026.

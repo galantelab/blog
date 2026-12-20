@@ -332,14 +332,51 @@ a:focus-visible,
 
 /* Share and related posts */
 
-.share-whatsapp,
-.share-whatsapp:hover {
-  color: #fff;
-  background: #0b6b4f;
+.share-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
 }
 
-.share-whatsapp:hover {
-  background: #084f3a;
+.share-box {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #e6f5fe;
+}
+
+.share-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.share-links a,
+.share-links button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border: 1px solid #10223a;
+  border-radius: 999px;
+  color: #10223a;
+  font-size: 0.95rem;
+  background: #fff;
+}
+
+.share-links a:hover,
+.share-links button:hover {
+  color: #fff;
+  background: #10223a;
+}
+
+#share-status:not(:empty) {
+  display: block;
+  margin-top: 10px;
+  overflow-wrap: anywhere;
 }
 
 .related {
