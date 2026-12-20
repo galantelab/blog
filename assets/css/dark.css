@@ -49,7 +49,6 @@
 }
 
 [data-theme="dark"] .post-meta,
-[data-theme="dark"] .post-top-meta .author-description,
 [data-theme="dark"] .home-topics span,
 [data-theme="dark"] blockquote {
   color: var(--suave);
@@ -62,7 +61,6 @@
 }
 
 [data-theme="dark"] .border-bottom,
-[data-theme="dark"] .author-thumb,
 [data-theme="dark"] .search-results li,
 [data-theme="dark"] blockquote,
 [data-theme="dark"] hr {
@@ -77,6 +75,7 @@
 
 [data-theme="dark"] .home-start,
 [data-theme="dark"] .post-nav a,
+[data-theme="dark"] .author-box,
 [data-theme="dark"] .citation-box,
 [data-theme="dark"] .question,
 [data-theme="dark"] .author-header {

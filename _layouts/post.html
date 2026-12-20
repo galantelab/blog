@@ -30,6 +30,13 @@ post_class: post-template
       </ul>
       <!-- Post Title -->
       <h1 class="posttitle">{{ page.title }}</h1>
+      <!-- Author, date and reading time -->
+      <p class="post-meta post-byline">
+        Por {% include /functions/author_link.html id=page.author %}
+        · <time datetime="{{ page.date | date: "%Y-%m-%d" }}">{% include /functions/date_to_string_pt.html date=page.date %}</time>
+        {% if page.last_modified_at %}(atualizado em <time datetime="{{ page.last_modified_at | date: "%Y-%m-%d" }}">{% include /functions/date_to_string_pt.html date=page.last_modified_at %}</time>){% endif %}
+        <span class="text-nowrap">· {% include /functions/reading_time.html content=content %}</span>
+      </p>
     </div>
 
     <!-- Post Content -->
@@ -39,28 +46,22 @@ post_class: post-template
       <div class="clearfix"></div>
     </div>
 
-    <!-- Post Date -->
-    <p>
-      <small>
-        <span class="post-date"><time class="post-date" datetime="{{ page.date | date:"%Y-%m-%d" }}">{% include /functions/date_to_string_pt.html date=page.date %}</time></span>
-        {% if page.last_modified_at %}
-          (Atualizado: <time datetime="{{ page.last_modified_at | date_to_xmlschema }}" itemprop="dateModified">{% include /functions/date_to_string_pt.html date=page.last_modified_at %}</time>)
-        {% endif %}
-      </small>
-    </p>
-
     {% include cite.html %}
 
     <!-- Author Box -->
     {% if page.author %}
-    <div class="row post-top-meta">
-      <div class="col-md-3 col-lg-2">
-        <img class="author-thumb" src="{{site.baseurl}}/{{author.avatar}}" alt="{{ author.display_name }}">
+    {% assign author_page = site.pages | where: "autor", page.author | first %}
+    <section class="author-box" aria-label="Quem escreveu">
+      <img src="{{ site.baseurl }}/{{ author.avatar }}" alt="" width="88" height="88" loading="lazy">
+      <div class="author-box-name">
+        <span class="post-meta">Quem escreveu</span>
+        <strong class="serif-font">{% include /functions/author_link.html id=page.author %}</strong>
       </div>
-      <div class="col-md-9 col-lg-10">
-        <p>{% include /functions/author_link.html id=page.author %} <span class="author-description">{{ author.description }}</span></p>
+      <div class="author-box-text">
+        <p>{{ author.description | strip | truncatewords: 40 }}{% if author_page %} <a href="{{ author_page.url | relative_url }}">Ver perfil e artigos</a>{% endif %}</p>
+        {% include author_profiles.html %}
       </div>
-    </div>
+    </section>
     {% endif %}
 
     {% include related.html %}
