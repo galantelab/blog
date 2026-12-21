@@ -452,6 +452,36 @@ a:focus-visible,
   margin: 8px 0 0 8px;
 }
 
+.republish-box ul {
+  margin-bottom: 1rem;
+}
+
+.republish-box a {
+  text-decoration: underline;
+}
+
+.republish-warning {
+  padding-left: 12px;
+  border-left: 4px solid #e8a33d;
+}
+
+.republish-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#republish-status:not(:empty) {
+  display: block;
+  margin-top: 10px;
+}
+
+#republish-manual {
+  margin-top: 10px;
+  font-family: monospace;
+  font-size: 0.85rem;
+}
+
 /* Reader questions */
 
 .questions {
