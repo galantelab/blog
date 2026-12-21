@@ -4,7 +4,7 @@
 # Nunca inclua o e-mail do leitor aqui: o repositório guarda o histórico.
 #
 # A chave é o nome do arquivo em _posts, sem a data e sem ".md".
-# "autor" é o identificador usado em _config.yml (authors).
+# "autor" é o identificador usado em _data/authors.yml.
 #
 # Exemplo (remova os "#" para usar):
 #

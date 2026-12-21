@@ -20,6 +20,9 @@ post_class: post-template
     {% endif %}
 
     <!-- End Featured Image -->
+    <!-- Só na impressão: de onde veio o artigo -->
+    <p class="print-only print-site">{{ site.title }} · {{ '/' | absolute_url }}</p>
+
     <div class="mainheading">
       <!-- Post Categories -->
       <ul class="home-topics post-topics" aria-label="Temas deste artigo">
@@ -86,6 +89,14 @@ post_class: post-template
       </div>
     </section>
     {% endif %}
+
+    <!-- Só na impressão: endereço e licença -->
+    <p class="print-only print-credit">
+      Publicado no blog {{ site.title }} em {% include /functions/date_to_string_pt.html date=page.date %}.
+      Disponível em: {{ page.url | absolute_url }}.
+      Licença Creative Commons Atribuição 4.0 (CC BY 4.0): você pode compartilhar e adaptar este texto, citando a fonte.
+      As figuras mantêm os créditos indicados nas legendas.
+    </p>
 
     {% include related.html %}
 

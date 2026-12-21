@@ -488,6 +488,11 @@ a:focus-visible,
   }
 }
 
+/* Partes que só aparecem na impressão (veja print.css) */
+.print-only {
+  display: none;
+}
+
 /* Marca de fim do artigo */
 .end-mark {
   margin: 2rem 0 0;

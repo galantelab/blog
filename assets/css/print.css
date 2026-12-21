@@ -1,0 +1,158 @@
+/*
+  Impressão e "Salvar como PDF" (Ctrl+P).
+  Mostra só o artigo: título, autor, data, texto, figuras, referências e o crédito.
+  Esconde menus, botões, formulários e sugestões de leitura.
+  O modo escuro (dark.css) vale só para a tela, então a impressão sai sempre clara.
+*/
+
+@page {
+  margin: 2cm 2cm 2.2cm;
+}
+
+html,
+body {
+  color: #000 !important;
+  background: #fff !important;
+}
+
+/* Sem o espaço reservado para o menu fixo da tela */
+body {
+  padding-top: 0 !important;
+  font-size: 11pt;
+}
+
+/* O que não serve no papel */
+.navigation-wrap,
+.search-panel,
+.post-topics,
+.post-toc,
+.post-byline .text-nowrap,
+.featured-image,
+.use-box,
+.related,
+.question-ask,
+.post-nav,
+.author-box img,
+.author-box-text p > a[href*="autores"],
+footer,
+.col-sm-2 {
+  display: none !important;
+}
+
+/* O texto ocupa a largura da página */
+.row {
+  margin-right: 0 !important;
+  margin-left: 0 !important;
+}
+
+.container,
+.col-sm-8 {
+  width: 100% !important;
+  max-width: 100% !important;
+  flex: 0 0 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.print-only {
+  display: block !important;
+}
+
+.print-site {
+  margin: 0 0 12pt;
+  padding-bottom: 6pt;
+  border-bottom: 1px solid #999;
+  color: #444;
+  font-size: 9pt;
+}
+
+.posttitle {
+  margin-top: 0;
+  font-size: 22pt;
+}
+
+/* Cores e links */
+a,
+.article-post,
+.post-meta,
+.text-muted {
+  color: #000 !important;
+}
+
+.article-post a,
+.author-box a {
+  text-decoration: underline !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+
+/* No papel não dá para clicar: o endereço aparece depois do link */
+.article-post a[href^="http"]::after {
+  content: " (" attr(href) ")";
+  font-size: 85%;
+  overflow-wrap: anywhere;
+}
+
+/* Nas referências o DOI já está escrito */
+.article-post .bibliography a::after {
+  content: none;
+}
+
+/* Figuras, tabelas e títulos sem quebra entre páginas */
+figure,
+img,
+table,
+blockquote,
+pre {
+  break-inside: avoid;
+}
+
+h2,
+h3,
+h4 {
+  break-after: avoid;
+}
+
+p,
+li {
+  orphans: 3;
+  widows: 3;
+}
+
+.article-post img {
+  max-width: 100% !important;
+  max-height: 11cm;
+  width: auto;
+  height: auto;
+}
+
+/* Quem escreveu: só o texto, com uma linha em volta */
+.author-box {
+  display: block !important;
+  margin-top: 18pt;
+  padding: 10pt 12pt !important;
+  border: 1px solid #999;
+  background: none !important;
+  break-inside: avoid;
+}
+
+.author-box-text p {
+  margin-bottom: 0;
+}
+
+.questions {
+  margin-top: 18pt;
+}
+
+.question {
+  padding: 0 !important;
+  background: none !important;
+  break-inside: avoid;
+}
+
+.print-credit {
+  margin-top: 18pt;
+  padding-top: 6pt;
+  border-top: 1px solid #999;
+  font-size: 9pt;
+}
