@@ -1,0 +1,48 @@
+---
+layout: page
+title: Acompanhe o blog pelo feed
+permalink: /feed/
+description: Receba os novos artigos do blog em um leitor de feeds, sem e-mail nem cadastro.
+---
+
+<p>Um <strong>feed</strong> (também chamado de RSS) avisa quando publicamos um artigo novo,
+sem e-mail e sem cadastro. Para usá-lo, você precisa de um <strong>leitor de feeds</strong>: um
+aplicativo ou site que reúne as novidades dos blogs que você acompanha. Há opções gratuitas, como
+o Feedly, o Inoreader, o NetNewsWire e o Thunderbird.</p>
+
+<h2>Como assinar</h2>
+
+<ol>
+  <li>Copie o endereço do feed:</li>
+</ol>
+
+<div class="citation-box feed-box">
+  <p><code id="feed-url">{{ '/feed.xml' | absolute_url }}</code></p>
+  <button class="btn btn-outline-dark" type="button" id="copy-feed">Copiar endereço</button>
+  <span id="feed-status" role="status"></span>
+</div>
+
+<ol start="2">
+  <li>No seu leitor de feeds, procure a opção de adicionar um feed ou uma assinatura.</li>
+  <li>Cole o endereço. Pronto: os próximos artigos aparecerão no seu leitor.</li>
+</ol>
+
+<p>O blog não sabe quem assina o feed: o seu leitor busca as novidades sem enviar seus dados.</p>
+
+<script>
+  document.getElementById('copy-feed').addEventListener('click', function () {
+    var source = document.getElementById('feed-url');
+    var status = document.getElementById('feed-status');
+    function selectText() {
+      window.getSelection().selectAllChildren(source);
+      status.textContent = 'Não foi possível copiar. O endereço está selecionado: copie manualmente.';
+    }
+    if (!navigator.clipboard) {
+      selectText();
+      return;
+    }
+    navigator.clipboard.writeText(source.textContent.trim()).then(function () {
+      status.textContent = 'Endereço copiado!';
+    }, selectText);
+  });
+</script>

@@ -528,6 +528,15 @@ a:focus-visible,
   overflow-wrap: anywhere;
 }
 
+.feed-box code {
+  overflow-wrap: anywhere;
+}
+
+#feed-status {
+  display: inline-block;
+  margin: 8px 0 0 8px;
+}
+
 #copy-status {
   display: inline-block;
   margin: 8px 0 0 8px;

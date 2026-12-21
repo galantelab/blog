@@ -29,3 +29,6 @@ footermenu:
 
 - title: Política de privacidade
   url: "politica-de-privacidade/"
+
+- title: Feed (RSS)
+  url: "feed/"
