@@ -17,7 +17,7 @@
   // Cópia limpa do artigo: endereços completos e sem classes do blog
   function articleCopy() {
     var clone = article.cloneNode(true);
-    clone.querySelectorAll('script, noscript, style, .clearfix').forEach(function (el) { el.remove(); });
+    clone.querySelectorAll('script, noscript, style, .clearfix, .end-mark').forEach(function (el) { el.remove(); });
     // Comentários internos do blog (ex.: <!-- referencias -->)
     var walker = document.createTreeWalker(clone, NodeFilter.SHOW_COMMENT), comments = [];
     while (walker.nextNode()) comments.push(walker.currentNode);

@@ -423,10 +423,91 @@ a:focus-visible,
 
 /* Cite and share */
 
+.use-box {
+  margin-top: 2.5rem;
+  padding: 20px 24px 24px;
+  border: 1px solid #cfdde8;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.use-box-title {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.use-box > .post-meta {
+  margin: 4px 0 16px;
+}
+
+/* Três botões da mesma largura */
 .post-actions {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
+}
+
+.post-actions .btn {
+  justify-content: center;
+}
+
+/* Celular: ícone em cima do nome, como numa barra de aplicativo */
+@media (max-width: 575px) {
+  .use-box {
+    padding: 16px 12px 16px;
+  }
+
+  .post-actions {
+    gap: 8px;
+  }
+
+  .post-actions .btn {
+    flex-direction: column;
+    gap: 4px;
+    padding: 10px 4px;
+    font-size: 0.85rem;
+    line-height: 1.2;
+  }
+}
+
+/* Celulares bem estreitos (320 px): "Compartilhar" precisa caber */
+@media (max-width: 359px) {
+  .use-box {
+    padding-right: 8px;
+    padding-left: 8px;
+  }
+
+  .post-actions {
+    gap: 6px;
+  }
+
+  .post-actions .btn {
+    padding-right: 2px;
+    padding-left: 2px;
+    font-size: 0.78rem;
+  }
+}
+
+/* Marca de fim do artigo */
+.end-mark {
+  margin: 2rem 0 0;
+  color: #8a9bb0;
+  text-align: center;
+}
+
+/* Lido só por leitores de tela */
+.end-mark-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.end-mark svg {
+  display: inline-block;
+  vertical-align: middle;
 }
 
 .post-actions .btn,

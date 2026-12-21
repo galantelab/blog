@@ -77,7 +77,6 @@
 [data-theme="dark"] .post-nav a,
 [data-theme="dark"] .author-box,
 [data-theme="dark"] .post-toc,
-[data-theme="dark"] .share-box,
 [data-theme="dark"] .citation-box,
 [data-theme="dark"] .question,
 [data-theme="dark"] .author-header {
@@ -245,4 +244,17 @@
   color: var(--tinta);
   border-color: var(--azul);
   background: var(--azul);
+}
+
+[data-theme="dark"] .use-box {
+  border-color: #2e4562;
+  background: var(--fundo);
+}
+
+[data-theme="dark"] .share-box {
+  background: var(--caixa);
+}
+
+[data-theme="dark"] .end-mark {
+  color: #6f86a3;
 }

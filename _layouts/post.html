@@ -42,7 +42,29 @@ post_class: post-template
 
     <!-- Post Content -->
     <div class="article-post serif-font">
-      {{content}}
+      {%- comment -%}
+        A marca de fim vem antes das referências: antes de uma seção "## Referências"
+        escrita à mão (como no _includes/toc.html) ou, se não houver, logo depois do texto.
+      {%- endcomment -%}
+      {%- capture end_mark %}{% include fim.html %}{% endcapture -%}
+      {%- assign end_parts = content | split: '<h2' -%}
+      {%- assign end_done = false -%}
+      {%- for end_part in end_parts -%}
+        {%- if forloop.first -%}
+          {{ end_part }}
+        {%- else -%}
+          {%- unless end_done -%}
+            {%- assign end_head = end_part | split: '</h2>' | first | split: '>' -%}
+            {%- assign end_title = end_head | shift | join: '>' | strip_html | strip | downcase -%}
+            {%- if end_title == "referências" or end_title == "referencias" -%}
+              {{ end_mark }}
+              {%- assign end_done = true -%}
+            {%- endif -%}
+          {%- endunless -%}
+          <h2{{ end_part }}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- unless end_done %}{{ end_mark }}{% endunless %}
       {% include bib.html %}
       <div class="clearfix"></div>
     </div>
