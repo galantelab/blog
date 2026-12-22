@@ -100,7 +100,7 @@ transponíveis). A comunidade científica considerou a ideia improvável
 demais. Décadas depois, a noção de transposição não apenas foi aceita, 
 mas também celebrada. O improvável, investigado com rigor, muda o que 
 chamamos de provável (para saber mais 
-<{{ site.url }}{{ site.baseurl }}{% post_url 2025-07-18-uma-cientista-muito-a-frente-de-seu-tempo %}>).
+<{{ site.url }}{{ site.baseurl }}{% post_url 2025-07-18-barbara-mcclintock %}>).
 Em ciência, anomalias recorrentes não são sujeitas ao dado; são 
 convites. Tratar o “junk DNA” como lixo foi, em parte, confundir o 
 inusitado com o irrelevante. Em neurodegeneração, proteger o improvável de 

@@ -8,7 +8,7 @@
 #
 # Exemplo (remova os "#" para usar):
 #
-# o-que-sao-os-genes-saltadores:
+# genes-saltadores:
 #   - name: "Maria"
 #     question: "Todos os seres vivos têm genes saltadores?"
 #     author: dmombach

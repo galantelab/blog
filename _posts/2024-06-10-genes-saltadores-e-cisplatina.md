@@ -12,7 +12,7 @@ image_ai: [ "ChatGPT" ]
 ---
 
 Anteriormente, no post [“O que são os 'genes saltadores' e como eles podem
-ser aliados na luta contra o câncer”]({{ site.url }}{{ site.baseurl }}{% post_url 2023-12-04-o-que-sao-os-genes-saltadores %}),
+ser aliados na luta contra o câncer”]({{ site.url }}{{ site.baseurl }}{% post_url 2023-12-04-genes-saltadores %}),
 vimos que os transposons (ou elementos
 transponíveis) são conhecidos pela sua capacidade de se mover ou de se
 duplicar de um lugar para outro no genoma. Também vimos que tais movimentos
@@ -65,7 +65,7 @@ Além disso, em princípio, os transposons podem ser usados como biomarcadores
 de prognóstico, diagnóstico, e até em coqueteis de vacina. A expressão de
 alguns desses elementos por si só tem sido correlacionada à infiltração de
 células imunes no tumor (células que combatem o tumor), como vimos no [post
-anterior]({{ site.url }}{{ site.baseurl }}{% post_url 2023-12-04-o-que-sao-os-genes-saltadores %}).
+anterior]({{ site.url }}{{ site.baseurl }}{% post_url 2023-12-04-genes-saltadores %}).
 Por consequência, os níveis de expressão de certos elementos
 transponíveis podem ser usados como preditores de resposta à imunoterapia.
 Com isso, fica claro a importância de entender a resposta dos transposons aos

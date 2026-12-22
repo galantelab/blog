@@ -14,8 +14,8 @@ image_ai: [ "ChatGPT", "Claude" ]
 Neste blog, já exploramos diversos temas sobre o fascinante universo
 dos elementos transponíveis (também conhecidos como genes
 saltadores). Abordamos desde explicações sobre
-[o que são esses elementos]({{ site.url }}{{ site.baseurl }}{% post_url 2023-12-04-o-que-sao-os-genes-saltadores %}),
-até suas possíveis correlações com [estudos sobre o câncer]({{ site.url }}{{ site.baseurl }}{% post_url 2024-06-10-genes-saltadores-resposta-a-cisplatina %}).
+[o que são esses elementos]({{ site.url }}{{ site.baseurl }}{% post_url 2023-12-04-genes-saltadores %}),
+até suas possíveis correlações com [estudos sobre o câncer]({{ site.url }}{{ site.baseurl }}{% post_url 2024-06-10-genes-saltadores-e-cisplatina %}).
 Mas você sabe quem está por trás da
 descoberta dos elementos transponíveis? Talvez não saiba que, por
 trás dessa grande descoberta, está uma das grandes pioneiras da

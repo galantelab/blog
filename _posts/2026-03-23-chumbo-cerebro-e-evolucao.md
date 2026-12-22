@@ -118,7 +118,7 @@ humanos modernos.** Ele codifica uma proteína reguladora de
 que permite que um mesmo gene gere múltiplas versões de RNA e proteínas (para
 mais detalhes, veja nossa outra publicação aqui no BLOG: [“HER2, splicing
 alternativo e os novos caminhos dos ADCs no câncer de
-mama”]({{ site.url }}{{ site.baseurl }}{% post_url 2025-09-26-HER2-os-novos-caminhos-no-cancer-de-mama %}).
+mama”]({{ site.url }}{{ site.baseurl }}{% post_url 2025-09-26-her2-no-cancer-de-mama %}).
 De forma simplificada, o *NOVA1*:
 
 * Atua principalmente em neurônios

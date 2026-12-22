@@ -5,13 +5,13 @@
 start:
 
 - question: "O que a bioinformática faz?"
-  slug: "a-importancia-da-bioinformatica-e-biologia-computacional-nas-ciencias-biologicas"
+  slug: "importancia-da-bioinformatica"
 
 - question: "O que aprendemos ao ler o genoma humano?"
-  slug: "a-odisseia-do-projeto-genoma-humano"
+  slug: "projeto-genoma-humano"
 
 - question: "O que são os genes saltadores?"
-  slug: "o-que-sao-os-genes-saltadores"
+  slug: "genes-saltadores"
 
 # "Explore por tema": precisa ser idêntico à categoria usada nos posts
 topics:
