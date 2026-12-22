@@ -17,9 +17,9 @@ post_class: post-template
     <!-- Post Featured Image -->
     {% if page.image %}
     <img class="featured-image img-fluid rounded" src="{{ site.baseurl }}/{{ page.image }}" alt="{{ page.title }}">
-    {% if page.image_source %}
+    {% if page.image_source or page.image_own or page.image_ai %}
     {%- capture cover_credit -%}
-      {{ page.image_source | split: " " | join: " " | replace: "] (http", "](http" | markdownify | remove: "<p>" | remove: "</p>" | strip }}
+      {% include credit.html source=page.image_source own=page.image_own ai=page.image_ai %}
       {%- capture cover_licence %}{% include license.html license=page.image_license license_url=page.image_license_url %}{% endcapture %}{{ cover_licence | strip }}
     {%- endcapture -%}
     {%- assign cover_last = cover_credit | strip_html | slice: -1 -%}

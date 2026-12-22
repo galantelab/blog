@@ -7,16 +7,20 @@
        cite="smith2024" fig="4" adapted=true license="CC BY 4.0" %}
     Fonte: Adaptada de Smith et al. (2024, fig. 4), licenciada sob CC BY 4.0.
 
+  Figura feita pelos autores:
+    own=true                     Fonte: Elaboração própria.
+    ai="Gemini, Claude"          Fonte: Elaboração própria com auxílio de inteligência artificial (Claude, Gemini).
+  As ferramentas de IA saem sempre em ordem alfabética. ai também vale junto de
+  source ou cite: "..., com auxílio de inteligência artificial (Claude)".
+
   Figura nova, feita pelos autores a partir da de um artigo:
     cite="viollet2014" fig="1" based_on=true
     Fonte: Elaboração própria, baseada em Viollet, Monot e Cristofari (2014, fig. 1).
-  Com source, o texto dela substitui "Elaboração própria":
-    source="Elaboração própria com auxílio de inteligência artificial (Claude)"
-    cite="viollet2014" fig="1" based_on=true
+    Com ai="Claude": Elaboração própria com auxílio de inteligência artificial (Claude), baseada em ...
 
   Outras fontes (texto livre, aceita links):
     source="[Fulano de Tal](https://...), via Wikimedia Commons" license="CC BY-SA 4.0"
-    source="Elaboração própria"
+    source="Arquivo pessoal"
   Com adapted=true, a fonte começa com "Adaptada de".
 
   Wikimedia Commons: autor com link para a página do arquivo no Commons, e a
@@ -37,11 +41,14 @@
     {% endcapture %}
     {% include figure.html n="2" img="9-2.png" caption=caption cite="smith2024" %}
 
-  n, alt, caption, fig, adapted, based_on, license e width são opcionais. Com n="1", a figura
+  n, alt, caption, fig, adapted, based_on, own, ai, license e width são opcionais. Com n="1", a figura
   ganha o endereço #fig1, para links no texto: [Figura 1](#fig1).
+  Sem source, cite, own nem ai, a figura fica sem a linha "Fonte".
   Capa do artigo: o crédito vai no cabeçalho do post, do mesmo jeito:
-    image_source: "Elaboração própria"
-    image_license: "CC BY-SA 4.0"   (só para capas de terceiros)
+    image_own: true
+    image_ai: [ "Gemini", "ChatGPT" ]
+    image_source: "[Autor](https://...), via Wikimedia Commons"   (capas de terceiros,
+    image_license: "CC BY-SA 4.0"                                  com a licença)
   Em caption="...", use aspas curvas “ ”: as retas " encerram o texto.
 {% endcomment %}
 {%- assign fig_source = "" -%}
@@ -71,17 +78,22 @@
       {%- endfor -%}
     {%- endfor -%}
   {%- endcapture -%}
-  {%- capture fig_source -%}
-    {%- if include.based_on -%}
-      {{ include.source | default: "Elaboração própria" | split: " " | join: " " | markdownify | remove: "<p>" | remove: "</p>" | strip }}, baseada em{{ " " }}
-    {%- elsif include.adapted %}Adaptada de {% endif -%}
+  {%- capture fig_link -%}
     <a class="citation" href="#{{ include.cite }}">{{ fig_names }} ({{ fig_year }}{% if include.fig %}, fig. {{ include.fig }}{% endif %})</a>
   {%- endcapture -%}
-{%- elsif include.source -%}
-  {%- comment -%} Junta as linhas: "[texto]" e "(https://...)" podem estar em linhas separadas {%- endcomment -%}
-  {%- assign fig_source = include.source | split: " " | join: " " | replace: "] (http", "](http" | markdownify | remove: "<p>" | remove: "</p>" | strip -%}
+  {%- if include.based_on -%}
+    {%- comment -%} Figura nova dos autores: "Elaboração própria [com auxílio de IA], baseada em ..." {%- endcomment -%}
+    {%- capture fig_own %}{% include credit.html source=include.source ai=include.ai own=true %}{% endcapture -%}
+    {%- assign fig_source = fig_own | strip | append: ", baseada em " | append: fig_link -%}
+  {%- else -%}
+    {%- capture fig_source %}{% include credit.html html=fig_link ai=include.ai %}{% endcapture -%}
+    {%- if include.adapted %}{% assign fig_source = "Adaptada de " | append: fig_source %}{% endif -%}
+  {%- endif -%}
+{%- elsif include.source or include.ai or include.own -%}
+  {%- capture fig_source %}{% include credit.html source=include.source ai=include.ai own=include.own %}{% endcapture -%}
   {%- if include.adapted %}{% assign fig_source = "Adaptada de " | append: fig_source %}{% endif -%}
 {%- endif -%}
+{%- assign fig_source = fig_source | strip -%}
 {%- capture fig_licence %}{% include license.html license=include.license license_url=include.license_url %}{% endcapture -%}
 {%- capture fig_end -%}{{ fig_source }}{{ fig_licence | strip }}{%- endcapture -%}
 {%- assign fig_last = fig_end | strip_html | slice: -1 -%}

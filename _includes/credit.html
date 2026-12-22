@@ -1,0 +1,30 @@
+{% comment %}
+  Texto padrão do crédito de uma imagem, sem o ponto final. Usado por figure.html e
+  pela capa do artigo (image_source, image_own e image_ai no cabeçalho).
+
+  source: texto livre em markdown ("Arquivo pessoal", "[Autor](https://...), via Wikimedia Commons")
+  html:   o mesmo, já em HTML (usado por figure.html para a citação de um artigo)
+  own:    true para "Elaboração própria"
+  ai:     ferramentas de IA, em texto ("Gemini, Claude") ou lista ([ "Gemini", "Claude" ]).
+          Sem source, vira "Elaboração própria com auxílio de inteligência artificial (Claude, Gemini)".
+          As ferramentas saem sempre em ordem alfabética.
+{% endcomment %}
+{%- assign credit_text = "" -%}
+{%- if include.html -%}
+  {%- assign credit_text = include.html | strip -%}
+{%- elsif include.source -%}
+  {%- comment -%} Junta as linhas: "[texto]" e "(https://...)" podem estar em linhas separadas {%- endcomment -%}
+  {%- assign credit_text = include.source | split: " " | join: " " | replace: "] (http", "](http" | markdownify | remove: "<p>" | remove: "</p>" | strip -%}
+{%- elsif include.own or include.ai -%}
+  {%- assign credit_text = "Elaboração própria" -%}
+{%- endif -%}
+{%- if include.ai -%}
+  {%- assign credit_raw = include.ai | join: "," | split: "," -%}
+  {%- capture credit_tools -%}
+    {%- for tool in credit_raw %}{{ tool | strip }}{% unless forloop.last %}|{% endunless %}{% endfor -%}
+  {%- endcapture -%}
+  {%- assign credit_tools = credit_tools | split: "|" | sort | join: ", " -%}
+  {%- if credit_text == "Elaboração própria" %}{% assign credit_sep = " " %}{% else %}{% assign credit_sep = ", " %}{% endif -%}
+  {%- assign credit_text = credit_text | append: credit_sep | append: "com auxílio de inteligência artificial (" | append: credit_tools | append: ")" -%}
+{%- endif -%}
+{{- credit_text -}}
