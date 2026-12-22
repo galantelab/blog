@@ -265,3 +265,14 @@
 [data-theme="dark"] .article-post h2:has(+ ol.bibliography) {
   color: var(--suave);
 }
+
+/* "Voltar ao topo" */
+[data-theme="dark"] .back-to-top {
+  color: var(--tinta);
+  background: var(--azul);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="dark"] .back-to-top:hover {
+  background: #b3e0fb;
+}
