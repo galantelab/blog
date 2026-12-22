@@ -7,7 +7,7 @@ image: assets/images/9.jpg
 image_ai: [ "ChatGPT" ]
 ---
 
-Na mitologia do *doppeltgänger*, do alemão “duplo ambulante”,  as pessoas
+Na mitologia do *doppelgänger*, do alemão “duplo ambulante”,  as pessoas
 poderiam ter uma cópia de si mesmas, um gêmeo do mal, o qual estaria
 relacionado a presságios de má sorte. Há exemplos de *doppelgänger* na arte,
 assim como há testemunhos daqueles que afirmam, categoricamente, terem passado
@@ -19,7 +19,7 @@ presencia, ao passear pelo campo, uma figura idêntica a si mesmo e trajando as
 mesmas roupas. Essa manifestação fantasmagórica foi interpretada de forma
 atônita pela personagem como um aviso de que o seu fim estava próximo.
 
-Um dos casos mais famosos de aparição de *doppeltgänger* remete ao
+Um dos casos mais famosos de aparição de *doppelgänger* remete ao
 ex-presidente dos EUA Abraham Lincoln. Em 1865, poucos dias que antecederam o
 seu assassinato, Lincoln teria visto a própria imagem refletida numa janela do
 segundo andar de um edifício em Washington DC. A preocupação se instaurou de
@@ -46,9 +46,9 @@ se torne uma pessoa melhor, sem jamais ser descoberto como um "outro eu". Essa
 versão transforma o mito, associando-o à proteção e autodescoberta.
 
 Tal qual indivíduos estariam sujeitos a trombar pelas veredas da vida com o
-seu *doppeltgänger*, os genes, especificamente aqueles responsáveis pela
+seu *doppelgänger*, os genes, especificamente aqueles responsáveis pela
 codificação de proteínas, também estariam à mercê da mesma sorte. Mas
-então o que seria um *doppeltgänger* no contexto genômico?
+então o que seria um *doppelgänger* no contexto genômico?
 
 ## Genes codificadores e L1
 
