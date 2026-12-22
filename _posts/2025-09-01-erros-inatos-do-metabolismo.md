@@ -4,7 +4,7 @@ title: "Biologia Molecular e Bioinformática na Investigação dos Erros Inatos 
 author: echaves
 categories: [ "Erros Inatos do Metabolismo", "Biologia Molecular", "Genética" ]
 image: assets/images/14.jpg
-image_source: "Elaboração própria"
+image_own: true
 ---
 
 ## O que são os Erros Inatos do Metabolismo?

@@ -4,7 +4,7 @@ title: "Barbara McClintock: uma cientista muito à frente do seu tempo"
 author: lcoliveira
 categories: [ "DNA", "Elementos Transponíveis", "Genética", "Mulheres Cientistas" ]
 image: assets/images/13.jpg
-image_source: "Elaboração própria com auxílio de inteligência artificial"
+image_ai: [ "ChatGPT", "Claude" ]
 ---
 
 Neste blog, já exploramos diversos temas sobre o fascinante universo

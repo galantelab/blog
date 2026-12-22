@@ -4,7 +4,7 @@ title: "Espelhos do genoma: retrocópias como doppelgängers moleculares"
 author: tmiller
 categories: [ "DNA", "LINE-1", "L1", "Elementos Transponíveis", "Retrocópia" ]
 image: assets/images/9.jpg
-image_source: "Elaboração própria com auxílio de inteligência artificial"
+image_ai: [ "ChatGPT" ]
 ---
 
 Na mitologia do *doppeltgänger*, do alemão “duplo ambulante”,  as pessoas
@@ -71,7 +71,7 @@ se chama **LINE1** (ou apenas **L1** para os íntimos) {% cite kaessmann2009 %}.
             onde nos ribossomos será realizada a sua tradução em proteína."
    source="[National Human Genome Research Institute, NIH]
           (https://commons.wikimedia.org/wiki/File:MRNA-interaction.svg),
-          via Wikimedia Commons"
+          via Wikimedia Commons" ai="Claude, Gemini"
    adapted=true license="CC BY-SA 4.0" %}
 
 O LINE1, da abreviatura em inglês *Long Interspersed Nuclear Element-1*
@@ -110,7 +110,7 @@ proteínas supracitadas.
             Essa é a reação reversa da transcrição DNA->RNA e por isso é chamada de
             retrotranscrição. (G) Então uma nova cópia de L1 é concluída. Essa
             cópia pode ser íntegra ou truncada."
-   source="Elaboração própria com auxílio de inteligência artificial (Claude)"
+   ai="Claude"
    cite="viollet2014" fig="1" based_on=true %}
 
 As proteínas ORF1p e ORF2p, após a sua síntese, conseguem interagir com o

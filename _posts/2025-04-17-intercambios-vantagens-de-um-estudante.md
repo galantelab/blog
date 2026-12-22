@@ -4,7 +4,7 @@ title: "Intercâmbios: as vantagens educacionais, científicas e culturais sob a
 author: fferreira
 categories: [ "Intercâmbio", "Oportunidade", "Carreira" ]
 image: assets/images/12.jpg
-image_source: "Elaboração própria com auxílio de inteligência artificial"
+image_ai: [ "Claude", "Gemini" ]
 ---
 
 Sua próxima viagem está mais perto do que você imagina - prepare-se para
@@ -75,7 +75,7 @@ um e essa não seria a viagem da sua vida!
 {% include figure.html n="1" img="12-1.jpg"
    alt="Jovem aguardando o seu embarque no avião"
    caption="O sonho de estudar no exterior só depende de você!"
-   source="Elaboração própria com auxílio de inteligência artificial (Dall-E)" %}
+   ai="ChatGPT" %}
 
 ## Documentação e vistos: o que você precisa saber
 
@@ -309,7 +309,7 @@ juntos a Chicago e Nova York ([Figura 3](#fig3)). Em paralelo a tudo isso, tamb�
    alt="Foto do autor no estilo Studio Ghibli"
    caption="Um feliz estudante de pós-graduação com sua namorada na Geisel Library
             ponto turístico da UCSD e de San Diego."
-   source="Arquivo pessoal, modificada com inteligência artificial (Dall-E)" %}
+   source="Arquivo pessoal" ai="ChatGPT" %}
 
 A rotina do laboratório não era diferente: o ritmo também era intenso. Eu
 era o único bioinformata do grupo, o que significava muitos projetos e

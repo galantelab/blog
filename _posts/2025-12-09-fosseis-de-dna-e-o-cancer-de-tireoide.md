@@ -4,7 +4,7 @@ title: "Fósseis de DNA e o câncer de tireoide: a descoberta que pode mudar o j
 author: ndalessandre
 categories: [ "Câncer", "Câncer de Tireoide", "HERV", "ERV", "LINE-1", "L1" ]
 image: assets/images/17.jpg
-image_source: "Elaboração própria com auxílio de inteligência artificial"
+image_ai: [ "Gemini" ]
 ---
 
 O câncer de tireoide é o câncer endócrino mais comum e, na maioria dos casos, o

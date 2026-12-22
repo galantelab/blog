@@ -4,7 +4,7 @@ title: "Chumbo, cérebro e evolução: como a exposição ambiental pode ter mol
 author: fferreira
 categories: [ "Cérebro", "Evolução", "FOXP2", "NOVA1" ]
 image: assets/images/19.jpg
-image_source: "Elaboração própria com auxílio de inteligência artificial"
+image_ai: [ "Gemini" ]
 ---
 
 Quando pensamos na evolução do cérebro humano, geralmente lembramos de fatores
@@ -85,7 +85,7 @@ sapiens*) habitavam determinadas regiões ricas em chumbo no solo ou na água
             que afeta a regulação do gene <i>FOXP2</i>, essencial para o desenvolvimento da
             linguagem. Essas diferenças genéticas podem ter contribuído para uma maior
             resiliência do cérebro humano moderno diante desse tipo de estresse ambiental."
-   source="Elaboração própria com auxílio de inteligência artificial (Nano Banana)"
+   ai="Claude, Gemini"
    cite="boyau2025" based_on=true %}
 
 <mark>Esses episódios poderiam coincidir com janelas críticas do desenvolvimento

@@ -4,7 +4,7 @@ title: "Retrocópias: um elemento à deriva, ou o tesouro do mapa genômico?"
 author: hconceicao
 categories: [ "DNA", "Elementos Transponíveis", "Retrocópia" ]
 image: assets/images/7.jpg
-image_source: "Elaboração própria com auxílio de inteligência artificial"
+image_ai: [ "ChatGPT" ]
 ---
 
 Quando pensamos no genoma humano, logo nos vem à mente a ideia de genes que

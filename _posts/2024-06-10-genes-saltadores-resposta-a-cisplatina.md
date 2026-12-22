@@ -4,7 +4,7 @@ title: "Genes saltadores e a resposta à cisplatina em câncer de ovário"
 author: dmombach
 categories: [ "Elementos Transponíveis", "Câncer", "Cisplatina" ]
 image: assets/images/8.jpg
-image_source: "Elaboração própria com auxílio de inteligência artificial"
+image_ai: [ "ChatGPT" ]
 ---
 
 Anteriormente, no post [“O que são os 'genes saltadores' e como eles podem

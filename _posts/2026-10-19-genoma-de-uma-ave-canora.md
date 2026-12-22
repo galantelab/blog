@@ -4,7 +4,7 @@ title: "O genoma completo de uma ave canora"
 author: lcoliveira
 categories: [ "Ave Canora", "Taeniopygia guttata", "Centrômeros", "Sequenciamento" ]
 image: assets/images/21.jpg
-image_source: "Elaboração própria com auxílio de inteligência artificial"
+image_ai: [ "Claude" ]
 ---
 
 Depois de falarmos aqui no blog sobre elementos transponíveis, retrocópias e
@@ -35,7 +35,7 @@ caminho.
 {% include figure.html n="1" img="21-1.png"
    alt="Representação do pássaro diamante-mandarim (Taeniopygia guttata)"
    caption="Representação do pássaro diamante-mandarim (Taeniopygia guttata)."
-   source="Elaboração própria com auxílio de inteligência artificial (Dall-E)" %}
+   ai="Claude" %}
 
 Se você nunca ouviu falar dele, o **diamante-mandarim** é aquele passarinho
 pequeno e cheio de gorjeios. Ele é um dos
@@ -108,7 +108,7 @@ microscópio.
 {% include figure.html n="2" img="21-2.png"
    alt="Os três tipos de cromossomos do diamante-mandarim"
    caption="Comparação dos três tipos de cromossomos do diamante-mandarim."
-   source="Elaboração própria" %}
+   ai="Claude" %}
 
 Esses cromossomos pequenos são ricos em genes, ricos em GC (guanina e citosina)
 e cheios de sequências repetitivas, uma combinação que historicamente quebra a
@@ -134,7 +134,7 @@ aqui](https://doi.org/10.1016/j.cell.2026.07.018).
 {% include figure.html n="3" img="21-3.png"
    alt="Comparação esquemática do genoma anterior e o novo genoma T2T"
    caption="Comparação esquemática do genoma anterior (com lacunas) e o novo genoma T2T (completo)."
-   source="Elaboração própria" %}
+   ai="Claude" %}
 
 Alguns destaques:
 
@@ -162,12 +162,12 @@ eucromatina e termina em outro telômero, sempre na mesma ordem.
 {% include figure.html n="4" img="21-4.png"
    alt="O satélite centromérico Tgut716A e o complexo do cinetocoro"
    caption="Representação do satélite centromérico Tgut716A e o complexo do cinetocoro."
-   source="Elaboração própria" %}
+   ai="Claude" %}
 
 {% include figure.html n="5" img="21-5.png"
    alt="O modelo TCHEST de organização dos cromossomos-ponto"
    caption="Representação do modelo TCHEST de organização dos cromossomos-ponto."
-   source="Elaboração própria" %}
+   ai="Claude" %}
 
 ## E as retrocópias?
 

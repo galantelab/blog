@@ -4,7 +4,7 @@ title: "Descobertas sobre o perfil de risco de câncer em portadores da variante
 author: pgalante
 categories: [ "Câncer", "Variante Genética", "TP53", "Brasil" ]
 image: assets/images/11.jpg
-image_source: "Elaboração própria com auxílio de inteligência artificial"
+image_ai: [ "ChatGPT" ]
 ---
 
 Um estudo publicado neste mês de Fevereiro {% cite galante2025 -A %} pelo nosso grupo na revista

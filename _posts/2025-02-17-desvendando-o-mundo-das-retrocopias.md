@@ -4,7 +4,7 @@ title: "Desvendando o mundo surpreendente das retrocópias"
 author: hconceicao
 categories: [ "Diversidade", "Retrocópia", "Banco de Dados" ]
 image: assets/images/10.jpg
-image_source: "Elaboração própria com auxílio de inteligência artificial"
+image_own: true
 ---
 
 Você sabia que nosso genoma é cheio de surpresas e histórias incríveis? Por

@@ -4,7 +4,7 @@ title: "A Fascinante Herança dos Retrovírus Incorporados ao Genoma Humano"
 author: ndalessandre
 categories: [ "Retrovirus", "ERV", "DNA" ]
 image: assets/images/5.jpg
-image_source: "Elaboração própria com auxílio de inteligência artificial"
+image_ai: [ "ChatGPT" ]
 ---
 
 Bem-vindos a uma jornada pelo nosso DNA (nosso Genoma), onde se fala muito

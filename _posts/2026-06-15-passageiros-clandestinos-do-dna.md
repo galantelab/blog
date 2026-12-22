@@ -4,7 +4,7 @@ title: "Os 'Passageiros Clandestinos' do Nosso DNA: Como Genes Saltadores Podem 
 author: ndalessandre
 categories: [ "Câncer", "Elementos Transponíveis", "LINE-1", "L1" ]
 image: assets/images/20.jpg
-image_source: "Elaboração própria com auxílio de inteligência artificial"
+image_ai: [ "Claude", "Gemini" ]
 ---
 
 Você já imaginou que dentro do nosso próprio código genético existem
