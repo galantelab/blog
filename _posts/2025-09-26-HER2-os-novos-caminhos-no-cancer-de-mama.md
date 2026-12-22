@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "HER2, splicing alternativo e os novos caminhos dos ADCs no câncer de mama"
+description: >-
+  O gene HER2 pode gerar dezenas de versões por splicing alternativo,
+  segundo estudo do nosso grupo. Veja como isso pode mudar o uso de ADCs
+  no câncer de mama.
 author: gguardia
 categories: [ "Câncer", "Câncer de Mama", "HER2", "Splicing", "ADC" ]
 image: assets/images/15.jpg

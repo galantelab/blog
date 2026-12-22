@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "A odisseia do Projeto Genoma Humano e como os resultados deste projeto vêm mudando o nosso mundo"
+description: >-
+  O que foi o Projeto Genoma Humano, como ele leu os 3 bilhões de letras
+  do nosso DNA e de que forma seus resultados mudaram a ciência e a
+  medicina.
 author: pgalante
 categories: [ "DNA", "Projeto Genoma Humano", "NGS" ]
 image: assets/images/2.jpg

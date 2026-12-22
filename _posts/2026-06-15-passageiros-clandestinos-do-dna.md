@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "Os \"passageiros clandestinos\" do nosso DNA: como genes saltadores podem estar ligados ao câncer"
+description: >-
+  Nossa revisão explica como o LINE-1, um gene saltador que ocupa 17% do
+  genoma, pode contribuir para cânceres dependentes de hormônios e abrir
+  novos caminhos de tratamento.
 author: ndalessandre
 categories: [ "Câncer", "Elementos Transponíveis", "LINE-1", "L1" ]
 image: assets/images/20.jpg

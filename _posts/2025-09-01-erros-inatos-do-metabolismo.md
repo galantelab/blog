@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "Biologia molecular e bioinformática na investigação dos erros inatos do metabolismo"
+description: >-
+  O que são os erros inatos do metabolismo e como a bioinformática e as
+  tecnologias multiômicas estão acelerando o diagnóstico dessas doenças
+  genéticas.
 author: echaves
 categories: [ "Erros Inatos do Metabolismo", "Biologia Molecular", "Genética" ]
 image: assets/images/14.jpg

@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "Divulgação científica"
+description: >-
+  Por que levar a ciência para fora dos laboratórios importa: como a
+  divulgação científica desperta a curiosidade, combate a desinformação e
+  inspira novos cientistas.
 author: tmiller
 categories: [ "Ciência" ]
 image: assets/images/1.jpg

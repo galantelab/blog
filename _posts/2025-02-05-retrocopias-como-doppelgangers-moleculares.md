@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "Espelhos do genoma: retrocópias como doppelgängers moleculares"
+description: >-
+  Do mito do duplo ambulante ao DNA: como o elemento L1 cria retrocópias,
+  cópias de genes que podem gerar novidades evolutivas ou contribuir para
+  doenças.
 author: tmiller
 categories: [ "DNA", "LINE-1", "L1", "Elementos Transponíveis", "Retrocópia" ]
 image: assets/images/9.jpg

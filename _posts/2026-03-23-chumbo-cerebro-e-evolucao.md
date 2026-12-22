@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "Chumbo, cérebro e evolução: como a exposição ambiental pode ter moldado a mente humana"
+description: >-
+  Estudo com participação do nosso grupo sugere que a exposição ao chumbo
+  ao longo de 2 milhões de anos pode ter influenciado a evolução do
+  cérebro humano e da linguagem.
 author: fferreira
 categories: [ "Cérebro", "Evolução", "FOXP2", "NOVA1" ]
 image: assets/images/19.jpg

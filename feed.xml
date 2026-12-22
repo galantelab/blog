@@ -44,7 +44,7 @@ permalink: /feed.xml
     <category term="{{ category | xml_escape }}"/>
     {%- endfor %}
     <rights>https://creativecommons.org/licenses/by/4.0/</rights>
-    <summary>{{ post.excerpt | strip_html | normalize_whitespace | xml_escape }}</summary>
+    <summary>{% if post.description %}{{ post.description | xml_escape }}{% else %}{{ post.excerpt | strip_html | normalize_whitespace | xml_escape }}{% endif %}</summary>
     {%- if post.image %}
     <media:thumbnail url="{{ post.image | absolute_url }}"/>
     <media:content medium="image" url="{{ post.image | absolute_url }}"/>

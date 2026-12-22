@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "Fósseis de DNA e o câncer de tireoide: a descoberta que pode mudar o jogo"
+description: >-
+  Elementos genéticos antigos, como o LINE-1, despertam em tumores
+  agressivos de tireoide. Nosso estudo sugere que remédios contra o HIV
+  podem ajudar a frear esse processo.
 author: ndalessandre
 categories: [ "Câncer", "Câncer de Tireoide", "HERV", "ERV", "LINE-1", "L1" ]
 image: assets/images/17.jpg

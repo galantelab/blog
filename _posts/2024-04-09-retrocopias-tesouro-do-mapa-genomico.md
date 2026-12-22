@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "Retrocópias: um elemento à deriva, ou o tesouro do mapa genômico?"
+description: >-
+  Como retrocópias, cópias de genes feitas a partir do RNA, dão origem a
+  novos microRNAs no genoma humano, os retro-miRs, ativos em tecidos
+  normais e no câncer.
 author: hconceicao
 categories: [ "DNA", "Elementos Transponíveis", "Retrocópia" ]
 image: assets/images/7.jpg

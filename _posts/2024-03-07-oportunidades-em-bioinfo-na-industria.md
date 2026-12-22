@@ -1,6 +1,9 @@
 ---
 layout: post
 title: "Oportunidades em bioinformática na indústria, mesmo para quem ainda não está graduado"
+description: >-
+  Um relato de carreira em bioinformática na indústria, com dicas práticas
+  para quem busca uma oportunidade, mesmo antes de terminar a graduação.
 author: voliveira
 categories: [ "Bioinformática", "Oportunidade", "Carreira" ]
 image: assets/images/6.jpg

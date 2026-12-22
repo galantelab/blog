@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "A fascinante herança dos retrovírus incorporados ao genoma humano"
+description: >-
+  Cerca de 8% do nosso DNA vem de retrovírus que infectaram nossos
+  ancestrais. Conheça esses retrovírus endógenos e seu papel na evolução e
+  em doenças humanas.
 author: ndalessandre
 categories: [ "Retrovirus", "ERV", "DNA" ]
 image: assets/images/5.jpg

@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "Intercâmbios: as vantagens educacionais, científicas e culturais sob a ótica das experiências de um estudante"
+description: >-
+  Como planejar um intercâmbio acadêmico, da escolha do laboratório aos
+  vistos, com o relato de um estudante na graduação e na pós-graduação e
+  10 dicas práticas.
 author: fferreira
 categories: [ "Intercâmbio", "Oportunidade", "Carreira" ]
 image: assets/images/12.jpg

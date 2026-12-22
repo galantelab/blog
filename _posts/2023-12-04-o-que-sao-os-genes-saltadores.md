@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "O que são os \"genes saltadores\" e como eles podem ser aliados na luta contra o câncer"
+description: >-
+  O que são os genes saltadores, descobertos por Barbara McClintock no
+  milho, e como alguns deles podem ajudar o sistema imune a combater o
+  câncer.
 author: dmombach
 categories: [ "Elementos Transponíveis", "Câncer", "DNA" ]
 image: assets/images/3.jpg

@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "A navalha e o labirinto: neurodegeneração, simplificação e o lugar da inteligência artificial"
+description: >-
+  Por que a simplificação é útil, mas insuficiente, para entender doenças
+  neurodegenerativas, e como a inteligência artificial pode ajudar a lidar
+  com sua complexidade.
 author: lfarina
 categories: [ "Heterogeneidade", "Inteligência Artificial", "Neurodegeneração" ]
 image: assets/images/16.jpg

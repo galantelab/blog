@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "Barbara McClintock: uma cientista muito à frente do seu tempo"
+description: >-
+  A vida de Barbara McClintock, que descobriu os genes saltadores no
+  milho, enfrentou o ceticismo da comunidade científica e recebeu sozinha
+  o Nobel em 1983.
 author: lcoliveira
 categories: [ "DNA", "Elementos Transponíveis", "Genética", "Mulheres Cientistas" ]
 image: assets/images/13.jpg

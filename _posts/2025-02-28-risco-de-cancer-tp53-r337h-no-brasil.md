@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "Descobertas sobre o perfil de risco de câncer em portadores da variante genética TP53 R337H no Brasil"
+description: >-
+  Estudo do nosso grupo com brasileiros portadores da variante TP53 R337H
+  mostra quais cânceres são mais frequentes, quando surgem e o que isso
+  muda na prevenção.
 author: pgalante
 categories: [ "Câncer", "Variante Genética", "TP53", "Brasil" ]
 image: assets/images/11.jpg

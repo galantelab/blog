@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "Genes saltadores e a resposta à cisplatina em câncer de ovário"
+description: >-
+  Transposons podem regular genes ligados à resposta à cisplatina no
+  câncer de ovário, segundo estudo do nosso grupo. Entenda o que isso pode
+  significar para a clínica.
 author: dmombach
 categories: [ "Elementos Transponíveis", "Câncer", "Cisplatina" ]
 image: assets/images/8.jpg

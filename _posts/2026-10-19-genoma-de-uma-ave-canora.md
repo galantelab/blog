@@ -1,6 +1,10 @@
 ---
 layout: post
 title: "O genoma completo de uma ave canora"
+description: >-
+  Publicamos o primeiro genoma completo, de ponta a ponta, de uma ave
+  canora, o diamante-mandarim, revelando milhares de genes antes
+  invisíveis e novas retrocópias.
 author: lcoliveira
 categories: [ "Ave Canora", "Taeniopygia guttata", "Centrômeros", "Sequenciamento" ]
 image: assets/images/21.jpg
