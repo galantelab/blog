@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "O que são os 'genes saltadores' e como eles podem ser aliados na luta contra o câncer"
+title: "O que são os \"genes saltadores\" e como eles podem ser aliados na luta contra o câncer"
 author: dmombach
 categories: [ "Elementos Transponíveis", "Câncer", "DNA" ]
 image: assets/images/3.jpg

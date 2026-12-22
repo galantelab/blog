@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Biologia Molecular e Bioinformática na Investigação dos Erros Inatos do Metabolismo"
+title: "Biologia molecular e bioinformática na investigação dos erros inatos do metabolismo"
 author: echaves
 categories: [ "Erros Inatos do Metabolismo", "Biologia Molecular", "Genética" ]
 image: assets/images/14.jpg

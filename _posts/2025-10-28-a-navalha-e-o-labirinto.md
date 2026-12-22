@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "A navalha e o labirinto: neurodegeneração, simplificação e o lugar da Inteligência Artificial"
+title: "A navalha e o labirinto: neurodegeneração, simplificação e o lugar da inteligência artificial"
 author: lfarina
 categories: [ "Heterogeneidade", "Inteligência Artificial", "Neurodegeneração" ]
 image: assets/images/16.jpg

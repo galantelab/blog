@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Os 'Passageiros Clandestinos' do Nosso DNA: Como Genes Saltadores Podem Estar Ligados ao Câncer"
+title: "Os \"passageiros clandestinos\" do nosso DNA: como genes saltadores podem estar ligados ao câncer"
 author: ndalessandre
 categories: [ "Câncer", "Elementos Transponíveis", "LINE-1", "L1" ]
 image: assets/images/20.jpg

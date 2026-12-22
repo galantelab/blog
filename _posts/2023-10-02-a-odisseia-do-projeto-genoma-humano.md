@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "A odisseia do Projeto Genoma Humano e como os resultados deste projeto vem mudando o nosso mundo"
+title: "A odisseia do Projeto Genoma Humano e como os resultados deste projeto vêm mudando o nosso mundo"
 author: pgalante
 categories: [ "DNA", "Projeto Genoma Humano", "NGS" ]
 image: assets/images/2.jpg

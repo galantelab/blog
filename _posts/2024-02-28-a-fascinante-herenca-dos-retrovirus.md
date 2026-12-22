@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "A Fascinante Herança dos Retrovírus Incorporados ao Genoma Humano"
+title: "A fascinante herança dos retrovírus incorporados ao genoma humano"
 author: ndalessandre
 categories: [ "Retrovirus", "ERV", "DNA" ]
 image: assets/images/5.jpg
