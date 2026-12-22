@@ -58,12 +58,11 @@ biologia).
 McClintock obteve **bacharelado**, **mestrado** e **doutorado** em botânica pela
 própria Cornell, e se tornou uma das pioneiras da **citogenética moderna**.
 
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/13-1.jpg" alt="Fig1">
-  <figcaption>
-    <b>Fonte</b>: Foto de Barbara McClintock em seu laboratório em Cold Spring Harbor, 1947. Disponível em The Nobel Prize gallery.
-  </figcaption>
-</figure>
+{% include figure.html n="1" img="13-1.jpg"
+   alt="Barbara McClintock em seu laboratório"
+   caption="Foto de Barbara McClintock em seu laboratório em Cold Spring Harbor, 1947."
+   source="Smithsonian Institution Archives / Science Service (1947), restauração de Adam Cuerden, via Wikimedia Commons"
+   license="domínio público" %}
 
 ## A Escolha pelo Milho e a Paixão pelo Detalhe
 
@@ -81,14 +80,6 @@ notou algo estranho: **padrões de coloração que mudavam de forma
 instável entre as gerações**. Isso não era esperado. Não eram
 mutações clássicas, como os padrões descritos em moscas e outras
 espécies na época. Era algo novo.
-
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/13-2.jpg" alt="Fig2">
-  <figcaption>
-    <b>Fonte</b>:Cold Spring Harbor Laboratory. Barbara McClintock em um dos campos
-    de milho no Laboratório Cold Spring Harbor.
-  </figcaption>
-</figure>
 
 ## A Descoberta dos Genes Saltadores
 
@@ -109,14 +100,6 @@ O que ela descobriu antecipava conceitos fundamentais da **genética,
 da epigenética e até da engenharia genética moderna**. Mas, na sua
 época, a comunidade científica não estava pronta para reconhecer e
 aceitar este conhecimento completamente novo.
-
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/13-3.jpg" alt="Fig3">
-  <figcaption>
-    <b>Fonte</b>: Ilustração por Taeah Kim. Representação das observações de Barbara McClintock
-    sobre os elementos transponíveis Ac/Ds e seus efeitos no fenótipo do milho.
-  </figcaption>
-</figure>
 
 ## O Silêncio da Comunidade Científica
 
@@ -151,13 +134,6 @@ Nacional de Ciências** (1970), **Prêmio Wolf de Medicina** (1981) e o
 **Prêmio Albert Lasker de Pesquisa Médica Básica** (1981),
 consolidando-se como uma das maiores cientistas do século XX.
 
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/13-4.jpg" alt="Fig4">
-  <figcaption>
-    <b>Fonte</b>: Cold Spring Harbor laboratory. Barbara McClintock recebendo o Prêmio Nobel em 1983.
-  </figcaption>
-</figure>
-
 ## Um Legado que Vai Além da Genética
 
 Barbara McClintock morreu em 1992, aos 90 anos. Sua descoberta dos
@@ -178,14 +154,6 @@ do que sua grande descoberta científica, mais do que o Nobel, ela me
 inspira — e inspira tantos outros cientistas — com sua
 perseverança, sua humildade e sua paixão genuína pela ciência.
 Meus mais sinceros agradecimentos a ela.
-
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/13-5.jpg" alt="Fig5">
-  <figcaption>
-    <b>Fonte</b>: Foto de Barbara McClintock em seu laboratório em Cold Spring Harbor, 1963.
-    Disponível em The Nobel Prize gallery.
-  </figcaption>
-</figure>
 
 ## Referências
 

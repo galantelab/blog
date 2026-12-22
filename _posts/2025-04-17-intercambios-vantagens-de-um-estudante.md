@@ -12,29 +12,17 @@ pensando, assim como eu já fizera em diversas ocasiões: “E se eu fizesse um
 intercâmbio?”. Bem, a boa notícia é que não estamos sozinhos! Aliás,
 longe disso. Segundo a “Associação Brasileira de Agências de Intercâmbio
 (Belta)”, pouco mais de 455 mil estudantes brasileiros participaram de
-programas de intercâmbio em 2022 ([Figura 1](#fig1)), o que representa um aumento de
-cerca de 18% em relação ao nebuloso período pré-pandemia (FONTE: [CNN Brasil](https://www.cnnbrasil.com.br/viagemegastronomia/viagem/canada-e-o-pais-preferido-dos-brasileiros-para-intercambio-confira-ranking/)).
+programas de intercâmbio em 2022, o que representa um aumento de
+cerca de 18% em relação ao nebuloso período pré-pandemia
+([CNN Brasil](https://www.cnnbrasil.com.br/viagemegastronomia/viagem/canada-e-o-pais-preferido-dos-brasileiros-para-intercambio-confira-ranking/)).
 Por sinal, se a COVID-19 trouxe algum benefício, com certeza um deles
 foi deixar a **ciência ainda mais em evidência** - basta ver, por exemplo, o
 impressionante (e empolgante) avanço das vacinas de mRNA, tanto em termos de
-velocidade, quanto de modernismo! Consequentemente, os números não mentem,
-conforme discriminado no gráfico de barras abaixo, mostrando os destinos mais
-populares entre os estudantes brasileiros.
-
-<figure id="fig1" style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/12-1.png" alt="Fig1">
-  <figcaption>
-    <b>Figura 1</b>: Gráfico de barras mostrando os principais destinos
-    escolhidos pelos estudantes brasileiros que desejam realizar um intercâmbio.
-    Tradição, excelência acadêmica, qualidade de vida, segurança, oportunidades
-    educacionais e experiências culturais são os principais motivos para a escolha
-    dos países mostrados na figura.
-  </figcaption>
-</figure>
+velocidade, quanto de modernismo!
 
 ## A viagem (acadêmica) dos sonhos: você está pronto?
 
-Imagine que você está planejando a viagem dos seus sonhos ([Figura 2](#fig2)).
+Imagine que você está planejando a viagem dos seus sonhos ([Figura 1](#fig1)).
 Diversas dúvidas vem à cabeça: Para onde vou? Com quem vou? Quais lugares
 visitaria? Em que hotel vou ficar? O que vou comer? Quanto dinheiro preciso
 levar? Quais documentos preciso arrumar? Entre muitas outras. Escolher a
@@ -51,14 +39,14 @@ certamente será uma experiência única na sua vida e que lhe trará muitos
 ganhos, não apenas no âmbito profissional, como também uma jornada marcante
 em termos pessoais! E, pelo visto, muitos estudantes têm tomado essa decisão.
 Em Portugal, por exemplo, os brasileiros já somam 26% dos universitários
-estrangeiros (FONTE: [Consultor Jurídico](https://www.conjur.com.br/2024-fev-14/brasileiros-sao-26-dos-universitarios-estrangeiros-em-portugal/)).
+estrangeiros ([Consultor Jurídico](https://www.conjur.com.br/2024-fev-14/brasileiros-sao-26-dos-universitarios-estrangeiros-em-portugal/)).
 Você, como bom cientista, pode
 achar que esse número é apenas devido ao fácil acesso da língua, já que
 ambos falam português. Então vamos para um país cuja língua materna seja a
 inglesa, como os EUA. Em 2023, nosso país registrou mais de 16 mil alunos
 matriculados em cursos de graduação e pós-graduação, totalizando, à
 época, pouco mais de 40 mil no total, com um aumento de 10% em relação ao
-ano anterior (FONTE: [Gazeta Brazilian News](https://www.gazetanews.com/imigracao/2024/11/491395-numero-de-brasileiros-em-escolas-e-universidades-dos-eua-atinge-recorde.html)).
+ano anterior ([Gazeta Brazilian News](https://www.gazetanews.com/imigracao/2024/11/491395-numero-de-brasileiros-em-escolas-e-universidades-dos-eua-atinge-recorde.html)).
 Para se ter uma ideia, pasmem,
 esse número é quase o do país vizinho, o Canadá, o qual possui pouco mais
 de 43 mil matrículas. Estudar inglês tem se tornado cada vez mais popular
@@ -83,12 +71,10 @@ relativamente mais “automáticas”, mas não se engane! Se fosse uma viagem
 fácil, a passeio, qualquer um faria, não é mesmo? Mas você não é qualquer
 um e essa não seria a viagem da sua vida!
 
-<figure id="fig2" style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/12-2.jpg" alt="Fig2">
-  <figcaption>
-    <b>Figura 2</b>: O sonho de estudar no exterior só depende de você!
-  </figcaption>
-</figure>
+{% include figure.html n="1" img="12-1.jpg"
+   alt="Jovem aguardando o seu embarque no avião"
+   caption="O sonho de estudar no exterior só depende de você!"
+   source="Elaboração própria com auxílio de inteligência artificial (Dall-E)" %}
 
 ## Documentação e vistos: o que você precisa saber
 
@@ -111,7 +97,7 @@ através do [site do governo](https://www.gov.br/pf/pt-br/assuntos/passaporte/ol
 junto à polícia federal!), <mark>de cara já lhe aviso
 que você deve dar uma atenção especial ao visto, no caso de uma ida aos EUA,
 pois a procura no Brasil é muito grande</mark>. No meio do ano passado, por exemplo,
-a emissão cresceu 35% (FONTE: [Panrotas](https://www.panrotas.com.br/destinos/pesquisas-e-estatisticas/2024/09/emissao-de-vistos-americanos-para-brasileiros-cresce-35-em-julho_209647.html)).
+a emissão cresceu 35% ([Panrotas](https://www.panrotas.com.br/destinos/pesquisas-e-estatisticas/2024/09/emissao-de-vistos-americanos-para-brasileiros-cresce-35-em-julho_209647.html)).
 Felizmente, a grande maioria das
 emissões são referentes ao visto de turismo e negócios (B1/B2),
 representando mais de 90% dos casos (para a lista completa de tipos de visto,
@@ -256,7 +242,7 @@ buscar um estágio em Bioinformática. Recusei uma primeira oportunidade que
 não atendia esse critério e fiquei sem apoio da outra responsável pela
 disciplina mencionada. Me desesperei, mas não desisti: encontrei, por conta
 própria, uma vaga no [Cincinnati Children’s Hospital Medical Center (CCHMC)](https://www.cincinnatichildrens.org/),
-com o Dr. Long (Jason) Lu ([Figura 3](#fig3)). Lá, durante 6 meses, aprendi o básico
+com o Dr. Long (Jason) Lu ([Figura 2](#fig2)). Lá, durante 6 meses, aprendi o básico
 de *Linux (bash)*, *Python* (“não usamos *Java* aqui, então aprenda ou *Python* ou
 *Perl*”), análise de enriquecimento e trabalho em grupo em outros projetos. De
 quebra, tive a oportunidade de conhecer melhor a cultura chinesa, já que a
@@ -267,12 +253,10 @@ com ele)! Essa experiência me mostrou claramente o **poder da convicção**;
 <mark>portanto, confie em seus instintos, mas sempre tenha a humildade de ouvir e
 aprender</mark>.
 
-<figure id="fig3" style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/12-3.jpg" alt="Fig3">
-  <figcaption>
-    <b>Figura 3</b>: Um feliz estudante de graduação em seu local de estágio (arquivo pessoal).
-  </figcaption>
-</figure>
+{% include figure.html n="2" img="12-2.jpg"
+   alt="Autor em frente ao seu prédio de estágio"
+   caption="Um feliz estudante de graduação em seu local de estágio."
+   source="Arquivo pessoal" %}
 
 Essa vivência foi transformadora em todos os sentidos. Mais do que um
 intercâmbio acadêmico, foi um mergulho em novas culturas, desafios e
@@ -286,7 +270,7 @@ mesma pessoa!
 Minha segunda experiência de intercâmbio aconteceu durante o doutorado, entre
 setembro de 2023 e setembro de 2024, quando fui para San Diego, na Califórnia -
 que juntamente com Flórida e Nova Iorque são os estados que mais recebem
-estudantes brasileiros (FONTE: [Gazeta Brazilian News](https://www.gazetanews.com/imigracao/2024/11/491395-numero-de-brasileiros-em-escolas-e-universidades-dos-eua-atinge-recorde.html)).
+estudantes brasileiros ([Gazeta Brazilian News](https://www.gazetanews.com/imigracao/2024/11/491395-numero-de-brasileiros-em-escolas-e-universidades-dos-eua-atinge-recorde.html)).
 Tive o privilégio de trabalhar no laboratório do Dr. Alysson R. Muotri, na [University of California San Diego (UCSD)](https://www.ucsd.edu/),
 localizado no ["Sanford Consortium for Regenerative Medicine”](https://www.sanfordconsortium.org/),
 através do programa [BEPE](https://fapesp.br/bolsas/bepe) da [FAPESP](https://fapesp.br/).
@@ -318,16 +302,13 @@ quando conectada a redes globais de excelência. De quebra, ao longo do ano
 pude explorar praias, restaurantes e viajar no Natal e ano novo com meus pais e
 namorada para pontos turísticos de San Diego e da Califórnia, como Los
 Angeles - uma tradição que repetimos desde a primeira viagem, quando fomos
-juntos a Chicago e Nova York ([Figura 4](#fig4)). Em paralelo a tudo isso, também.
+juntos a Chicago e Nova York ([Figura 3](#fig3)). Em paralelo a tudo isso, também.
 
-<figure id="fig4" style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/12-4.jpg" alt="Fig4">
-  <figcaption>
-    <b>Figura 4</b>: Um feliz estudante de pós-graduação com sua namorada na “Geisel Library”,
-    ponto turístico da UCSD e de San Diego (arquivo pessoal, modificado com o
-    [chatGPT](https://chatgpt.com/) ao estilo “Studio Ghibli”).
-  </figcaption>
-</figure>
+{% include figure.html n="3" img="12-3.jpg"
+   alt="Foto do autor no estilo Studio Ghibli"
+   caption="Um feliz estudante de pós-graduação com sua namorada na Geisel Library
+            ponto turístico da UCSD e de San Diego."
+   source="Arquivo pessoal, modificada com inteligência artificial (Dall-E)" %}
 
 A rotina do laboratório não era diferente: o ritmo também era intenso. Eu
 era o único bioinformata do grupo, o que significava muitos projetos e
@@ -367,7 +348,7 @@ em Nova York. Até então eu já tinha ido em diversos congressos científicos,
 mas nada se compara com esse, não somente por ser internacional, mas pela sua
 magnitude. O nível das palestras, dos pesquisadores (até mesmo o Svante
 Pääbo, ganhador do prêmio Nobel de Fisiologia ou Medicina apenas 3 anos
-antes, em 2022, estava presente - [Figura 5](#fig5)), das pesquisas, dos posters, da
+antes, em 2022, estava presente - [Figura 4](#fig4)), das pesquisas, dos posters, da
 estrutura, tudo era de uma qualidade que ainda não tinha experimentado. Isso
 tudo me deixou ainda mais motivado em mostrar meu trabalho (na forma de
 pôster) para a comunidade, como por exemplo a editora assistente sênior da
@@ -417,14 +398,12 @@ vida:
 - Participação em eventos acadêmicos e culturais.
 - Colaborações internacionais.
 
-<figure id="fig5" style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/12-5.jpg" alt="Fig5">
-  <figcaption>
-    <b>Figura 5</b>: Foto com Svante Pääbo, ganhador do prêmio Nobel de Fisiologia ou Medicina em 2022,
-    durante sessão de pôster, na qual apresentava meu trabalho, no congresso “Biology of Genomes” no CSHL
-    em 2024 (arquivo pessoal).
-  </figcaption>
-</figure>
+{% include figure.html n="4" img="12-4.jpg"
+   alt="Foto do autor com Svante Pääbo"
+   caption="Foto com Svante Pääbo, ganhador do prêmio Nobel de Fisiologia ou Medicina em 2022,
+            durante sessão de pôster, na qual apresentava meu trabalho, no congresso 'Biology of Genomes' no CSHL
+            em 2024."
+   source="Arquivo pessoal" %}
 
 ## 10 dicas práticas para um intercâmbio bem-sucedido
 

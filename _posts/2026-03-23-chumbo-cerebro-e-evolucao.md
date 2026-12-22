@@ -72,22 +72,20 @@ exposição pode ter ocorrido pontualmente quando grupos de hominídeos (como o
 *Australopithecus africanus*, *Paranthropus robustus*, *Gigantopithecus
 blacki*, *Pongo sp.*, nosso “primo” *Homo neanderthalensis* e “nós”, *Homo
 sapiens*) habitavam determinadas regiões ricas em chumbo no solo ou na água
-([Figura 1](#fig1)\).
+([Figura 1](#fig1)).
 
-<figure id="fig1" style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/19-1.jpg" alt="Fig1">
-  <figcaption>
-    <b>Figura 1: Chumbo, evolução e desenvolvimento cerebral.</b> Infográfico
-    ilustrando como a exposição ao chumbo não é um fenômeno exclusivo da era
-    moderna. Ao longo da evolução, os hominídeos estavam expostos a esse metal por
-    fontes naturais, como solos, água e atividade vulcânica - evidência preservada
-    em dentes fósseis. Por meio de organoides cerebrais, o estudo mostra que
-    versões ancestrais do gene <i>NOVA1</i> são mais sensíveis aos efeitos do chumbo, o
-    que afeta a regulação do gene <i>FOXP2</i>, essencial para o desenvolvimento da
-    linguagem. Essas diferenças genéticas podem ter contribuído para uma maior
-    resiliência do cérebro humano moderno diante desse tipo de estresse ambiental.
-  </figcaption>
-</figure>
+{% include figure.html n="1" img="19-1.jpg"
+   alt="Chumbo, evolução e desenvolvimento cerebral"
+   caption="Infográfico ilustrando como a exposição ao chumbo não é um fenômeno exclusivo da era
+            moderna. Ao longo da evolução, os hominídeos estavam expostos a esse metal por
+            fontes naturais, como solos, água e atividade vulcânica - evidência preservada
+            em dentes fósseis. Por meio de organoides cerebrais, o estudo mostra que
+            versões ancestrais do gene <i>NOVA1</i> são mais sensíveis aos efeitos do chumbo, o
+            que afeta a regulação do gene <i>FOXP2</i>, essencial para o desenvolvimento da
+            linguagem. Essas diferenças genéticas podem ter contribuído para uma maior
+            resiliência do cérebro humano moderno diante desse tipo de estresse ambiental."
+   source="Elaboração própria com auxílio de inteligência artificial (Nano Banana)"
+   cite="boyau2025" based_on=true %}
 
 <mark>Esses episódios poderiam coincidir com janelas críticas do desenvolvimento
 cerebral, fases em que o cérebro está se formando e organizando suas redes
@@ -162,23 +160,9 @@ profundamente a arquitetura e o funcionamento do cérebro.**
 ## Modelando o cérebro em laboratório: o papel dos organoides cerebrais
 
 Para investigar como a exposição ao chumbo pode afetar o desenvolvimento
-cerebral humano, os pesquisadores utilizaram <mark>organoides cerebrais</mark> ([Figura 2](#fig2)),
+cerebral humano, os pesquisadores utilizaram <mark>organoides cerebrais</mark>,
 modelos experimentais cada vez mais importantes na biologia moderna
 (para saber mais, veja o [Box 1](#box)).
-
-<figure id="fig2" style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/19-2.jpg" alt="Fig2">
-  <figcaption>
-    <b>Figura 2: Organoides cerebrais “neandertalizados” cultivados em
-    laboratório.</b> Modelos 3D de tecido cerebral humano geneticamente modificados
-    (<i>NOVA1</i><sup>ar/ar</sup> - variante “arcaica”) para mimetizar hominídeos ancestrais, como
-    os neandertais. Eles permitem investigar, em um sistema controlado, como
-    diferenças genéticas evolutivas influenciam o desenvolvimento neural e a
-    resposta do cérebro a fatores ambientais, como a exposição ao chumbo.
-    <br>
-    <b>Foto:</b> <i>Alysson Muotri/Divulgação</i>.
-  </figcaption>
-</figure>
 
 Esses elegantes “mini-cérebros” permitem aos investigadores observar os efeitos
 diretos da exposição ambiental em tecidos semelhantes \- tanto molecularmente
@@ -204,21 +188,9 @@ chegam ao córtex.
 <b><u>BOX | O que são organoides cerebrais e por que eles são tão importantes?</u></b>
 
 Organoides cerebrais são estruturas tridimensionais cultivadas em laboratório a
-partir de células-tronco pluripotentes ([Figura 3](#fig3)). Em condições
-controladas, essas células se organizam espontaneamente e formam tecidos que
-imitam aspectos-chave do desenvolvimento do cérebro humano.
-
-<figure id="fig3" style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/19-3.jpg" alt="Fig3">
-  <figcaption>
-    <b>Figura 3: Placa de cultivo contendo múltiplos organoides cerebrais.</b> Esses
-    modelos tridimensionais de tecido neural humano são muito utilizados para
-    investigar, em ambiente controlado, o desenvolvimento e a organização do
-    cérebro.
-    <br>
-    <b>Foto:</b> <i>Muotri Lab/UC San Diego</i>.
-  </figcaption>
-</figure>
+partir de células-tronco pluripotentes. Em condições controladas, essas células
+se organizam espontaneamente e formam tecidos que imitam aspectos-chave do
+desenvolvimento do cérebro humano.
 
 Como eles são feitos?
 

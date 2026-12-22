@@ -13,17 +13,10 @@ em parceria com o laboratório do Dr. Erich Jarvis (Rockefeller University) o
 **primeiro genoma verdadeiramente completo de uma ave canora**: o
 diamante-mandarim (*Taeniopygia guttata*) {% cite formenti2026 %}.
 
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/21-1.png" alt="Fig1">
-  <figcaption>
-    Elaboração própria por IA para o blog Galantelab, representando o diamante-mandarim (Taeniopygia guttata).
-  </figcaption>
-</figure>
-
 Pelo nosso grupo, participaram desse projeto eu (Lorraine Christine), nosso
-orientador [Dr. Pedro A. F. Galante](https://www.cell.com/cell/fulltext/S0092-8674\(26\)00816-0#),
-o [Dr.  Rafael L. V.  Mercuri](https://www.cell.com/cell/fulltext/S0092-8674\(26\)00816-0#) e a
-ex-aluna do grupo, [Dra. Helena B. da Conceição](https://www.cell.com/cell/fulltext/S0092-8674\(26\)00816-0#).
+orientador [Dr. Pedro A. F. Galante](https://doi.org/10.1016/j.cell.2026.07.018),
+o [Dr.  Rafael L. V.  Mercuri](https://doi.org/10.1016/j.cell.2026.07.018) e a
+ex-aluna do grupo, [Dra. Helena B. da Conceição](https://doi.org/10.1016/j.cell.2026.07.018).
 Nosso grupo trabalha no Centro de Oncologia Molecular do Hospital Sírio-Libanês, em
 São Paulo, e o artigo reúne dezenas de outros pesquisadores ao redor do mundo,
 de instituições como a Rockefeller University (nos EUA), além de outras
@@ -38,9 +31,10 @@ caminho.
 
 ## Por que o diamante-mandarim?
 
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/21-2.jpg" alt="Fig2">
-</figure>
+{% include figure.html n="1" img="21-1.png"
+   alt="Representação do pássaro diamante-mandarim (Taeniopygia guttata)"
+   caption="Representação do pássaro diamante-mandarim (Taeniopygia guttata)."
+   source="Elaboração própria com auxílio de inteligência artificial (Dall-E)" %}
 
 Se você nunca ouviu falar dele, o **diamante-mandarim** é aquele passarinho
 pequeno e cheio de gorjeios. Ele é um dos
@@ -79,10 +73,6 @@ fruta mandarim/tangerina, o nome parece ter chegado ao português como traduçã
 direta do francês “diamant mandarin”, usado havia muito tempo pelos ornitólogos
 para essa espécie.
 
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/21-3.jpg" alt="Fig3">
-</figure>
-
 ## O Vertebrate Genomes Project (VGP)
 
 Esse trabalho não nasceu isolado. Ele é parte de um esforço muito maior chamado
@@ -92,13 +82,6 @@ que reúne centenas de pesquisadores com uma meta ambiciosa: produzir genomas de
 referência de altíssima qualidade para todas as espécies de vertebrados
 existentes, algo em torno de 70 mil espécies entre peixes, anfíbios, répteis,
 aves e mamíferos.
-
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/21-4.png" alt="Fig4">
-  <figcaption>
-    Print do próprio site do VGP, ilustrando o escopo do projeto.
-  </figcaption>
-</figure>
 
 A ideia por trás do VGP é simples de entender, mas gigantesca de executar:
 genomas de referência ruins ou incompletos limitam tudo o que se pode descobrir
@@ -121,12 +104,10 @@ microcromossomos, incluindo um subgrupo ainda menor apelidado de
 “cromossomos-ponto” (dot chromosomes), tão pequenos que mal aparecem ao
 microscópio.
 
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/21-5.png" alt="Fig5">
-  <figcaption>
-    Elaboração própria, comparando os três tipos de cromossomos do diamante-mandarim.
-  </figcaption>
-</figure>
+{% include figure.html n="2" img="21-2.png"
+   alt="Os três tipos de cromossomos do diamante-mandarim"
+   caption="Comparação dos três tipos de cromossomos do diamante-mandarim."
+   source="Elaboração própria" %}
 
 Esses cromossomos pequenos são ricos em genes, ricos em GC (guanina e citosina)
 e cheios de sequências repetitivas, uma combinação que historicamente quebra a
@@ -147,14 +128,12 @@ o material genético analisado veio de uma fêmea (que carrega os dois
 cromossomos sexuais, Z e W), conseguimos resolver também o cromossomo W, que é
 extremamente repetitivo e historicamente o mais difícil de montar em qualquer
 ave. Você pode acompanhar as figuras do próprio paper, [clicando
-aqui](https://www.cell.com/cell/fulltext/S0092-8674\(26\)00816-0).
+aqui](https://doi.org/10.1016/j.cell.2026.07.018).
 
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/21-6.png" alt="Fig6">
-  <figcaption>
-    Elaboração própria, comparando esquematicamente o genoma anterior (com lacunas) e o novo genoma T2T (completo).
-  </figcaption>
-</figure>
+{% include figure.html n="3" img="21-3.png"
+   alt="Comparação esquemática do genoma anterior e o novo genoma T2T"
+   caption="Comparação esquemática do genoma anterior (com lacunas) e o novo genoma T2T (completo)."
+   source="Elaboração própria" %}
 
 Alguns destaques:
 
@@ -179,19 +158,15 @@ cromossomos-ponto do diamante-mandarim, uma espécie de “receita” estrutural
 vai do telômero ao centrômero, passa por regiões de heterocromatina e
 eucromatina e termina em outro telômero, sempre na mesma ordem.
 
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/21-7.png" alt="Fig7">
-  <figcaption>
-    Elaboração própria, representando o satélite centromérico Tgut716A e o complexo do cinetocoro.
-  </figcaption>
-</figure>
+{% include figure.html n="4" img="21-4.png"
+   alt="O satélite centromérico Tgut716A e o complexo do cinetocoro"
+   caption="Representação do satélite centromérico Tgut716A e o complexo do cinetocoro."
+   source="Elaboração própria" %}
 
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/21-8.png" alt="Fig8">
-  <figcaption>
-    Elaboração própria, representando o modelo TCHEST de organização dos cromossomos-ponto.
-  </figcaption>
-</figure>
+{% include figure.html n="5" img="21-5.png"
+   alt="O modelo TCHEST de organização dos cromossomos-ponto"
+   caption="Representação do modelo TCHEST de organização dos cromossomos-ponto."
+   source="Elaboração própria" %}
 
 ## E as retrocópias?
 

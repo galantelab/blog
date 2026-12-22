@@ -57,7 +57,7 @@ O grupo de pesquisa do Dr. Galante segue uma forte linha de pesquisa
 investigando as retrocópias em humanos e diversas outras espécies. Em
 Setembro de 2023, publicamos um artigo na revista científica Mobile DNA, no
 qual identificamos que as retrocópias são fontes de  novos miRNAs no genoma
-humano. Esses miRNAs derivados de retrocópia foram denominados retro-miRs, uma
+humano {% cite mercuri2023 %}. Esses miRNAs derivados de retrocópia foram denominados retro-miRs, uma
 nomenclatura inédita na literatura científica. Este trabalho revelou a
 notável plasticidade das retrocópias onde identificamos 17 retro-miRNAs
 específicos de primatas.
@@ -68,9 +68,10 @@ retroduplicados de carona com o gene em que eles se localizavam e 7 vieram de
 uma sequência que só existe através das junções de exons. Como na figura
 esquemática abaixo:
 
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/7-1.png" alt="Fig1">
-</figure>
+{% include figure.html n="1" img="7-1.png"
+   alt="Esquema das classes de retro-miRs"
+   caption="Classes de *retro-miRs* identificadas no estudo."
+   cite="mercuri2023" fig="1" adapted=true license="CC BY 4.0" %}
 
 Com essas informações, conduzimos um estudo abrangente dos retro-miRs no
 genoma humano. Nossas descobertas demonstraram que esses retro-miRs são

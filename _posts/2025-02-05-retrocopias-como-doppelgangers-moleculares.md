@@ -63,16 +63,15 @@ ser abduzido no citoplasma pelas proteínas de um outro gene, mais precisamente
 um **elemento móvel** (transponível) do genoma. O gene responsável por tal crime
 se chama **LINE1** (ou apenas **L1** para os íntimos) {% cite kaessmann2009 %}.
 
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/9-1.png" alt="Fig1">
-  <figcaption>
-    <b>Figura 1</b>: O RNA mensageiro (RNAm) é transcrito a partir do DNA
-    no núcleo da célula. Em seguida, ele é transportado para o citoplasma,
-    onde nos ribossomos será realizada a sua tradução em proteína.
-    <br>
-    <b>Fonte</b>: {% cite vasconcelos2021 -L figure -l 4 %}
-  </figcaption>
-</figure>
+{% include figure.html n="1" img="9-1.jpg"
+   alt="Esquema da transcrição e tradução de genes codificadores"
+   caption="O RNA mensageiro (RNAm) é transcrito a partir do DNA
+            no núcleo da célula. Em seguida, ele é transportado para o citoplasma,
+            onde nos ribossomos será realizada a sua tradução em proteína."
+   source="[National Human Genome Research Institute, NIH]
+          (https://commons.wikimedia.org/wiki/File:MRNA-interaction.svg),
+          via Wikimedia Commons"
+   adapted=true license="CC BY-SA 4.0" %}
 
 O LINE1, da abreviatura em inglês *Long Interspersed Nuclear Element-1*
 (Elemento nuclear intercalado longo-1) é um gene que possui a capacidade de
@@ -95,26 +94,23 @@ outros genes codificadores , o L1 é transcrito para o seu RNA mensageiro no
 núcleo e este, ao se transladar para o citoplasma, poderá ser traduzido nas
 proteínas supracitadas.
 
-<figure style="text-align: center;">
-  <img src="{{ site.baseurl }}/assets/images/9-2.png" alt="Fig2">
-  <figcaption>
-    <b>Figura 2</b>: Ciclo de duplicação do L1. (A) O gene de L1 é transcrito
-    num RNA mensageiro bicistrônico (L1 RNA). (B) L1 RNA é transportado para
-    o citoplasma. (C) As ORF1 e ORF2 presentes no L1 RNA são traduzidas nas
-    respectivas proteínas ORF1p e ORF2p. As ORF1p e ORF2p interagem com o
-    L1 RNA, formando um complexo ribonucleoproteico (L1 RNP). (D) O complexo
-    L1 RNP retorna ao núcleo da célula. (E) O domínio endonucleolítico da
-    proteína ORF2p identifica uma região alvo presente no DNA e cliva
-    gerando uma abertura para a inserção de uma nova cópia de L1. (F) O
-    domínio transcriptase reversa presente na ORF2p transcreve de L1 RNA
-    para DNA, estendendo a abertura iniciada pelo domínio endonucleolítico.
-    Essa é a reação reversa da transcrição DNA->RNA e por isso é chamada de
-    retrotranscrição. (G) Então uma nova cópia de L1 é concluída. Essa
-    cópia pode ser íntegra ou truncada.
-    <br>
-    <b>Fonte</b>: {% cite viollet2014 -L figure -l 1 %}
-  </figcaption>
-</figure>
+{% include figure.html n="2" img="9-2.png"
+   alt="Esquema do ciclo de duplicação do L1"
+   caption="Ciclo de duplicação do L1. (A) O gene de L1 é transcrito
+            num RNA mensageiro bicistrônico (L1 RNA). (B) L1 RNA é transportado para
+            o citoplasma. (C) As ORF1 e ORF2 presentes no L1 RNA são traduzidas nas
+            respectivas proteínas ORF1p e ORF2p. As ORF1p e ORF2p interagem com o
+            L1 RNA, formando um complexo ribonucleoproteico (L1 RNP). (D) O complexo
+            L1 RNP retorna ao núcleo da célula. (E) O domínio endonucleolítico da
+            proteína ORF2p identifica uma região alvo presente no DNA e cliva
+            gerando uma abertura para a inserção de uma nova cópia de L1. (F) O
+            domínio transcriptase reversa presente na ORF2p transcreve de L1 RNA
+            para DNA, estendendo a abertura iniciada pelo domínio endonucleolítico.
+            Essa é a reação reversa da transcrição DNA->RNA e por isso é chamada de
+            retrotranscrição. (G) Então uma nova cópia de L1 é concluída. Essa
+            cópia pode ser íntegra ou truncada."
+   source="Elaboração própria com auxílio de inteligência artificial (Claude)"
+   cite="viollet2014" fig="1" based_on=true %}
 
 As proteínas ORF1p e ORF2p, após a sua síntese, conseguem interagir com o
 seu próprio RNA mensageiro no citoplasma, formando um complexo de moléculas
