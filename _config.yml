@@ -23,7 +23,7 @@ sass:
 ganalytics: ""
 scholar:
   style: associacao-brasileira-de-normas-tecnicas
-  sort_by: author
+  sort_by: author,year,title
   bibliography_template: '{{reference}}{% if entry.doi %} DOI: <a href="https://doi.org/{{ entry.doi }}">{{ entry.doi }}</a>.{% endif %}'
 exclude:
   - Gemfile
