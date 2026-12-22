@@ -4,7 +4,7 @@
   {% if questions %}
   <h2 class="h4">Perguntas dos leitores</h2>
   {% for item in questions %}
-  {% assign expert = site.data.authors[item.author_id] %}
+  {% assign expert = site.data.authors[item.author] %}
   <div class="question">
     <p class="question-text">{{ item.question | escape }}</p>
     <p class="post-meta">{{ item.name | escape }}</p>
@@ -14,8 +14,8 @@
   {% endfor %}
   {% endif %}
 
-  <div class="question-ask">
-  <h2 class="h4">Pergunte aos pesquisadores</h2>
+  <div class="question-ask use-box">
+  <h2 class="use-box-title">Pergunte aos pesquisadores</h2>
   <p>Ficou com alguma dúvida sobre este artigo? Escreva para nós. As melhores perguntas podem ser publicadas aqui, com a resposta.</p>
   <button class="btn btn-dark question-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#question-form" aria-expanded="false" aria-controls="question-form">
     <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">

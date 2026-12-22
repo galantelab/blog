@@ -16,7 +16,7 @@ post_class: post-template
   <div class="col-sm-8">
     <!-- Post Featured Image -->
     {% if page.image %}
-    <img class="featured-image img-fluid rounded" src="{{ site.baseurl }}/{{ page.image }}" alt="{{ page.title }}">
+    <img class="featured-image img-fluid rounded" src="{{ site.baseurl }}/{{ page.image }}" alt="{{ page.title | escape }}">
     {% if page.image_source or page.image_own or page.image_ai %}
     {%- capture cover_credit -%}
       {% include credit.html source=page.image_source own=page.image_own ai=page.image_ai %}
@@ -92,11 +92,16 @@ post_class: post-template
         <strong class="serif-font">{% include /functions/author_link.html id=page.author %}</strong>
       </div>
       <div class="author-box-text">
-        <p>{{ author.description | strip | truncatewords: 40 }}{% if author_page %} <a href="{{ author_page.url | relative_url }}">Ver perfil e artigos</a>{% endif %}</p>
+        {%- assign author_text = author.description | strip | truncatewords: 40 -%}
+        {%- assign author_last = author_text | slice: -1 -%}
+        {%- unless author_last == "." or author_last == "!" or author_last == "?" or author_last == "…" %}{% assign author_text = author_text | append: "." %}{% endunless %}
+        <p>{{ author_text }}{% if author_page %} <a href="{{ author_page.url | relative_url }}">Ver perfil e artigos</a>{% endif %}</p>
         {% include author_profiles.html %}
       </div>
     </section>
     {% endif %}
+
+    {% include questions.html %}
 
     <!-- Só na impressão: endereço e licença -->
     <p class="print-only print-credit">
@@ -107,8 +112,6 @@ post_class: post-template
     </p>
 
     {% include related.html %}
-
-    {% include questions.html %}
 
     <!-- Prev/Next -->
     {% if page.previous.url or page.next.url %}

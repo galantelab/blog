@@ -631,6 +631,15 @@ a:focus-visible,
   padding-top: 24px;
 }
 
+/* "Pergunte aos pesquisadores": caixa como a de "Use este artigo" */
+.questions > .question-ask {
+  margin-top: 0;
+}
+
+.question-ask > p {
+  margin: 6px 0 16px;
+}
+
 .question-form label,
 .contact-form label {
   margin-bottom: 4px;
