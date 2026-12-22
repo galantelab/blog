@@ -46,6 +46,13 @@
     var cover = document.querySelector('.featured-image');
     var html = '<h1>' + esc(info.title) + '</h1>\n<p><em>Por ' + esc(info.author) + '</em></p>\n';
     if (cover) html += '<p><img src="' + cover.src + '" alt="' + esc(cover.alt).replace(/"/g, '&quot;') + '"></p>\n';
+    // Crédito da capa, com links completos
+    var coverCredit = document.querySelector('.cover-credit');
+    if (cover && coverCredit) {
+      var creditCopy = coverCredit.cloneNode(true);
+      creditCopy.querySelectorAll('a[href]').forEach(function (a) { a.setAttribute('href', new URL(a.getAttribute('href'), location.href).href); });
+      html += '<p><em>' + creditCopy.innerHTML.trim() + '</em></p>\n';
+    }
     html += articleCopy().innerHTML.trim() + '\n<hr>\n<p><em>' + credit() + '</em></p>\n';
     return html;
   }

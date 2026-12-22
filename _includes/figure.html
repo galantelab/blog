@@ -1,0 +1,99 @@
+{% comment %}
+  Figura com legenda, fonte e licença padronizadas.
+
+  Imagem de um artigo que está em _bibliography/references.bib:
+    {% include figure.html n="1" img="9-1.png" alt="Descrição da imagem"
+       caption="Texto da legenda, com *itálico* e **negrito**."
+       cite="smith2024" fig="4" adapted=true license="CC BY 4.0" %}
+    Fonte: Adaptada de Smith et al. (2024, fig. 4), licenciada sob CC BY 4.0.
+
+  Figura nova, feita pelos autores a partir da de um artigo:
+    cite="viollet2014" fig="1" based_on=true
+    Fonte: Elaboração própria, baseada em Viollet, Monot e Cristofari (2014, fig. 1).
+  Com source, o texto dela substitui "Elaboração própria":
+    source="Elaboração própria com auxílio de inteligência artificial (Claude)"
+    cite="viollet2014" fig="1" based_on=true
+
+  Outras fontes (texto livre, aceita links):
+    source="[Fulano de Tal](https://...), via Wikimedia Commons" license="CC BY-SA 4.0"
+    source="Elaboração própria"
+  Com adapted=true, a fonte começa com "Adaptada de".
+
+  Wikimedia Commons: autor com link para a página do arquivo no Commons, e a
+  licença que aparece nessa página:
+    source="[Autor](https://commons.wikimedia.org/wiki/File:Nome.svg), via Wikimedia Commons"
+    license="CC BY-SA 4.0"
+
+  Tamanho: width="70%" deixa a imagem com 70% da largura do texto. No celular
+  ela não fica menor que 320px (ou a tela toda), para continuar legível.
+
+  Licença: as Creative Commons ganham o link sozinhas, em qualquer versão
+  ("CC BY 4.0", "CC BY 2.5", "CC BY-SA 3.0 BR"). Para outras, informe o endereço:
+    license="Nome da licença" license_url="https://..."
+
+  Legenda longa ou com citações: escreva antes, com capture, e passe sem aspas:
+    {% capture caption %}
+    Texto em várias linhas, com "aspas" e {% cite smith2024 %}.
+    {% endcapture %}
+    {% include figure.html n="2" img="9-2.png" caption=caption cite="smith2024" %}
+
+  n, alt, caption, fig, adapted, based_on, license e width são opcionais. Com n="1", a figura
+  ganha o endereço #fig1, para links no texto: [Figura 1](#fig1).
+  Capa do artigo: o crédito vai no cabeçalho do post, do mesmo jeito:
+    image_source: "Elaboração própria"
+    image_license: "CC BY-SA 4.0"   (só para capas de terceiros)
+  Em caption="...", use aspas curvas “ ”: as retas " encerram o texto.
+{% endcomment %}
+{%- assign fig_source = "" -%}
+{%- if include.cite -%}
+  {%- capture fig_cite %}{% cite include.cite %}{% endcapture -%}
+  {%- comment -%} "(SMITH et al., 2024)" vira "Smith et al. (2024, fig. 4)" {%- endcomment -%}
+  {%- assign fig_plain = fig_cite | strip_html | strip | remove_first: "(" | remove: ")" -%}
+  {%- assign fig_year = fig_plain | split: ", " | last -%}
+  {%- assign fig_tail = ", " | append: fig_year -%}
+  {%- assign fig_people = fig_plain | remove: fig_tail | split: "; " -%}
+  {%- capture fig_names -%}
+    {%- for person in fig_people -%}
+      {%- unless forloop.first %}{% if forloop.last %} e {% else %}, {% endif %}{% endunless -%}
+      {%- assign fig_words = person | split: " " -%}
+      {%- for word in fig_words -%}
+        {%- unless forloop.first %}{{ " " }}{% endunless -%}
+        {%- assign low = word | downcase -%}
+        {%- assign fig_start = low | slice: 0, 2 -%}
+        {%- if low == "et" or low == "al." or low == "de" or low == "da" or low == "do" or low == "dos" or low == "das" or low == "e" or low == "of" -%}
+          {{ low }}
+        {%- elsif fig_start == "mc" or fig_start == "d’" or fig_start == "d'" -%}
+          {{ fig_start | capitalize }}{{ low | remove_first: fig_start | capitalize }}
+        {%- else -%}
+          {%- assign fig_parts = word | split: "-" -%}
+          {%- for part in fig_parts %}{% unless forloop.first %}-{% endunless %}{{ part | capitalize }}{% endfor -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- capture fig_source -%}
+    {%- if include.based_on -%}
+      {{ include.source | default: "Elaboração própria" | split: " " | join: " " | markdownify | remove: "<p>" | remove: "</p>" | strip }}, baseada em{{ " " }}
+    {%- elsif include.adapted %}Adaptada de {% endif -%}
+    <a class="citation" href="#{{ include.cite }}">{{ fig_names }} ({{ fig_year }}{% if include.fig %}, fig. {{ include.fig }}{% endif %})</a>
+  {%- endcapture -%}
+{%- elsif include.source -%}
+  {%- comment -%} Junta as linhas: "[texto]" e "(https://...)" podem estar em linhas separadas {%- endcomment -%}
+  {%- assign fig_source = include.source | split: " " | join: " " | replace: "] (http", "](http" | markdownify | remove: "<p>" | remove: "</p>" | strip -%}
+  {%- if include.adapted %}{% assign fig_source = "Adaptada de " | append: fig_source %}{% endif -%}
+{%- endif -%}
+{%- capture fig_licence %}{% include license.html license=include.license license_url=include.license_url %}{% endcapture -%}
+{%- capture fig_end -%}{{ fig_source }}{{ fig_licence | strip }}{%- endcapture -%}
+{%- assign fig_last = fig_end | strip_html | slice: -1 -%}
+<figure{% if include.n %} id="fig{{ include.n }}"{% endif %} style="text-align: center;">
+  <img src="{{ site.baseurl }}/assets/images/{{ include.img }}" alt="{{ include.alt | default: "" | escape }}"{% if include.width %} style="width: {{ include.width | remove: "%" | strip }}%; min-width: min(100%, 320px);"{% endif %}>
+  {%- if include.n or include.caption or fig_source != "" %}
+  <figcaption>
+    {%- if include.n %}<b>Figura {{ include.n }}</b>{% if include.caption %}: {% endif %}{% endif -%}
+    {%- if include.caption %}{{ include.caption | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif -%}
+    {%- if fig_source != "" %}
+    {%- if include.n or include.caption %}<br>{% endif %}<b>Fonte</b>: {{ fig_end }}{% unless fig_last == "." %}.{% endunless %}
+    {%- endif %}
+  </figcaption>
+  {%- endif %}
+</figure>

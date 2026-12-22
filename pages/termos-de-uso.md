@@ -21,8 +21,9 @@ Você pode reproduzir o conteúdo do blog, desde que respeite a licença
 Isso significa que você deve atribuir o devido crédito ao blog {{ site.title }} e ao autor original
 ao compartilhar ou reproduzir o conteúdo.
 
-Imagens e figuras creditadas a outras pessoas ou instituições não estão incluídas nessa licença
-e seguem as condições definidas por seus autores.
+Todo o conteúdo do blog, incluindo textos, imagens e figuras, segue essa licença, exceto quando
+indicado de outra forma. Imagens e figuras de outras pessoas ou instituições trazem na legenda a
+fonte e a licença própria, e seguem as condições definidas por seus autores.
 
 ### Perguntas dos Leitores
 

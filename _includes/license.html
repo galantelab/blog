@@ -1,0 +1,19 @@
+{% comment %}
+  Texto da licença de uma imagem, para depois da fonte: ", licenciada sob CC BY 4.0".
+  Usado por figure.html e pelo crédito da capa (image_license no cabeçalho do artigo).
+  As Creative Commons ganham o link sozinhas; outras precisam de license_url.
+{% endcomment %}
+  {%- assign lic = include.license | default: "" -%}
+  {%- assign lic_low = lic | downcase -%}
+  {%- if include.license_url and lic != "" -%}
+    , licenciada sob <a href="{{ include.license_url }}" target="_blank" rel="license noopener noreferrer">{{ lic }}</a>
+  {%- elsif lic_low contains "cc by" -%}
+    {%- assign lic_bits = lic_low | remove_first: "cc " | split: " " -%}
+    , licenciada sob <a href="https://creativecommons.org/licenses/{{ lic_bits[0] }}/{{ lic_bits[1] | default: "4.0" }}/{% if lic_bits[2] %}{{ lic_bits[2] }}/{% endif %}deed.pt-br" target="_blank" rel="license noopener noreferrer">{{ lic }}</a>
+  {%- elsif lic_low contains "cc0" -%}
+    , disponibilizada sob <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br" target="_blank" rel="license noopener noreferrer">{{ lic }}</a>
+  {%- elsif lic_low == "domínio público" -%}
+    , em domínio público
+  {%- elsif lic != "" -%}
+    , {{ lic }}
+  {%- endif -%}

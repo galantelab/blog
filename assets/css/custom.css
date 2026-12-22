@@ -1323,3 +1323,22 @@ a:focus-visible,
     padding: 0 16px 14px 38px;
   }
 }
+
+/* Crédito da capa do artigo (image_source no cabeçalho) */
+.cover-credit {
+  text-align: right;
+  font-style: italic;
+  font-size: 13px;
+  opacity: 0.75;
+  margin: 6px 0 1.5rem;
+}
+
+.cover-credit a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+/* Com crédito, o espaço abaixo da capa fica depois do crédito */
+.featured-image:has(+ .cover-credit) {
+  margin-bottom: 0;
+}
