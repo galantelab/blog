@@ -258,3 +258,10 @@
 [data-theme="dark"] .end-mark {
   color: #6f86a3;
 }
+
+/* Referências */
+[data-theme="dark"] ol.bibliography,
+[data-theme="dark"] .article-post h2#referencias,
+[data-theme="dark"] .article-post h2:has(+ ol.bibliography) {
+  color: var(--suave);
+}

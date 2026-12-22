@@ -5,18 +5,39 @@ Just customize your theme here.
 
 body {}
 
-/* For jekyll-scholar */
-
-ol.bibliography li {
-  list-style-type: none;
-}
-ol.bibliography li + li {
-  margin-top: 10px;
-}
+/* Referências (jekyll-scholar): parte final do artigo, separada do texto.
+   Formato ABNT: alinhadas à esquerda, sem recuo, separadas por um espaço. */
 
 ol.bibliography {
   margin-left: 0;
   padding-left: 0;
+  font-family: "PT Sans", sans-serif;
+  font-size: 0.85em;
+  line-height: 1.55;
+  color: rgba(0, 0, 0, 0.72);
+}
+
+ol.bibliography li {
+  list-style-type: none;
+}
+
+ol.bibliography li + li {
+  margin-top: 0.85em;
+}
+
+/* Título "Referências", gerado (#referencias) ou escrito no artigo: menor, como a lista */
+.article-post h2#referencias,
+.article-post h2:has(+ ol.bibliography) {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.72);
+}
+
+/* O mesmo sublinhado amarelo do texto, mais fino */
+.article-post ol.bibliography a {
+  text-decoration-thickness: 2px;
+  text-decoration-color: rgba(255, 229, 31, 0.85);
+  text-underline-offset: 2px;
 }
 
 figcaption {
