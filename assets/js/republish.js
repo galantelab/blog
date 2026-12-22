@@ -39,7 +39,7 @@
     return 'Este artigo foi publicado originalmente no blog <a href="' + info.siteUrl + '">' + esc(info.site) +
       '</a>, em ' + esc(info.date) + ': <a href="' + info.url + '">' + esc(info.title) + '</a>. ' +
       'Republicado sob a licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt_BR">Creative Commons Atribuição 4.0 (CC BY 4.0)</a>. ' +
-      'As figuras mantêm os créditos indicados nas legendas e podem ter licença própria.';
+      'As figuras mantêm os créditos indicados nas legendas; as de outras fontes têm a licença indicada ali.';
   }
 
   function buildHtml() {
