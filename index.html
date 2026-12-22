@@ -40,12 +40,12 @@ layout: default
 <section class="home-section" id="comece">
   <h2 class="serif-font">Novo por aqui? Comece por estas perguntas</h2>
   <div class="row">
-    {% for item in site.data.inicio.comece %}
+    {% for item in site.data.home.start %}
     {% assign post = site.posts | where: "slug", item.slug | first %}
     {% if post %}
     <div class="col-md-4">
       <a class="home-start" href="{{ post.url | relative_url }}">
-        <strong class="serif-font">{{ item.pergunta }}</strong>
+        <strong class="serif-font">{{ item.question }}</strong>
         <span class="post-meta">{% include /functions/reading_time.html content=post.content %}</span>
       </a>
     </div>
@@ -59,7 +59,7 @@ layout: default
 <section class="home-section">
   <h2 class="serif-font">Explore por tema</h2>
   <ul class="home-topics">
-    {% for tema in site.data.inicio.temas %}
+    {% for tema in site.data.home.topics %}
     {% if site.categories[tema] %}
     <li><a href="{{ site.baseurl }}/categorias/#{{ tema | slugify }}">{{ tema }} <span>{{ site.categories[tema].size }}</span></a></li>
     {% endif %}

@@ -4,13 +4,13 @@
 # Nunca inclua o e-mail do leitor aqui: o repositório guarda o histórico.
 #
 # A chave é o nome do arquivo em _posts, sem a data e sem ".md".
-# "autor" é o identificador usado em _data/authors.yml.
+# "author" é o identificador usado em _data/authors.yml.
 #
 # Exemplo (remova os "#" para usar):
 #
 # o-que-sao-os-genes-saltadores:
-#   - nome: "Maria"
-#     pergunta: "Todos os seres vivos têm genes saltadores?"
-#     autor: dmombach
-#     resposta: >
+#   - name: "Maria"
+#     question: "Todos os seres vivos têm genes saltadores?"
+#     author: dmombach
+#     answer: >
 #       Escreva a resposta aqui. Pode ter mais de uma linha.

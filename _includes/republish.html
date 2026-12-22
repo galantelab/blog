@@ -1,6 +1,6 @@
 {% comment %}
   Republicar: botão (part="button") e caixa com as regras (part="panel").
-  O texto copiado é montado pelo assets/js/republicar.js a partir do artigo na página.
+  O texto copiado é montado pelo assets/js/republish.js a partir do artigo na página.
   Ícone: Bootstrap Icons (MIT).
 {% endcomment %}
 {%- if include.part == "button" %}
@@ -41,5 +41,5 @@
     <textarea id="republish-manual" class="form-control" rows="8" readonly hidden aria-label="Artigo para copiar"></textarea>
   </div>
 </div>
-<script src="{{ '/assets/js/republicar.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/republish.js' | relative_url }}" defer></script>
 {%- endif %}

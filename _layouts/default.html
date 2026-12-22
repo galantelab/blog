@@ -90,8 +90,8 @@
               {% endfor %}
             </ul>
             <form class="header-search d-none d-lg-flex{% if page.url == "/busca/" %} invisible{% endif %}" role="search" action="{{ site.baseurl }}/busca/">
-              <label class="sr-only" for="busca-topo">Buscar no blog</label>
-              <input type="search" id="busca-topo" placeholder="Buscar" autocomplete="off">
+              <label class="sr-only" for="search-top">Buscar no blog</label>
+              <input type="search" id="search-top" placeholder="Buscar" autocomplete="off">
               <button type="submit" aria-label="Buscar">
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
                 <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
@@ -110,8 +110,8 @@
       <!-- Busca em telas pequenas: aberta pela lupa -->
       <div class="search-panel d-lg-none" id="search-panel" hidden>
         <form class="container search-panel-form" role="search" action="{{ site.baseurl }}/busca/">
-          <label class="sr-only" for="busca-painel">Buscar no blog</label>
-          <input class="form-control" type="search" id="busca-painel" placeholder="Ex.: câncer" autocomplete="off" enterkeyhint="search">
+          <label class="sr-only" for="search-panel-input">Buscar no blog</label>
+          <input class="form-control" type="search" id="search-panel-input" placeholder="Ex.: câncer" autocomplete="off" enterkeyhint="search">
           <button class="btn btn-dark" type="submit">Buscar</button>
         </form>
       </div>
@@ -144,8 +144,8 @@
     <script src="{{ site.baseurl }}/assets/js/bootstrap.min.js"></script>
     <script src="{{ site.baseurl }}/assets/js/theme.js"></script>
     <script src="{{ site.baseurl }}/assets/js/date.js"></script>
-    <script src="{{ site.baseurl }}/assets/js/busca.js"></script>
-    <script src="{{ site.baseurl }}/assets/js/tema.js"></script>
+    <script src="{{ site.baseurl }}/assets/js/search.js"></script>
+    <script src="{{ site.baseurl }}/assets/js/dark-mode.js"></script>
 
   </body>
 </html>

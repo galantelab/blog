@@ -1,14 +1,14 @@
-<!-- Reader questions: published ones come from _data/perguntas.yml -->
+<!-- Reader questions: published ones come from _data/questions.yml -->
 <section class="questions" id="perguntas">
-  {% assign questions = site.data.perguntas[page.slug] %}
+  {% assign questions = site.data.questions[page.slug] %}
   {% if questions %}
   <h2 class="h4">Perguntas dos leitores</h2>
   {% for item in questions %}
-  {% assign expert = site.data.authors[item.autor] %}
+  {% assign expert = site.data.authors[item.author_id] %}
   <div class="question">
-    <p class="question-text">{{ item.pergunta | escape }}</p>
-    <p class="post-meta">{{ item.nome | escape }}</p>
-    <div class="question-answer">{{ item.resposta | markdownify }}</div>
+    <p class="question-text">{{ item.question | escape }}</p>
+    <p class="post-meta">{{ item.name | escape }}</p>
+    <div class="question-answer">{{ item.answer | markdownify }}</div>
     <p class="post-meta">Resposta de {{ expert.display_name | default: site.title }}</p>
   </div>
   {% endfor %}

@@ -57,7 +57,7 @@ post_class: post-template
         A marca de fim vem antes das referências: antes de uma seção "## Referências"
         escrita à mão (como no _includes/toc.html) ou, se não houver, logo depois do texto.
       {%- endcomment -%}
-      {%- capture end_mark %}{% include fim.html %}{% endcapture -%}
+      {%- capture end_mark %}{% include end_mark.html %}{% endcapture -%}
       {%- assign end_parts = content | split: '<h2' -%}
       {%- assign end_done = false -%}
       {%- for end_part in end_parts -%}
@@ -84,7 +84,7 @@ post_class: post-template
 
     <!-- Author Box -->
     {% if page.author %}
-    {% assign author_page = site.pages | where: "autor", page.author | first %}
+    {% assign author_page = site.pages | where: "author_id", page.author | first %}
     <section class="author-box" aria-label="Quem escreveu">
       <img src="{{ site.baseurl }}/{{ author.avatar }}" alt="" width="88" height="88" loading="lazy">
       <div class="author-box-name">
@@ -108,7 +108,7 @@ post_class: post-template
 
     {% include related.html %}
 
-    {% include perguntas.html %}
+    {% include questions.html %}
 
     <!-- Prev/Next -->
     {% if page.previous.url or page.next.url %}

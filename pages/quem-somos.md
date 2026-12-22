@@ -3,7 +3,7 @@ layout: page
 title: Quem somos
 permalink: "/quem-somos/"
 image: assets/images/mural.jpg
-autores: true
+authors: true
 ---
 
 Somos um grupo de bioinformática fundado em junho de 2011 e atualmente localizado no

@@ -35,7 +35,7 @@
       togglePanel(panel.hidden);
     } else {
       window.scrollTo(0, 0);
-      document.getElementById('busca').focus({ preventScroll: true });
+      document.getElementById('search-input').focus({ preventScroll: true });
     }
   });
   icon.addEventListener('keydown', function (event) {
@@ -99,8 +99,8 @@
     post.body = fold(post.texto);
     post.fields = [
       [' ' + fold(post.titulo.normalize('NFC')), 10],
-      [' ' + fold(post.temas.join(' | ').normalize('NFC')), 5],
-      [' ' + fold(post.autor.normalize('NFC')), 5],
+      [' ' + fold(post.topics.join(' | ').normalize('NFC')), 5],
+      [' ' + fold(post.author.normalize('NFC')), 5],
       [post.body, 1]
     ];
     return post;
@@ -179,7 +179,7 @@
       link.href = r.post.url;
       link.textContent = r.post.titulo;
       meta.className = 'post-meta';
-      meta.textContent = r.post.autor + ' · ' + r.post.temas.join(', ');
+      meta.textContent = r.post.author + ' · ' + r.post.topics.join(', ');
       title.append(link);
       item.append(title, snippet(r.post, terms), meta);
       list.append(item);

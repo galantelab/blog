@@ -1,6 +1,6 @@
 ---
-layout: autor
-autor: dmombach
+layout: author
+author_id: dmombach
 title: "Daniela Moreira Mombach"
 description: "Perfil e artigos de Daniela Moreira Mombach no blog do Galantelab."
 permalink: /autores/dmombach/

@@ -1,16 +1,16 @@
 ---
 layout: null
-permalink: /busca.json
+permalink: /search.json
 ---
-{%- comment -%} Índice da busca: lido por assets/js/busca.js {%- endcomment -%}
+{%- comment -%} Índice da busca: lido por assets/js/search.js {%- endcomment -%}
 [
 {%- for post in site.posts -%}
 {%- assign author = site.data.authors[post.author] -%}
 {
 "titulo": {{ post.title | jsonify }},
 "url": {{ post.url | relative_url | jsonify }},
-"autor": {{ author.display_name | default: site.author | jsonify }},
-"temas": {{ post.categories | jsonify }},
+"author": {{ author.display_name | default: site.author | jsonify }},
+"topics": {{ post.categories | jsonify }},
 "texto": {{ post.content | strip_html | normalize_whitespace | jsonify }}
 }{%- unless forloop.last -%},{%- endunless -%}
 {%- endfor -%}

@@ -1,6 +1,6 @@
 /*
  * Tema escuro (rascunho). Só muda cores; o tema claro não é afetado.
- * O atributo data-theme é definido no <head> e por assets/js/tema.js.
+ * O atributo data-theme é definido no <head> e por assets/js/dark-mode.js.
  */
 :root[data-theme="dark"] {
   --fundo: #0f1a2a;
