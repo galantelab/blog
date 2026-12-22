@@ -4,6 +4,7 @@ title: "Espelhos do genoma: retrocópias como doppelgängers moleculares"
 author: tmiller
 categories: [ "DNA", "LINE-1", "L1", "Elementos Transponíveis", "Retrocópia" ]
 image: assets/images/9.jpg
+image_source: "Elaboração própria com auxílio de inteligência artificial"
 ---
 
 Na mitologia do *doppeltgänger*, do alemão “duplo ambulante”,  as pessoas

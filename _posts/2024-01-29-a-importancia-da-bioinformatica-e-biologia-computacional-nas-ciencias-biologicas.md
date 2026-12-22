@@ -4,6 +4,7 @@ title: "A importância da bioinformática e biologia computacional nas ciências
 author: garantes
 categories: [ "Bioinformática", "Ciência" ]
 image: assets/images/4.jpg
+image_source: "Elaboração própria com auxílio de inteligência artificial"
 ---
 
 Ao imaginarmos um cientista (pesquisador, aluno de graduação ou de

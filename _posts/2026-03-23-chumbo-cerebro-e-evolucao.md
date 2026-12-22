@@ -4,6 +4,7 @@ title: "Chumbo, cérebro e evolução: como a exposição ambiental pode ter mol
 author: fferreira
 categories: [ "Cérebro", "Evolução", "FOXP2", "NOVA1" ]
 image: assets/images/19.jpg
+image_source: "Elaboração própria com auxílio de inteligência artificial"
 ---
 
 Quando pensamos na evolução do cérebro humano, geralmente lembramos de fatores

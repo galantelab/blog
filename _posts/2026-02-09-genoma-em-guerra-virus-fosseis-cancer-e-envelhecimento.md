@@ -4,6 +4,7 @@ title: "O genoma em guerra: como vírus fósseis ligam o câncer e o envelhecime
 author: ndalessandre
 categories: [ "Câncer", "Envelhecimento", "HERV" ]
 image: assets/images/18.jpg
+image_source: "Elaboração própria com auxílio de inteligência artificial"
 ---
 
 Quase metade do nosso código genético, antes considerado como "DNA lixo",

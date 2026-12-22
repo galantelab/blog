@@ -4,6 +4,7 @@ title: "A odisseia do Projeto Genoma Humano e como os resultados deste projeto v
 author: pgalante
 categories: [ "DNA", "Projeto Genoma Humano", "NGS" ]
 image: assets/images/2.jpg
+image_source: "Elaboração própria com auxílio de inteligência artificial"
 ---
 
 Neste artigo, gostaria de discutir o Projeto Genoma Humano (PGH). O PGH foi um

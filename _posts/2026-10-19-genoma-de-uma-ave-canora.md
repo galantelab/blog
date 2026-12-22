@@ -4,6 +4,7 @@ title: "O genoma completo de uma ave canora"
 author: lcoliveira
 categories: [ "Ave Canora", "Taeniopygia guttata", "Centrômeros", "Sequenciamento" ]
 image: assets/images/21.jpg
+image_source: "Elaboração própria com auxílio de inteligência artificial"
 ---
 
 Depois de falarmos aqui no blog sobre elementos transponíveis, retrocópias e

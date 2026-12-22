@@ -4,6 +4,7 @@ title: "HER2, splicing alternativo e os novos caminhos dos ADCs no câncer de ma
 author: gguardia
 categories: [ "Câncer", "Câncer de Mama", "HER2", "Splicing", "ADC" ]
 image: assets/images/15.jpg
+image_source: "Elaboração própria com auxílio de inteligência artificial"
 ---
 
 O gene HER2 (também chamado ERBB2) é um dos marcadores moleculares mais

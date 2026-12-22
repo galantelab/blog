@@ -4,6 +4,7 @@ title: "A navalha e o labirinto: neurodegeneração, simplificação e o lugar d
 author: lfarina
 categories: [ "Heterogeneidade", "Inteligência Artificial", "Neurodegeneração" ]
 image: assets/images/16.jpg
+image_source: "Elaboração própria com auxílio de inteligência artificial"
 ---
 
 Em neurodegeneração, o primeiro desafio não é a complexidade do cérebro 

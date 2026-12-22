@@ -4,6 +4,7 @@ title: "Oportunidades em bioinformática na indústria, mesmo para quem ainda n�
 author: voliveira
 categories: [ "Bioinformática", "Oportunidade", "Carreira" ]
 image: assets/images/6.jpg
+image_source: "Elaboração própria com auxílio de inteligência artificial"
 ---
 
 A Bioinformática é uma área que combina biologia, ciência da computação e

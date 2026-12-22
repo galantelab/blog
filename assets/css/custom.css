@@ -1326,7 +1326,7 @@ a:focus-visible,
 
 /* Crédito da capa do artigo (image_source no cabeçalho) */
 .cover-credit {
-  text-align: right;
+  text-align: left;
   font-style: italic;
   font-size: 13px;
   opacity: 0.75;

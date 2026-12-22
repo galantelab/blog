@@ -4,6 +4,7 @@ title: "Intercâmbios: as vantagens educacionais, científicas e culturais sob a
 author: fferreira
 categories: [ "Intercâmbio", "Oportunidade", "Carreira" ]
 image: assets/images/12.jpg
+image_source: "Elaboração própria com auxílio de inteligência artificial"
 ---
 
 Sua próxima viagem está mais perto do que você imagina - prepare-se para

@@ -4,6 +4,7 @@ title: "O que são os 'genes saltadores' e como eles podem ser aliados na luta c
 author: dmombach
 categories: [ "Elementos Transponíveis", "Câncer", "DNA" ]
 image: assets/images/3.jpg
+image_source: "Elaboração própria com auxílio de inteligência artificial"
 ---
 
 A história dos genes saltadores iniciou com uma cientista americana, chamada

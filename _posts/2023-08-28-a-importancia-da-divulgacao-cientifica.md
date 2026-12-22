@@ -4,6 +4,7 @@ title: "Divulgação científica"
 author: tmiller
 categories: [ "Ciência" ]
 image: assets/images/1.jpg
+image_source: "Elaboração própria com auxílio de inteligência artificial"
 ---
 
 A busca pelo conhecimento e pela compreensão do mundo que nos cerca tem sido
