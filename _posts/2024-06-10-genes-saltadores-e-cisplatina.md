@@ -6,7 +6,7 @@ description: >-
   câncer de ovário, segundo estudo do nosso grupo. Entenda o que isso pode
   significar para a clínica.
 author: dmombach
-categories: [ "Elementos Transponíveis", "Câncer", "Cisplatina" ]
+categories: [ "Elementos transponíveis", "Câncer", "Medicina de precisão" ]
 image: assets/images/8.jpg
 image_ai: [ "ChatGPT" ]
 ---

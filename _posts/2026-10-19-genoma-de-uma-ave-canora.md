@@ -6,7 +6,7 @@ description: >-
   canora, o diamante-mandarim, revelando milhares de genes antes
   invisíveis e novas retrocópias.
 author: lcoliveira
-categories: [ "Ave Canora", "Taeniopygia guttata", "Centrômeros", "Sequenciamento" ]
+categories: [ "Genômica", "Retrocópia", "Evolução" ]
 image: assets/images/21.jpg
 image_ai: [ "Claude" ]
 ---

@@ -50,6 +50,7 @@
 
 [data-theme="dark"] .post-meta,
 [data-theme="dark"] .home-topics span,
+[data-theme="dark"] .topic-count,
 [data-theme="dark"] blockquote {
   color: var(--suave);
 }

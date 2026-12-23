@@ -6,7 +6,7 @@ description: >-
   ao longo de 2 milhões de anos pode ter influenciado a evolução do
   cérebro humano e da linguagem.
 author: fferreira
-categories: [ "Cérebro", "Evolução", "FOXP2", "NOVA1" ]
+categories: [ "Evolução", "Neurociência", "Splicing alternativo" ]
 image: assets/images/19.jpg
 image_ai: [ "Gemini" ]
 ---

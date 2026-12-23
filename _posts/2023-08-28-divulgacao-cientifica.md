@@ -6,7 +6,7 @@ description: >-
   divulgação científica desperta a curiosidade, combate a desinformação e
   inspira novos cientistas.
 author: tmiller
-categories: [ "Ciência" ]
+categories: [ "Divulgação científica" ]
 image: assets/images/1.jpg
 image_ai: [ "ChatGPT" ]
 ---

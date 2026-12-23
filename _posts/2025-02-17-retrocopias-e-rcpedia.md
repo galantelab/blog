@@ -5,7 +5,7 @@ description: >-
   O que são retrocópias, por que elas importam para a evolução e para as
   doenças, e como a RCPedia, nosso banco de dados, ajuda a estudá-las.
 author: hconceicao
-categories: [ "Diversidade", "Retrocópia", "Banco de Dados" ]
+categories: [ "Retrocópia", "Bioinformática" ]
 image: assets/images/10.jpg
 image_own: true
 ---

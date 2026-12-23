@@ -1,23 +1,23 @@
 ---
 layout: default
 ---
+{% comment %}
+  Página Temas: os temas de _data/topics.yml, na ordem da lista, com a
+  descrição e os artigos de cada um. Temas ainda sem artigos não aparecem.
+{% endcomment %}
 
 <h1 class="serif-font">Temas</h1>
 
-{% for category in site.categories %}
-  <h2 class="h4 mt-5 mb-4 pb-2 border-bottom" id="{{ category[0] | slugify }}"><span class="text-capitalize small font-weight-bold">Em "{{ category[0] }}"</span></h2>
+{% for topic in site.data.topics %}
+  {% assign topic_posts = site.categories[topic.name] %}
+  {% unless topic_posts %}{% continue %}{% endunless %}
+  <h2 class="h4 mt-5 mb-1 serif-font" id="{{ topic.name | slugify: "latin" }}">{{ topic.name }} <span class="topic-count">{{ topic_posts.size }}</span></h2>
+  <p class="topic-description text-muted mb-4 pb-2 border-bottom">{{ topic.description }}</p>
   <div class="row">
-    {% assign pages_list = category[1] %}
-    {% for post in pages_list %}
-      {% if post.title != null %}
-        {% if group == null or group == post.group %}
-        <div class="col-md-4 mb-5">
-        {% include postbox.html %}
-        </div>
-        {% endif %}
-      {% endif %}
+    {% for post in topic_posts %}
+    <div class="col-md-4 mb-5">
+      {% include postbox.html %}
+    </div>
     {% endfor %}
-    {% assign pages_list = nil %}
-    {% assign group = nil %}
   </div>
 {% endfor %}

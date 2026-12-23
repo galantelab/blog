@@ -6,7 +6,7 @@ description: >-
   milho, e como alguns deles podem ajudar o sistema imune a combater o
   câncer.
 author: dmombach
-categories: [ "Elementos Transponíveis", "Câncer", "DNA" ]
+categories: [ "Elementos transponíveis", "Câncer" ]
 image: assets/images/3.jpg
 image_ai: [ "ChatGPT" ]
 ---

@@ -6,7 +6,7 @@ description: >-
   milho, enfrentou o ceticismo da comunidade científica e recebeu sozinha
   o Nobel em 1983.
 author: lcoliveira
-categories: [ "DNA", "Elementos Transponíveis", "Genética", "Mulheres Cientistas" ]
+categories: [ "Elementos transponíveis", "História da ciência", "Mulheres na ciência" ]
 image: assets/images/13.jpg
 image_ai: [ "ChatGPT", "Claude" ]
 ---

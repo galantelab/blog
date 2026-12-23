@@ -61,7 +61,7 @@ layout: default
   <ul class="home-topics">
     {% for tema in site.data.home.topics %}
     {% if site.categories[tema] %}
-    <li><a href="{{ site.baseurl }}/categorias/#{{ tema | slugify }}">{{ tema }} <span>{{ site.categories[tema].size }}</span></a></li>
+    <li><a href="{{ site.baseurl }}/categorias/#{{ tema | slugify: "latin" }}">{{ tema }} <span>{{ site.categories[tema].size }}</span></a></li>
     {% endif %}
     {% endfor %}
     <li><a class="home-topics-all" href="{{ site.baseurl }}/categorias/">Todos os temas</a></li>

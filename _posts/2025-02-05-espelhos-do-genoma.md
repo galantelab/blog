@@ -6,7 +6,7 @@ description: >-
   cópias de genes que podem gerar novidades evolutivas ou contribuir para
   doenças.
 author: tmiller
-categories: [ "DNA", "LINE-1", "L1", "Elementos Transponíveis", "Retrocópia" ]
+categories: [ "Retrocópia", "LINE-1", "Elementos transponíveis", "Evolução" ]
 image: assets/images/9.jpg
 image_ai: [ "ChatGPT" ]
 ---

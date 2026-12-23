@@ -13,12 +13,12 @@ start:
 - question: "O que são os genes saltadores?"
   slug: "genes-saltadores"
 
-# "Explore por tema": precisa ser idêntico à categoria usada nos posts
+# "Explore por tema": nomes idênticos aos de _data/topics.yml
 topics:
 - "Câncer"
-- "DNA"
-- "Elementos Transponíveis"
+- "Elementos transponíveis"
 - "Retrocópia"
-- "Genética"
+- "Evolução"
 - "Bioinformática"
+- "Medicina de precisão"
 - "Carreira"

@@ -5,7 +5,7 @@ description: >-
   Um relato de carreira em bioinformática na indústria, com dicas práticas
   para quem busca uma oportunidade, mesmo antes de terminar a graduação.
 author: voliveira
-categories: [ "Bioinformática", "Oportunidade", "Carreira" ]
+categories: [ "Bioinformática", "Carreira" ]
 image: assets/images/6.jpg
 image_ai: [ "ChatGPT" ]
 ---

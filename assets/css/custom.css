@@ -1415,3 +1415,24 @@ a:focus-visible,
     transition: none;
   }
 }
+
+/* Página Temas: número de artigos ao lado do nome do tema */
+.topic-count {
+  margin-left: 4px;
+  font-family: "PT Sans", sans-serif;
+  font-size: 0.8em;
+  font-weight: 400;
+  color: #5c6670;
+}
+
+/* Aviso de temas fora da lista (só em desenvolvimento) */
+.topic-warning {
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border: 2px solid #c0392b;
+  border-radius: 6px;
+  font-family: "PT Sans", sans-serif;
+  font-size: 15px;
+  color: #7b1e14;
+  background: #fdecea;
+}

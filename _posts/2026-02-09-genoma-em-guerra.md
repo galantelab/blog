@@ -6,7 +6,7 @@ description: >-
   no nosso DNA, atuam tanto no envelhecimento quanto no câncer, e que
   caminhos isso abre para tratamentos.
 author: ndalessandre
-categories: [ "Câncer", "Envelhecimento", "HERV" ]
+categories: [ "Retrovírus endógenos", "Elementos transponíveis", "Câncer" ]
 image: assets/images/18.jpg
 image_ai: [ "Gemini" ]
 ---

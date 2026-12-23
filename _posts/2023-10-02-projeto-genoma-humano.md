@@ -6,7 +6,7 @@ description: >-
   do nosso DNA e de que forma seus resultados mudaram a ciência e a
   medicina.
 author: pgalante
-categories: [ "DNA", "Projeto Genoma Humano", "NGS" ]
+categories: [ "Genômica", "História da ciência" ]
 image: assets/images/2.jpg
 image_ai: [ "ChatGPT", "Claude" ]
 ---

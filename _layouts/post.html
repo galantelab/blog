@@ -32,11 +32,22 @@ post_class: post-template
     <p class="print-only print-site">{{ site.title }} · {{ '/' | absolute_url }}</p>
 
     <div class="mainheading">
+      {%- if jekyll.environment == "development" -%}
+        {%- comment -%} Só no computador de quem escreve: avisa de temas fora de _data/topics.yml {%- endcomment -%}
+        {%- assign topic_names = site.data.topics | map: "name" -%}
+        {%- assign topic_bad = "" -%}
+        {%- for category in page.categories -%}
+          {%- unless topic_names contains category %}{% assign topic_bad = topic_bad | append: "“" | append: category | append: "” " %}{% endunless -%}
+        {%- endfor -%}
+        {%- if topic_bad != "" %}
+      <p class="topic-warning" role="alert"><strong>Temas a corrigir:</strong> {{ topic_bad | strip }}. Use os nomes de _data/topics.yml. (Este aviso só aparece no seu computador.)</p>
+        {%- endif -%}
+      {%- endif %}
       <!-- Post Categories -->
       <ul class="home-topics post-topics" aria-label="Temas deste artigo">
         {% assign sortedCategories = page.categories | sort %}
         {% for category in sortedCategories %}
-        <li><a href="{{ site.baseurl }}/categorias/#{{ category | slugify }}">{{ category }}</a></li>
+        <li><a href="{{ site.baseurl }}/categorias/#{{ category | slugify: "latin" }}">{{ category }}</a></li>
         {% endfor %}
       </ul>
       <!-- Post Title -->

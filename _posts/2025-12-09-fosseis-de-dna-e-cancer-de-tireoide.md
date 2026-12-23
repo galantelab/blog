@@ -6,7 +6,7 @@ description: >-
   agressivos de tireoide. Nosso estudo sugere que remédios contra o HIV
   podem ajudar a frear esse processo.
 author: ndalessandre
-categories: [ "Câncer", "Câncer de Tireoide", "HERV", "ERV", "LINE-1", "L1" ]
+categories: [ "Câncer", "Retrovírus endógenos", "LINE-1", "Elementos transponíveis", "Medicina de precisão" ]
 image: assets/images/17.jpg
 image_ai: [ "Gemini" ]
 ---

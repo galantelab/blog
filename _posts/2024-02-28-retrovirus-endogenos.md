@@ -6,7 +6,7 @@ description: >-
   ancestrais. Conheça esses retrovírus endógenos e seu papel na evolução e
   em doenças humanas.
 author: ndalessandre
-categories: [ "Retrovirus", "ERV", "DNA" ]
+categories: [ "Retrovírus endógenos", "Elementos transponíveis", "Evolução" ]
 image: assets/images/5.jpg
 image_ai: [ "ChatGPT" ]
 ---

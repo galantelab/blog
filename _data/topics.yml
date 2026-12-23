@@ -1,0 +1,89 @@
+# Temas aprovados do blog. Cada artigo usa de 1 a 5 temas desta lista,
+# escritos exatamente como aqui (em categories: no cabeçalho do post).
+#
+# Regras para os nomes:
+# - Inicial maiúscula só na primeira palavra ("Câncer de mama"); siglas em
+#   maiúsculas (DNA, LINE-1); nomes próprios como se escrevem.
+# - Singular e com acentos, salvo termos fixos ("Retrovírus endógenos").
+# - Um nome por conceito: o mais conhecido em português; a sigla vai no texto.
+#
+# Tema novo: só se servir para pelo menos 2 artigos (ou houver outro previsto)
+# e não se sobrepuser a um tema existente. O autor sugere; quem mantém o blog
+# acrescenta aqui. Evite temas amplos demais ("Ciência", "DNA") e nomes de um
+# só gene: eles ficam no texto e na busca.
+#
+# A página Temas mostra os temas nesta ordem, com a descrição.
+# A verificação: .github/scripts/check_topics.rb (roda no GitHub antes de publicar).
+
+- name: "Câncer"
+  description: >-
+    Como alterações no DNA levam ao câncer e o que a genômica revela sobre
+    diagnóstico e tratamento.
+
+- name: "Elementos transponíveis"
+  description: >-
+    Os "genes saltadores": trechos de DNA que se movem ou se copiam no genoma.
+
+- name: "LINE-1"
+  description: >-
+    O elemento transponível ainda ativo no genoma humano, que ocupa cerca de
+    17% do nosso DNA.
+
+- name: "Retrovírus endógenos"
+  description: >-
+    Vestígios de vírus que infectaram nossos ancestrais e ficaram no nosso DNA.
+
+- name: "Retrocópia"
+  description: >-
+    Cópias de genes feitas a partir do RNA e reinseridas no genoma.
+
+- name: "Evolução"
+  description: >-
+    Como o genoma muda ao longo do tempo e o que isso conta sobre a nossa
+    história.
+
+- name: "Genômica"
+  description: >-
+    A leitura e a análise de genomas inteiros.
+
+- name: "Bioinformática"
+  description: >-
+    Computação e estatística para analisar dados biológicos.
+
+- name: "Medicina de precisão"
+  description: >-
+    Diagnóstico e tratamento guiados pelas características genéticas de cada
+    paciente ou tumor.
+
+- name: "Doenças genéticas"
+  description: >-
+    Doenças causadas por variantes no DNA, e como identificá-las.
+
+- name: "Splicing alternativo"
+  description: >-
+    Como um mesmo gene pode produzir várias versões de RNA e de proteína.
+
+- name: "Neurociência"
+  description: >-
+    O cérebro, seu desenvolvimento e suas doenças.
+
+- name: "Inteligência artificial"
+  description: >-
+    O que a inteligência artificial pode fazer, e onde ela falha, na pesquisa
+    biomédica.
+
+- name: "História da ciência"
+  description: >-
+    As pessoas e as descobertas que construíram a genética e a genômica.
+
+- name: "Mulheres na ciência"
+  description: >-
+    Cientistas mulheres e suas contribuições.
+
+- name: "Divulgação científica"
+  description: >-
+    Por que e como levar a ciência para fora dos laboratórios.
+
+- name: "Carreira"
+  description: >-
+    Caminhos, oportunidades e experiências de quem trabalha com ciência.

@@ -6,7 +6,7 @@ description: >-
   neurodegenerativas, e como a inteligência artificial pode ajudar a lidar
   com sua complexidade.
 author: lfarina
-categories: [ "Heterogeneidade", "Inteligência Artificial", "Neurodegeneração" ]
+categories: [ "Neurociência", "Inteligência artificial" ]
 image: assets/images/16.jpg
 image_ai: [ "Claude", "Gemini" ]
 ---

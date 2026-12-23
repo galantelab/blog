@@ -6,7 +6,7 @@ description: >-
   genoma, pode contribuir para cânceres dependentes de hormônios e abrir
   novos caminhos de tratamento.
 author: ndalessandre
-categories: [ "Câncer", "Elementos Transponíveis", "LINE-1", "L1" ]
+categories: [ "LINE-1", "Elementos transponíveis", "Câncer" ]
 image: assets/images/20.jpg
 image_ai: [ "Claude", "Gemini" ]
 ---

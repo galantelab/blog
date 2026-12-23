@@ -6,7 +6,7 @@ description: >-
   tecnologias multiômicas estão acelerando o diagnóstico dessas doenças
   genéticas.
 author: echaves
-categories: [ "Erros Inatos do Metabolismo", "Biologia Molecular", "Genética" ]
+categories: [ "Doenças genéticas", "Bioinformática" ]
 image: assets/images/14.jpg
 image_own: true
 ---

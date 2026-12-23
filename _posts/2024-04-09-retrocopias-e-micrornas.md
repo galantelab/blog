@@ -6,7 +6,7 @@ description: >-
   novos microRNAs no genoma humano, os retro-miRs, ativos em tecidos
   normais e no câncer.
 author: hconceicao
-categories: [ "DNA", "Elementos Transponíveis", "Retrocópia" ]
+categories: [ "Retrocópia", "Câncer" ]
 image: assets/images/7.jpg
 image_ai: [ "ChatGPT" ]
 ---

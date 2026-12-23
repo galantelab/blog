@@ -6,7 +6,7 @@ description: >-
   vistos, com o relato de um estudante na graduação e na pós-graduação e
   10 dicas práticas.
 author: fferreira
-categories: [ "Intercâmbio", "Oportunidade", "Carreira" ]
+categories: [ "Carreira" ]
 image: assets/images/12.jpg
 image_ai: [ "Claude", "Gemini" ]
 ---

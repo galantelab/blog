@@ -6,7 +6,7 @@ description: >-
   computacional se tornaram essenciais para a pesquisa em biologia e
   saúde.
 author: garantes
-categories: [ "Bioinformática", "Ciência" ]
+categories: [ "Bioinformática", "Divulgação científica" ]
 image: assets/images/4.jpg
 image_ai: [ "ChatGPT" ]
 ---

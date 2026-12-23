@@ -6,7 +6,7 @@ description: >-
   segundo estudo do nosso grupo. Veja como isso pode mudar o uso de ADCs
   no câncer de mama.
 author: gguardia
-categories: [ "Câncer", "Câncer de Mama", "HER2", "Splicing", "ADC" ]
+categories: [ "Câncer", "Splicing alternativo", "Medicina de precisão" ]
 image: assets/images/15.jpg
 image_ai: [ "ChatGPT" ]
 ---

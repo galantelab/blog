@@ -42,6 +42,13 @@ jobs:
           -w /usr/srv/app
           ruby:2.7.2 bundle install
 
+      - name: Check topics
+        run: >
+          docker run --rm
+          -v ${{ github.workspace }}:/app
+          -w /app
+          ruby:2.7.2 ruby .github/scripts/check_topics.rb
+
       - name: Build Docker image
         run: docker buildx build --load -t blog-builder .
 
@@ -50,6 +57,7 @@ jobs:
           docker run --rm
           -v ${{ github.workspace }}:/usr/srv/app
           -v ${{ github.workspace }}/_site:/usr/srv/app/_site
+          -e JEKYLL_ENV=production
           blog-builder bundle exec jekyll build
 
       - name: Upload artifact
