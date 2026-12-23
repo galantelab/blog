@@ -1485,41 +1485,63 @@ a:focus-visible,
   font-weight: 700;
   line-height: 1.5;
   white-space: nowrap;
+  /* Cores do quadro "Este artigo explica um estudo do nosso grupo" (não as
+     dos botões, para não parecer clicável); modo escuro em dark.css */
   color: #10223a;
-  background: #d4ecfb;
+  background: #eaf5fd;
+  /* Contorno azul de 1px (sem mudar o tamanho): o formato aparece sobre o
+     fundo branco; vale também no modo escuro. Na capa, .cover-frame troca. */
+  box-shadow: inset 0 0 0 1px #83ccf7;
 }
 
-/* Sobre a capa: canto superior esquerdo da imagem */
+/* Sobre a capa. A moldura corta capa e aba juntas no mesmo canto arredondado (o mesmo
+   raio de .rounded), para a capa não aparecer em volta do canto da aba */
 .cover-frame {
   position: relative;
   display: block;
+  overflow: hidden;
+  border-top-left-radius: 0.25rem;
 }
 
 .cover-frame img {
   display: block;
 }
 
-/* Azul translúcido: a capa aparece por trás; o desfoque mantém o texto legível */
+/* Aba de cor sólida colada no canto superior esquerdo da capa */
 .cover-frame .group-tag {
   position: absolute;
-  top: 6px;
-  left: 6px;
+  top: 0;
+  left: 0;
   margin: 0;
-  padding: 2px 10px;
+  padding: 1px 7px 2px;
+  border-radius: 0 0 6px 0;
   font-size: 0.75rem;
-  background: rgba(212, 236, 251, 0.72);
-  -webkit-backdrop-filter: blur(3px);
-  backdrop-filter: blur(3px);
-  box-shadow: 0 1px 3px rgba(16, 34, 58, 0.25);
+  /* Contorno só nas bordas internas (baixo e direita), no azul do quadro:
+     a aba não se confunde com capas claras nem escuras */
+  box-shadow: 1px 1px 0 #83ccf7;
+  /* Não é botão: o clique passa para a capa, que leva ao artigo */
+  pointer-events: none;
+}
+
+/* "Leia também": em celulares a miniatura é pequena demais para a aba;
+   a etiqueta sai da capa e aparece acima do título (_includes/related.html) */
+.related-kicker {
+  display: none;
 }
 
 @media (max-width: 767px) {
-  /* Miniatura pequena em "Leia também": etiqueta menor */
   .related-post .cover-frame .group-tag {
-    top: 4px;
-    left: 4px;
-    padding: 1px 6px;
-    font-size: 0.65rem;
+    display: none;
+  }
+
+  .related-kicker {
+    display: block;
+    margin-bottom: 4px;
+    line-height: 1;
+  }
+
+  .related-kicker .group-tag {
+    margin-right: 0;
   }
 }
 

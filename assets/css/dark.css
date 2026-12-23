@@ -292,11 +292,13 @@
   color: var(--texto);
 }
 
+/* Fundo das caixas, não o do painel de boas-vindas (--destaque), para a aba
+   não sumir na capa do destaque */
 [data-theme="dark"] .group-tag {
-  color: var(--tinta);
-  background: var(--azul);
+  color: var(--azul);
+  background: var(--caixa);
 }
 
 [data-theme="dark"] .cover-frame .group-tag {
-  background: rgba(131, 204, 247, 0.75);
+  box-shadow: 1px 1px 0 var(--azul);
 }
