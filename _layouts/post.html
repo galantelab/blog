@@ -32,8 +32,8 @@ post_class: post-template
     <p class="print-only print-site">{{ site.title }} · {{ '/' | absolute_url }}</p>
 
     <div class="mainheading">
-      {%- if jekyll.environment == "development" -%}
-        {%- comment -%} Só no computador de quem escreve: avisa de temas fora de _data/topics.yml {%- endcomment -%}
+      {%- if site.serving -%}
+        {%- comment -%} Só no "jekyll serve" de quem escreve (o GitHub usa "jekyll build"): avisa de temas fora de _data/topics.yml {%- endcomment -%}
         {%- assign topic_names = site.data.topics | map: "name" -%}
         {%- assign topic_bad = "" -%}
         {%- for category in page.categories -%}

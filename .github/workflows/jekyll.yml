@@ -57,7 +57,6 @@ jobs:
           docker run --rm
           -v ${{ github.workspace }}:/usr/srv/app
           -v ${{ github.workspace }}/_site:/usr/srv/app/_site
-          -e JEKYLL_ENV=production
           blog-builder bundle exec jekyll build
 
       - name: Upload artifact
