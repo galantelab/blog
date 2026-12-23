@@ -33,10 +33,15 @@ ol.bibliography li + li {
   color: rgba(0, 0, 0, 0.72);
 }
 
-/* O mesmo sublinhado amarelo do texto, mais fino */
-.article-post ol.bibliography a {
+/* Listas com muitos links (Referências, página Nossa pesquisa): o mesmo
+   sublinhado amarelo do texto, mais fino e interrompido nas letras com
+   perna (g, p, q). No texto corrido ele fica grosso (4px): é o que mostra
+   que é link, porque o amarelo tem pouco contraste com o branco. */
+.article-post ol.bibliography a,
+.article-post ol.publications a {
   text-decoration-thickness: 2px;
   text-decoration-color: rgba(255, 229, 31, 0.85);
+  text-decoration-skip-ink: auto;
   text-underline-offset: 2px;
 }
 
