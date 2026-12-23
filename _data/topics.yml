@@ -13,7 +13,7 @@
 # só gene: eles ficam no texto e na busca.
 #
 # A página Temas mostra os temas nesta ordem, com a descrição.
-# A verificação: .github/scripts/check_topics.rb (roda no GitHub antes de publicar).
+# A verificação: .github/scripts/check_posts.rb (roda no GitHub antes de publicar).
 
 - name: "Câncer"
   description: >-

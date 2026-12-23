@@ -15,7 +15,8 @@ Estamos entusiasmados em compartilhar as incríveis descobertas que emergem das 
 pesquisas. O nosso blog serve como portal para o fascinante mundo da bioinformática,
 biologia molecular, genômica e câncer. Nele, descomplicamos as complexidades dos nossos
 estudos e traduzimos os resultados em linguagem acessível, garantindo que todos possam
-se aventurar nas fronteiras do conhecimento conosco. Convidamos você a embarcar nesta
+se aventurar nas fronteiras do conhecimento conosco. Os estudos do grupo que já
+explicamos aqui estão reunidos em [Nossa pesquisa]({{ '/nossa-pesquisa/' | relative_url }}). Convidamos você a embarcar nesta
 jornada de aprendizado, onde a curiosidade se encontra com o entendimento e onde a
 ciência se transforma em uma história contada para todos.
 

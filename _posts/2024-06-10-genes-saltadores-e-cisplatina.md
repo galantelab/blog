@@ -7,6 +7,7 @@ description: >-
   significar para a clínica.
 author: dmombach
 categories: [ "Elementos transponíveis", "Câncer", "Medicina de precisão" ]
+paper: mombach2024
 image: assets/images/8.jpg
 image_ai: [ "ChatGPT" ]
 ---

@@ -24,11 +24,14 @@
     <div class="col-md-4">
       <a class="related-post" href="{{ post.url | relative_url }}">
         {% if post.image %}
-        <img class="rounded" src="{{ site.baseurl }}/{{ post.image }}" alt="" width="730" height="383" loading="lazy">
+        <span class="cover-frame">
+          <img class="rounded" src="{{ site.baseurl }}/{{ post.image }}" alt="" width="730" height="383" loading="lazy">
+          {% include group_tag.html post=post %}
+        </span>
         {% endif %}
         <span>
           <strong class="serif-font">{{ post.title }}</strong>
-          <span class="post-meta">{% include /functions/reading_time.html content=post.content %}</span>
+          <span class="post-meta">{% unless post.image %}{% include group_tag.html post=post %}{% endunless %}{% include /functions/reading_time.html content=post.content %}</span>
         </span>
       </a>
     </div>

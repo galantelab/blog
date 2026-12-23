@@ -7,6 +7,7 @@ description: >-
   novos caminhos de tratamento.
 author: ndalessandre
 categories: [ "LINE-1", "Elementos transponíveis", "Câncer" ]
+paper: pessoa2026
 image: assets/images/20.jpg
 image_ai: [ "Claude", "Gemini" ]
 ---

@@ -59,6 +59,7 @@ post_class: post-template
         {% if page.last_modified_at %}(atualizado em <time datetime="{{ page.last_modified_at | date: "%Y-%m-%d" }}">{% include /functions/date_to_string_pt.html date=page.last_modified_at %}</time>){% endif %}
         <span class="text-nowrap">· {% include /functions/reading_time.html content=content %}</span>
       </p>
+      {% include group_paper.html %}
       {% include toc.html %}
     </div>
 

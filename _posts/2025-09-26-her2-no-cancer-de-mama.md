@@ -7,6 +7,7 @@ description: >-
   no câncer de mama.
 author: gguardia
 categories: [ "Câncer", "Splicing alternativo", "Medicina de precisão" ]
+paper: guardia2025
 image: assets/images/15.jpg
 image_ai: [ "ChatGPT" ]
 ---
@@ -44,7 +45,7 @@ adquirirem resistência. E por que isso acontece? O motivo pode estar em um
 fenômeno chamado splicing alternativo.
 
 Um estudo publicado neste mês de Setembro {% cite guardia2025 -A %} pelo nosso grupo na revista
-*Genome Research* [link para o trabalho completo](https://doi.org/10.1101/gr.280304.124) trouxe uma peça importante
+*Genome Research* trouxe uma peça importante
 desse quebra-cabeça — reconhecimento que veio acompanhado da honra de
 conquistar também a capa da edição 🎉. O gene HER2 não produz apenas uma
 proteína, mas sim várias isoformas por meio do processo de splicing

@@ -6,6 +6,7 @@ description: >-
   doenças, e como a RCPedia, nosso banco de dados, ajuda a estudá-las.
 author: hconceicao
 categories: [ "Retrocópia", "Bioinformática" ]
+paper: conceicao2024
 image: assets/images/10.jpg
 image_own: true
 ---

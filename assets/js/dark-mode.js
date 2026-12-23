@@ -1,5 +1,5 @@
 /*
- * Botão de tema claro/escuro. Sem escolha do leitor, o blog segue o aparelho.
+ * Botão de modo claro/escuro. Sem escolha do leitor, o blog segue o aparelho.
  * A escolha fica só no navegador (localStorage), sem cookies.
  */
 (function () {
@@ -13,7 +13,7 @@
 
   function apply(theme) {
     root.setAttribute('data-theme', theme);
-    label.textContent = theme === 'dark' ? 'Tema claro' : 'Tema escuro';
+    label.textContent = theme === 'dark' ? 'Modo claro' : 'Modo escuro';
     button.title = label.textContent;
   }
 

@@ -11,7 +11,7 @@ são usadas e como você pode pedir a correção ou a exclusão delas.
 
 - Você pode ler todo o blog sem se identificar.
 - Não usamos cookies, anúncios nem ferramentas de análise de audiência.
-- Se você escolher o tema claro ou escuro, essa preferência fica salva apenas no seu navegador.
+- Se você escolher o modo claro ou escuro, essa preferência fica salva apenas no seu navegador.
 - Só recebemos seu nome, seu e-mail e sua mensagem se você os enviar por um formulário.
 - Seu e-mail nunca é publicado.
 

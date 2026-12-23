@@ -1,12 +1,15 @@
-# Verifica os temas (categories:) de todos os posts contra _data/topics.yml.
-# Roda no GitHub Actions antes de publicar; se houver erro, o site não é publicado.
+# Verifica o cabeçalho de todos os posts antes de publicar:
+# - temas (categories:) contra _data/topics.yml;
+# - estudo do grupo (paper:): cada chave precisa existir em _bibliography/references.bib.
+# Roda no GitHub Actions; se houver erro, o site não é publicado.
 # Para rodar no seu computador, na pasta do blog:
-#   docker run --rm -v "$PWD":/app -w /app ruby:2.7.2 ruby .github/scripts/check_topics.rb
+#   docker run --rm -v "$PWD":/app -w /app ruby:2.7.2 ruby .github/scripts/check_posts.rb
 require "yaml"
 require "date"
 
 topics = YAML.safe_load(File.read("_data/topics.yml")).map { |t| t["name"] }
 by_lower = topics.map { |t| [t.downcase, t] }.to_h
+bib_keys = File.read("_bibliography/references.bib", encoding: "utf-8").scan(/^@\w+\{([^,\s]+),/).flatten
 errors = []
 
 Dir.glob("_posts/*.md").sort.each do |path|
@@ -18,6 +21,9 @@ Dir.glob("_posts/*.md").sort.each do |path|
   errors << "#{path}: nenhum tema em categories:" if cats.empty?
   errors << "#{path}: #{cats.size} temas; o máximo é 5" if cats.size > 5
   errors << "#{path}: tema repetido" if cats.uniq.size != cats.size
+  Array(data["paper"]).each do |key|
+    errors << "#{path}: paper \"#{key}\" não está em _bibliography/references.bib" unless bib_keys.include?(key.to_s)
+  end
   cats.each do |c|
     next if topics.include?(c)
     hint = by_lower[c.to_s.downcase]
@@ -32,9 +38,9 @@ Array(home["topics"]).each do |c|
 end
 
 if errors.empty?
-  puts "Temas: tudo certo (#{Dir.glob('_posts/*.md').size} posts, #{topics.size} temas aprovados)."
+  puts "Posts: tudo certo (#{Dir.glob('_posts/*.md').size} posts, #{topics.size} temas aprovados)."
 else
-  puts "Temas com problema:"
+  puts "Posts com problema:"
   errors.each { |e| puts "  - #{e}" }
   exit 1
 end

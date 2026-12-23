@@ -945,7 +945,7 @@ a:focus-visible,
   overflow-wrap: anywhere;
 }
 
-/* Botão de tema claro/escuro */
+/* Botão de modo claro/escuro */
 
 .theme-toggle {
   display: flex;
@@ -1435,4 +1435,108 @@ a:focus-visible,
   font-size: 15px;
   color: #7b1e14;
   background: #fdecea;
+}
+
+/* Estudo do grupo: destaque no topo do artigo (_includes/group_paper.html) */
+.group-paper {
+  margin: 4px 0 24px;
+  padding: 16px 20px;
+  border-left: 4px solid #83ccf7;
+  border-radius: 6px;
+  font-family: "PT Sans", sans-serif;
+  background: #eaf5fd;
+}
+
+.group-paper p {
+  margin: 0;
+}
+
+.group-paper .group-paper-label {
+  font-weight: 700;
+  color: #10223a;
+}
+
+.group-paper .group-paper-ref {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: rgba(0, 0, 0, 0.72);
+}
+
+.group-paper .group-paper-link {
+  margin-top: 10px;
+}
+
+.group-paper-link a {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-decoration-color: rgba(255, 229, 31, 0.85);
+  text-underline-offset: 3px;
+}
+
+/* Etiqueta "Nossa pesquisa" nos cartões (_includes/group_tag.html) */
+.group-tag {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.8em;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+  color: #10223a;
+  background: #d4ecfb;
+}
+
+/* Sobre a capa: canto superior esquerdo da imagem */
+.cover-frame {
+  position: relative;
+  display: block;
+}
+
+.cover-frame img {
+  display: block;
+}
+
+/* Azul translúcido: a capa aparece por trás; o desfoque mantém o texto legível */
+.cover-frame .group-tag {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  margin: 0;
+  padding: 2px 10px;
+  font-size: 0.75rem;
+  background: rgba(212, 236, 251, 0.72);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  box-shadow: 0 1px 3px rgba(16, 34, 58, 0.25);
+}
+
+@media (max-width: 767px) {
+  /* Miniatura pequena em "Leia também": etiqueta menor */
+  .related-post .cover-frame .group-tag {
+    top: 4px;
+    left: 4px;
+    padding: 1px 6px;
+    font-size: 0.65rem;
+  }
+}
+
+/* Página Nossa pesquisa */
+ol.publications {
+  padding-left: 1.2em;
+}
+
+ol.publications li + li {
+  margin-top: 1.4em;
+}
+
+.publication-ref {
+  margin-bottom: 4px;
+}
+
+.publication-post {
+  font-family: "PT Sans", sans-serif;
+  font-size: 0.95em;
 }

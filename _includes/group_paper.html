@@ -1,0 +1,21 @@
+{% comment %}
+  Destaque no topo do artigo que explica um estudo do grupo.
+  Vem do campo "paper:" no cabeçalho do post: a chave do artigo em
+  _bibliography/references.bib, ou uma lista de chaves ([ chave1, chave2 ]).
+  A citação sai do .bib, no mesmo estilo das referências.
+{% endcomment %}
+{%- if page.paper -%}
+{%- assign paper_keys = page.paper | join: " " | split: " " -%}
+<aside class="group-paper" aria-label="Estudo do nosso grupo">
+  <p class="group-paper-label">Este artigo explica {% if paper_keys.size > 1 %}estudos{% else %}um estudo{% endif %} do nosso grupo</p>
+  {%- for paper_key in paper_keys %}
+  {%- capture paper_ref %}{% bibliography --query @*[key={{ paper_key }}] --prefix paper %}{% endcapture %}
+  {%- assign paper_ref = paper_ref | split: "<li>" | last | split: "</li>" | first %}
+  <p class="group-paper-ref">{{ paper_ref | strip }}</p>
+  {%- if paper_ref contains 'href="https://doi.org/' %}
+  {%- assign paper_url = paper_ref | split: 'href="https://doi.org/' | last | split: '"' | first %}
+  <p class="group-paper-link"><a href="https://doi.org/{{ paper_url }}">Ler o estudo na revista</a></p>
+  {%- endif %}
+  {%- endfor %}
+</aside>
+{%- endif -%}

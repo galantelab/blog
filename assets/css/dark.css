@@ -1,5 +1,5 @@
 /*
- * Tema escuro (rascunho). Só muda cores; o tema claro não é afetado.
+ * Modo escuro (rascunho). Só muda cores; o modo claro não é afetado.
  * O atributo data-theme é definido no <head> e por assets/js/dark-mode.js.
  */
 :root[data-theme="dark"] {
@@ -276,4 +276,27 @@
 
 [data-theme="dark"] .back-to-top:hover {
   background: #b3e0fb;
+}
+
+/* Estudos do grupo */
+[data-theme="dark"] .group-paper {
+  border-left-color: var(--azul);
+  background: var(--destaque);
+}
+
+[data-theme="dark"] .group-paper .group-paper-label {
+  color: var(--titulo);
+}
+
+[data-theme="dark"] .group-paper .group-paper-ref {
+  color: var(--texto);
+}
+
+[data-theme="dark"] .group-tag {
+  color: var(--tinta);
+  background: var(--azul);
+}
+
+[data-theme="dark"] .cover-frame .group-tag {
+  background: rgba(131, 204, 247, 0.75);
 }

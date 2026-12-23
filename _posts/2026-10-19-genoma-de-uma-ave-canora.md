@@ -7,6 +7,7 @@ description: >-
   invisíveis e novas retrocópias.
 author: lcoliveira
 categories: [ "Genômica", "Retrocópia", "Evolução" ]
+paper: formenti2026
 image: assets/images/21.jpg
 image_ai: [ "Claude" ]
 ---
@@ -19,9 +20,9 @@ em parceria com o laboratório do Dr. Erich Jarvis (Rockefeller University) o
 diamante-mandarim (*Taeniopygia guttata*) {% cite formenti2026 %}.
 
 Pelo nosso grupo, participaram desse projeto eu (Lorraine Christine), nosso
-orientador [Dr. Pedro A. F. Galante](https://doi.org/10.1016/j.cell.2026.07.018),
-o [Dr.  Rafael L. V.  Mercuri](https://doi.org/10.1016/j.cell.2026.07.018) e a
-ex-aluna do grupo, [Dra. Helena B. da Conceição](https://doi.org/10.1016/j.cell.2026.07.018).
+orientador [Dr. Pedro A. F. Galante]({{ '/autores/pgalante/' | relative_url }}),
+o Dr. Rafael L. V. Mercuri e a
+ex-aluna do grupo, [Dra. Helena B. da Conceição]({{ '/autores/hconceicao/' | relative_url }}).
 Nosso grupo trabalha no Centro de Oncologia Molecular do Hospital Sírio-Libanês, em
 São Paulo, e o artigo reúne dezenas de outros pesquisadores ao redor do mundo,
 de instituições como a Rockefeller University (nos EUA), além de outras

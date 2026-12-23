@@ -7,6 +7,7 @@ description: >-
   caminhos isso abre para tratamentos.
 author: ndalessandre
 categories: [ "Retrovírus endógenos", "Elementos transponíveis", "Câncer" ]
+paper: arantes2025
 image: assets/images/18.jpg
 image_ai: [ "Gemini" ]
 ---
@@ -18,7 +19,7 @@ quais são elementos remanescentes de infecções virais ancestrais que se
 integraram permanentemente ao nosso DNA (genoma).
 
 Nossa revisão escrita pelo grupo e publicada recentemente na revista Mobile DNA
-{% cite arantes2025 -A %} [(link para o trabalho completo)](https://doi.org/10.1186/s13100-025-00383-8)
+{% cite arantes2025 -A %}
 revelamos que o papel desses HERVs ("fósseis virais") é muito mais complexo do
 que se imaginava, atuando como um elo entre dois dos maiores desafios da biologia
 moderna: o envelhecimento e o câncer.

@@ -1,15 +1,18 @@
 <!-- begin post -->
 <article class="card">
   {% if post.image %}
-  <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
-    <img class="rounded mb-3" src="{{ site.baseurl }}/{{ post.image }}" alt="" width="730" height="383" loading="lazy">
-  </a>
+  <div class="cover-frame">
+    <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+      <img class="rounded mb-3" src="{{ site.baseurl }}/{{ post.image }}" alt="" width="730" height="383" loading="lazy">
+    </a>
+    {% include group_tag.html post=post %}
+  </div>
   {% endif %}
   <div class="card-block">
     <h3 class="card-title h4 serif-font"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
     <p class="card-text text-muted">{% if post.description %}{{ post.description | escape }}{% else %}{{ post.excerpt | strip_html | truncatewords: 20 }}{% endif %}</p>
     <p class="post-meta">
-      {% include /functions/author_link.html id=post.author %}<br>
+      {% unless post.image %}{% include group_tag.html post=post %}{% endunless %}{% include /functions/author_link.html id=post.author %}<br>
       <time datetime="{{ post.date | date: "%Y-%m-%d" }}">{% include /functions/date_to_string_pt.html date=post.date %}</time>
       · {% include /functions/reading_time.html content=post.content %}
     </p>

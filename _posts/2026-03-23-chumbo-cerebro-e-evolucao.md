@@ -7,6 +7,7 @@ description: >-
   cérebro humano e da linguagem.
 author: fferreira
 categories: [ "Evolução", "Neurociência", "Splicing alternativo" ]
+paper: boyau2025
 image: assets/images/19.jpg
 image_ai: [ "Gemini" ]
 ---
@@ -18,8 +19,7 @@ desempenhado um papel importante nesse processo?</mark>
 
 Um estudo recentemente {% cite boyau2025 %} publicado na prestigiada revista
 *Science Advances*, **em  que nosso grupo participou ativamente e deu
-importantes contribuições**, levanta exatamente essa hipótese ([link para o
-trabalho completo](https://www.science.org/doi/10.1126/sciadv.adr1524)). Nós
+importantes contribuições**, levanta exatamente essa hipótese. Nós
 investigamos como a exposição intermitente ao chumbo, um metal pesado tóxico,
 pode ter influenciado o desenvolvimento cerebral de hominídeos ao longo de
 milhares de anos \- e como essa história ainda pode ecoar no nosso cérebro

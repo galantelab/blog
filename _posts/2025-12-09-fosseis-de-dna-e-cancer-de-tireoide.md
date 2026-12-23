@@ -7,6 +7,7 @@ description: >-
   podem ajudar a frear esse processo.
 author: ndalessandre
 categories: [ "Câncer", "Retrovírus endógenos", "LINE-1", "Elementos transponíveis", "Medicina de precisão" ]
+paper: dalessandre2025
 image: assets/images/17.jpg
 image_ai: [ "Gemini" ]
 ---
@@ -38,8 +39,7 @@ Em células saudáveis, nosso corpo mantém esses elementos em um silêncio
 rigoroso, por meio de um sistema de vigilância epigenética.
 
 No entanto, como detalhamos em nossa revisão recém-publicada na prestigiosa
-revista Reviews in Endocrine and Metabolic Disorders {% cite dalessandre2025 -A %}
-[(link para o trabalho completo)](https://link.springer.com/article/10.1007/s11154-025-10008-3),
+revista Reviews in Endocrine and Metabolic Disorders {% cite dalessandre2025 -A %},
 essa vigilância falha diante dos tumores de tireoide mais
 agressivos. É como se a "polícia do genoma" ficasse desativada e esses códigos
 adormecidos começassem a despertar.

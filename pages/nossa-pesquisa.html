@@ -1,0 +1,32 @@
+---
+layout: page
+title: Nossa pesquisa
+description: >-
+  Estudos do nosso grupo explicados no blog em linguagem acessível, com a
+  referência de cada estudo publicado em revista científica.
+permalink: /nossa-pesquisa/
+---
+{% comment %}
+  Gerada a partir do campo "paper:" dos posts: cada estudo do grupo explicado
+  no blog, do artigo mais recente para o mais antigo. Nada a editar aqui;
+  basta o post ter "paper: chave" (chave do _bibliography/references.bib).
+{% endcomment %}
+
+<p>Estes são os estudos do nosso grupo que já explicamos aqui no blog. Cada um
+traz a referência do estudo, publicado em revista científica, e o link para o
+artigo do blog que o explica em linguagem acessível. A lista não inclui todos
+os estudos do grupo, apenas os que já ganharam um artigo no blog.</p>
+
+{% assign paper_posts = site.posts | where_exp: "post", "post.paper" %}
+<ol class="publications">
+  {%- for post in paper_posts %}
+  {%- assign paper_keys = post.paper | join: " " | split: " " %}
+  {%- for paper_key in paper_keys %}
+  <li>
+    {%- capture paper_ref %}{% bibliography --query @*[key={{ paper_key }}] --prefix pub %}{% endcapture %}
+    <p class="publication-ref">{{ paper_ref | split: "<li>" | last | split: "</li>" | first | strip }}</p>
+    <p class="publication-post">Explicado no blog: <a href="{{ post.url | relative_url }}">{{ post.title }}</a></p>
+  </li>
+  {%- endfor %}
+  {%- endfor %}
+</ol>

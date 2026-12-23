@@ -42,12 +42,12 @@ jobs:
           -w /usr/srv/app
           ruby:2.7.2 bundle install
 
-      - name: Check topics
+      - name: Check posts
         run: >
           docker run --rm
           -v ${{ github.workspace }}:/app
           -w /app
-          ruby:2.7.2 ruby .github/scripts/check_topics.rb
+          ruby:2.7.2 ruby .github/scripts/check_posts.rb
 
       - name: Build Docker image
         run: docker buildx build --load -t blog-builder .

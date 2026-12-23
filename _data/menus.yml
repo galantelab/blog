@@ -9,14 +9,14 @@ topmenu:
 - title: Página inicial
   url: ""
 
+- title: Nossa pesquisa
+  url: "nossa-pesquisa/"
+
 - title: Temas
   url: "categorias/"
 
 - title: Quem somos
   url: "quem-somos/"
-
-- title: Fale conosco
-  url: "fale-conosco/"
 
 # Footer Menu
 footermenu:
@@ -29,6 +29,9 @@ footermenu:
 
 - title: Política de privacidade
   url: "politica-de-privacidade/"
+
+- title: Fale conosco
+  url: "fale-conosco/"
 
 - title: Feed (RSS)
   url: "feed/"

@@ -26,10 +26,13 @@ layout: default
   </div>
   <a class="home-featured" href="{{ destaque.url | relative_url }}">
     {% if destaque.image %}
-    <img src="{{ site.baseurl }}/{{ destaque.image }}" alt="" width="730" height="383">
+    <span class="cover-frame">
+      <img src="{{ site.baseurl }}/{{ destaque.image }}" alt="" width="730" height="383">
+      {% include group_tag.html post=destaque %}
+    </span>
     {% endif %}
     <span class="home-featured-text">
-      <span class="post-meta">{% if destaque.featured %}Em destaque{% else %}Artigo mais recente{% endif %} · {% include /functions/reading_time.html content=destaque.content %}</span>
+      <span class="post-meta">{% unless destaque.image %}{% include group_tag.html post=destaque %}{% endunless %}{% if destaque.featured %}Em destaque{% else %}Artigo mais recente{% endif %} · {% include /functions/reading_time.html content=destaque.content %}</span>
       <strong class="serif-font">{{ destaque.title }}</strong>
     </span>
   </a>

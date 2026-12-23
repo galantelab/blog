@@ -7,6 +7,7 @@ description: >-
   normais e no câncer.
 author: hconceicao
 categories: [ "Retrocópia", "Câncer" ]
+paper: mercuri2023
 image: assets/images/7.jpg
 image_ai: [ "ChatGPT" ]
 ---
