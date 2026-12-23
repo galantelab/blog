@@ -9,11 +9,11 @@ topmenu:
 - title: Página inicial
   url: ""
 
-- title: Nossa pesquisa
-  url: "nossa-pesquisa/"
-
 - title: Temas
   url: "categorias/"
+
+- title: Nossa pesquisa
+  url: "nossa-pesquisa/"
 
 - title: Quem somos
   url: "quem-somos/"
