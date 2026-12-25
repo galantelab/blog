@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% comment %}
+  Página "Quem somos", inspirada na página About do Distill: largura total,
+  uma frase de apresentação e seções com foto de um lado e texto do outro,
+  alternando os lados, separadas por linhas. O texto fica em pages/quem-somos.md;
+  editores em "editors:" no cabeçalho da página (_includes/editors.html).
+{% endcomment %}
+<article class="about">
+  <header class="about-hero">
+    <h1 class="about-title">{{ page.title }}</h1>
+    {% if page.statement %}<p class="about-statement serif-font">{{ page.statement }}</p>{% endif %}
+  </header>
+  {{ content }}
+</article>

@@ -302,3 +302,19 @@
 [data-theme="dark"] .cover-frame .group-tag {
   box-shadow: 1px 1px 0 var(--azul);
 }
+
+/* Página Quem somos */
+[data-theme="dark"] .about-title,
+[data-theme="dark"] .about-figure figcaption,
+[data-theme="dark"] .editor-role {
+  color: var(--suave);
+}
+
+[data-theme="dark"] .about-statement {
+  color: var(--titulo);
+}
+
+[data-theme="dark"] .about-row,
+[data-theme="dark"] .about-people {
+  border-top-color: var(--borda);
+}

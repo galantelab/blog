@@ -1,0 +1,21 @@
+{% comment %}
+  Editores do blog, como no Distill: foto, nome e, abaixo, a função.
+  Lista em "editors:" no cabeçalho da página (id de _data/authors.yml e role).
+{% endcomment %}
+{% if page.editors %}
+<section class="about-people" aria-labelledby="editores">
+  <h2 class="serif-font" id="editores">Editores</h2>
+  <ul class="editor-list">
+    {%- for editor in page.editors %}
+    {%- assign person = site.data.authors[editor.id] %}
+    <li>
+      <a href="{{ '/autores/' | append: editor.id | append: '/' | relative_url }}">
+        <img src="{{ site.baseurl }}/{{ person.avatar }}" alt="" width="120" height="120" loading="lazy">
+        <strong>{{ person.display_name }}</strong>
+      </a>
+      <span class="editor-role">{{ editor.role }}</span>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{% endif %}
