@@ -11,8 +11,10 @@ statement: >-
 editors:
   - id: pgalante
     role: Editor-chefe
+    affiliation: Instituto de Ensino e Pesquisa, Hospital Sírio-Libanês, São Paulo, SP, Brasil
   - id: tmiller
     role: Editor executivo<br>e idealizador do projeto
+    affiliation: Instituto de Ensino e Pesquisa, Hospital Sírio-Libanês, São Paulo, SP, Brasil
 ---
 {% comment %}
   Imagens em domínio público (assets/images/quem-somos/). Cada legenda traz
@@ -56,9 +58,6 @@ que se copiam e mudam de lugar no genoma.
 Quase tudo o que a ciência descobre é publicado em revistas especializadas,
 em inglês e muitas vezes pago. Este blog leva esse conhecimento a estudantes,
 professores, pacientes e a qualquer pessoa curiosa.
-
-O blog é de publicação contínua: cada artigo é publicado assim que fica
-pronto, sem datas fixas.
 
 </div>
 </section>
@@ -127,6 +126,49 @@ Rua Professor Daher Cutait, 69, Bela Vista<br>
 01308-060, São Paulo, SP, Brasil
 
 [Ver no mapa](https://www.openstreetmap.org/search?query=Rua%20Professor%20Daher%20Cutait%2C%2069%2C%20S%C3%A3o%20Paulo)
+
+</div>
+</section>
+
+<section class="about-row" markdown="1">
+<figure class="about-figure">
+  <img class="rounded" src="{{ '/assets/images/quem-somos/expediente.jpg' | relative_url }}" alt="Página de rosto impressa com o título Le Journal des Sçavans, a data de 1665 e um ornamento ao centro" width="668" height="1100" loading="lazy">
+  <figcaption>Página de rosto do primeiro número do <em>Journal des sçavans</em>, publicado em Paris em 5 de janeiro de 1665 e considerado o primeiro periódico científico da Europa. Imagem: <em>Le Journal des sçavans</em>, n.º 1, 1665. Wikimedia Commons. Domínio público.</figcaption>
+</figure>
+<div class="about-text article-post serif-font" markdown="1">
+
+{% comment %}
+  O expediente reúne, num só lugar, as informações que o Centro Brasileiro
+  do ISSN (CBISSN/Ibict) pede: tipo de publicação, periodicidade, início,
+  responsável com e-mail (author e email do _config.yml), instituição com
+  endereço e corpo editorial (logo abaixo, em "Editores").
+{% endcomment %}
+
+## Expediente
+
+O blog do Galanteslab é uma publicação eletrônica de divulgação científica,
+em fluxo contínuo desde agosto de 2023. Cada artigo é publicado
+individualmente, com data completa, sem agrupamento em volumes ou fascículos.
+Seguem os dados para bibliotecas, catálogos e quem quiser nos citar:
+
+<dl class="about-facts">
+  <dt>Título</dt>
+  <dd>{{ site.title }}</dd>
+  <dt>Tipo</dt>
+  <dd>Publicação eletrônica de divulgação científica</dd>
+  <dt>Periodicidade</dt>
+  <dd>Fluxo contínuo</dd>
+  <dt>Início da publicação</dt>
+  <dd>Agosto de 2023</dd>
+  <dt>Idioma</dt>
+  <dd>Português</dd>
+  <dt>Licença</dt>
+  <dd><a href="https://creativecommons.org/licenses/by/4.0/deed.pt_BR">Creative Commons Atribuição 4.0</a></dd>
+  <dt>Responsável</dt>
+  <dd>{{ site.author }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+  <dt>Instituição</dt>
+  <dd>Instituto de Ensino e Pesquisa do Hospital Sírio-Libanês<br>Rua Professor Daher Cutait, 69, Bela Vista<br>01308-060, São Paulo, SP, Brasil</dd>
+</dl>
 
 </div>
 </section>

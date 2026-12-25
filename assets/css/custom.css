@@ -1712,6 +1712,40 @@ ol.publications li + li {
   color: #5c6670;
 }
 
+.editor-affiliation {
+  margin-top: 4px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #5c6670;
+}
+
+/* Expediente: ficha da publicação (o que o CBISSN pede) */
+.about-facts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 8px 24px;
+  margin: 24px 0 0;
+  font-family: "PT Sans", sans-serif;
+  font-size: 1rem;
+}
+
+.about-facts dt {
+  font-weight: 700;
+  color: #5c6670;
+}
+
+.about-facts dd {
+  margin: 0;
+}
+
+.about-facts a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 229, 31, 0.85);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+
 @media (max-width: 991px) {
   .about .author-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1727,6 +1761,16 @@ ol.publications li + li {
   .about-row {
     grid-template-columns: minmax(0, 1fr);
     gap: 24px;
+  }
+
+  /* Ficha em uma coluna: rótulo acima do valor */
+  .about-facts {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+
+  .about-facts dd {
+    margin-bottom: 10px;
   }
 
   .about-row:nth-of-type(even) .about-figure {

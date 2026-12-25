@@ -1,6 +1,7 @@
 {% comment %}
-  Editores do blog, como no Distill: foto, nome e, abaixo, a função.
-  Lista em "editors:" no cabeçalho da página (id de _data/authors.yml e role).
+  Editores do blog, como no Distill: foto, nome e, abaixo, a função e a
+  filiação. Lista em "editors:" no cabeçalho da página (id de
+  _data/authors.yml, role e affiliation).
 {% endcomment %}
 {% if page.editors %}
 <section class="about-people" aria-labelledby="editores">
@@ -14,6 +15,9 @@
         <strong>{{ person.display_name }}</strong>
       </a>
       <span class="editor-role">{{ editor.role }}</span>
+      {%- if editor.affiliation %}
+      <span class="editor-affiliation">{{ editor.affiliation }}</span>
+      {%- endif %}
     </li>
     {%- endfor %}
   </ul>
