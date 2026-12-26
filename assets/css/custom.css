@@ -1783,12 +1783,19 @@ ol.publications li + li {
   }
 }
 
+/* Menu ao rolar a página: linha fina embaixo, como no tema escuro (no
+   lugar da sombra larga do tema original) */
+.start-header.scroll-on {
+  box-shadow: 0 1px 0 #dee2e6;
+}
+
 /* Rodapé (_layouts/default.html): marca à esquerda, colunas de links e,
-   embaixo, licença e ISSN */
+   embaixo, licença e ISSN. Fundo próprio, sem linhas: a cor marca o fim da
+   página (a página Quem somos já tem uma linha entre cada seção). */
 .site-footer {
+  background: #f3f6f9;
   margin-top: 72px;
-  padding: 48px 0 32px;
-  border-top: 1px solid #dee2e6;
+  padding: 48px 0 28px;
   font-family: "PT Sans", sans-serif;
   font-size: 0.95rem;
   color: #5c6670;
@@ -1835,10 +1842,8 @@ ol.publications li + li {
 .footer-heading {
   margin: 4px 0 12px;
   font-family: "PT Sans", sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.95rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: #10223a;
 }
 
@@ -1870,7 +1875,8 @@ ol.publications li + li {
   gap: 8px 24px;
   margin-top: 40px;
   padding-top: 20px;
-  border-top: 1px solid #dee2e6;
+  /* Um pouco mais escura que as outras linhas: o fundo do rodapé é cinza */
+  border-top: 1px solid #d3d9df;
 }
 
 .footer-bottom p {
