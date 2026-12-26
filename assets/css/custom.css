@@ -1915,3 +1915,26 @@ ol.publications li + li {
     align-items: flex-start;
   }
 }
+
+/* Página 404: gravura com legenda */
+.not-found-figure {
+  max-width: 560px;
+  margin: 0 auto 48px;
+}
+
+.not-found-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.not-found-figure figcaption {
+  max-width: none;
+  margin: 8px 0 0;
+  font-family: "PT Sans", sans-serif;
+  font-size: 0.9rem;
+  font-style: normal;
+  text-align: left;
+  color: #5c6670;
+  opacity: 1;
+}

@@ -305,6 +305,7 @@
 /* Página Quem somos */
 [data-theme="dark"] .about-title,
 [data-theme="dark"] .about-figure figcaption,
+[data-theme="dark"] .not-found-figure figcaption,
 [data-theme="dark"] .editor-role,
 [data-theme="dark"] .editor-affiliation,
 [data-theme="dark"] .about-facts dt {
