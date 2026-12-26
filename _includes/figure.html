@@ -1,8 +1,14 @@
 {% comment %}
   Figura com legenda, fonte e licença padronizadas.
 
+  Imagens de cada artigo ficam em assets/images/posts/<endereço do artigo>/
+  (o nome do arquivo do post sem a data): a capa é cover.jpg e as figuras,
+  fig-1.png, fig-2.png..., na ordem em que aparecem. img recebe o caminho a
+  partir de assets/images/, e a capa vai no cabeçalho do post:
+    image: assets/images/posts/nome-do-artigo/cover.jpg
+
   Imagem de um artigo que está em _bibliography/references.bib:
-    {% include figure.html n="1" img="9-1.png" alt="Descrição da imagem"
+    {% include figure.html n="1" img="posts/nome-do-artigo/fig-1.png" alt="Descrição da imagem"
        caption="Texto da legenda, com *itálico* e **negrito**."
        cite="smith2024" fig="4" adapted=true license="CC BY 4.0" %}
     Fonte: Adaptada de Smith et al. (2024, fig. 4), licenciada sob CC BY 4.0.
@@ -39,7 +45,7 @@
     {% capture caption %}
     Texto em várias linhas, com "aspas" e {% cite smith2024 %}.
     {% endcapture %}
-    {% include figure.html n="2" img="9-2.png" caption=caption cite="smith2024" %}
+    {% include figure.html n="2" img="posts/nome-do-artigo/fig-2.png" caption=caption cite="smith2024" %}
 
   n, alt, caption, fig, adapted, based_on, own, ai, license e width são opcionais. Com n="1", a figura
   ganha o endereço #fig1, para links no texto: [Figura 1](#fig1).

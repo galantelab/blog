@@ -7,7 +7,7 @@ description: >-
   10 dicas práticas.
 author: fferreira
 categories: [ "Carreira" ]
-image: assets/images/12.jpg
+image: assets/images/posts/intercambio-academico/cover.jpg
 image_ai: [ "Claude", "Gemini" ]
 ---
 
@@ -76,7 +76,7 @@ relativamente mais “automáticas”, mas não se engane! Se fosse uma viagem
 fácil, a passeio, qualquer um faria, não é mesmo? Mas você não é qualquer
 um e essa não seria a viagem da sua vida!
 
-{% include figure.html n="1" img="12-1.jpg"
+{% include figure.html n="1" img="posts/intercambio-academico/fig-1.jpg"
    alt="Jovem aguardando o seu embarque no avião"
    caption="O sonho de estudar no exterior só depende de você!"
    ai="ChatGPT" %}
@@ -258,7 +258,7 @@ com ele)! Essa experiência me mostrou claramente o **poder da convicção**;
 <mark>portanto, confie em seus instintos, mas sempre tenha a humildade de ouvir e
 aprender</mark>.
 
-{% include figure.html n="2" img="12-2.jpg"
+{% include figure.html n="2" img="posts/intercambio-academico/fig-2.jpg"
    alt="Autor em frente ao seu prédio de estágio"
    caption="Um feliz estudante de graduação em seu local de estágio."
    source="Arquivo pessoal" %}
@@ -309,7 +309,7 @@ namorada para pontos turísticos de San Diego e da Califórnia, como Los
 Angeles - uma tradição que repetimos desde a primeira viagem, quando fomos
 juntos a Chicago e Nova York ([Figura 3](#fig3)). Em paralelo a tudo isso, também.
 
-{% include figure.html n="3" img="12-3.jpg"
+{% include figure.html n="3" img="posts/intercambio-academico/fig-3.jpg"
    alt="Foto do autor no estilo Studio Ghibli"
    caption="Um feliz estudante de pós-graduação com sua namorada na Geisel Library
             ponto turístico da UCSD e de San Diego."
@@ -403,7 +403,7 @@ vida:
 - Participação em eventos acadêmicos e culturais.
 - Colaborações internacionais.
 
-{% include figure.html n="4" img="12-4.jpg"
+{% include figure.html n="4" img="posts/intercambio-academico/fig-4.jpg"
    alt="Foto do autor com Svante Pääbo"
    caption="Foto com Svante Pääbo, ganhador do prêmio Nobel de Fisiologia ou Medicina em 2022,
             durante sessão de pôster, na qual apresentava meu trabalho, no congresso 'Biology of Genomes' no CSHL

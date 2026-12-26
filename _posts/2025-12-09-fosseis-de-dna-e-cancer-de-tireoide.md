@@ -8,7 +8,7 @@ description: >-
 author: ndalessandre
 categories: [ "Câncer", "Retrovírus endógenos", "LINE-1", "Elementos transponíveis", "Medicina de precisão" ]
 paper: dalessandre2025
-image: assets/images/17.jpg
+image: assets/images/posts/fosseis-de-dna-e-cancer-de-tireoide/cover.jpg
 image_ai: [ "Gemini" ]
 ---
 

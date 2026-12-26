@@ -7,7 +7,7 @@ description: >-
   o Nobel em 1983.
 author: lcoliveira
 categories: [ "Elementos transponíveis", "História da ciência", "Mulheres na ciência" ]
-image: assets/images/13.jpg
+image: assets/images/posts/barbara-mcclintock/cover.jpg
 image_ai: [ "ChatGPT", "Claude" ]
 ---
 
@@ -63,7 +63,7 @@ biologia).
 McClintock obteve **bacharelado**, **mestrado** e **doutorado** em botânica pela
 própria Cornell, e se tornou uma das pioneiras da **citogenética moderna**.
 
-{% include figure.html n="1" img="13-1.jpg"
+{% include figure.html n="1" img="posts/barbara-mcclintock/fig-1.jpg"
    alt="Barbara McClintock em seu laboratório"
    caption="Foto de Barbara McClintock em seu laboratório em Cold Spring Harbor, 1947."
    source="Smithsonian Institution Archives / Science Service (1947), restauração de Adam Cuerden, via Wikimedia Commons"

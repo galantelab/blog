@@ -7,7 +7,7 @@ description: >-
   genéticas.
 author: echaves
 categories: [ "Doenças genéticas", "Bioinformática" ]
-image: assets/images/14.jpg
+image: assets/images/posts/erros-inatos-do-metabolismo/cover.jpg
 image_own: true
 ---
 

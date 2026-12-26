@@ -8,7 +8,7 @@ description: >-
 author: fferreira
 categories: [ "Evolução", "Neurociência", "Splicing alternativo" ]
 paper: boyau2025
-image: assets/images/19.jpg
+image: assets/images/posts/chumbo-cerebro-e-evolucao/cover.jpg
 image_ai: [ "Gemini" ]
 ---
 
@@ -79,7 +79,7 @@ blacki*, *Pongo sp.*, nosso “primo” *Homo neanderthalensis* e “nós”, *H
 sapiens*) habitavam determinadas regiões ricas em chumbo no solo ou na água
 ([Figura 1](#fig1)).
 
-{% include figure.html n="1" img="19-1.jpg"
+{% include figure.html n="1" img="posts/chumbo-cerebro-e-evolucao/fig-1.jpg"
    alt="Chumbo, evolução e desenvolvimento cerebral"
    caption="Infográfico ilustrando como a exposição ao chumbo não é um fenômeno exclusivo da era
             moderna. Ao longo da evolução, os hominídeos estavam expostos a esse metal por

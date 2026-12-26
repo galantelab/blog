@@ -7,7 +7,7 @@ description: >-
   com sua complexidade.
 author: lfarina
 categories: [ "Neurociência", "Inteligência artificial" ]
-image: assets/images/16.jpg
+image: assets/images/posts/a-navalha-e-o-labirinto/cover.jpg
 image_ai: [ "Claude", "Gemini" ]
 ---
 

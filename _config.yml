@@ -21,8 +21,8 @@ baseurl: "/blog"
 # Endereço dos artigos: só o nome do arquivo, sem data nem temas (ex.: /blog/genoma-de-uma-ave-canora/)
 permalink: /:title/
 url: "https://galantelab.github.io"
-logo: assets/images/logo.png
-favicon: assets/images/favicon.ico
+logo: assets/images/site/logo.png
+favicon: assets/images/site/favicon.ico
 paginate: 30
 formspree: xeqbgnlg
 feed_items: 10

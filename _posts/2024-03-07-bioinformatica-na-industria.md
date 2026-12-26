@@ -6,7 +6,7 @@ description: >-
   para quem busca uma oportunidade, mesmo antes de terminar a graduação.
 author: voliveira
 categories: [ "Bioinformática", "Carreira" ]
-image: assets/images/6.jpg
+image: assets/images/posts/bioinformatica-na-industria/cover.jpg
 image_ai: [ "ChatGPT" ]
 ---
 

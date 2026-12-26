@@ -7,7 +7,7 @@ description: >-
   medicina.
 author: pgalante
 categories: [ "Genômica", "História da ciência" ]
-image: assets/images/2.jpg
+image: assets/images/posts/projeto-genoma-humano/cover.jpg
 image_ai: [ "ChatGPT", "Claude" ]
 ---
 

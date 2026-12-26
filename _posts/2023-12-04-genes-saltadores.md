@@ -7,7 +7,7 @@ description: >-
   câncer.
 author: dmombach
 categories: [ "Elementos transponíveis", "Câncer" ]
-image: assets/images/3.jpg
+image: assets/images/posts/genes-saltadores/cover.jpg
 image_ai: [ "ChatGPT" ]
 ---
 

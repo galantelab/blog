@@ -7,7 +7,7 @@ description: >-
   em doenças humanas.
 author: ndalessandre
 categories: [ "Retrovírus endógenos", "Elementos transponíveis", "Evolução" ]
-image: assets/images/5.jpg
+image: assets/images/posts/retrovirus-endogenos/cover.jpg
 image_ai: [ "ChatGPT" ]
 ---
 

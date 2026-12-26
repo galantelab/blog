@@ -7,7 +7,7 @@ description: >-
   saúde.
 author: garantes
 categories: [ "Bioinformática", "Divulgação científica" ]
-image: assets/images/4.jpg
+image: assets/images/posts/importancia-da-bioinformatica/cover.jpg
 image_ai: [ "ChatGPT" ]
 ---
 

@@ -8,7 +8,7 @@ description: >-
 author: lcoliveira
 categories: [ "Genômica", "Retrocópia", "Evolução" ]
 paper: formenti2026
-image: assets/images/21.jpg
+image: assets/images/posts/genoma-de-uma-ave-canora/cover.jpg
 image_ai: [ "Claude" ]
 ---
 
@@ -37,7 +37,7 @@ caminho.
 
 ## Por que o diamante-mandarim?
 
-{% include figure.html n="1" img="21-1.png"
+{% include figure.html n="1" img="posts/genoma-de-uma-ave-canora/fig-1.png"
    alt="Representação do pássaro diamante-mandarim (Taeniopygia guttata)"
    caption="Representação do pássaro diamante-mandarim (Taeniopygia guttata)."
    ai="Claude" %}
@@ -110,7 +110,7 @@ microcromossomos, incluindo um subgrupo ainda menor apelidado de
 “cromossomos-ponto” (dot chromosomes), tão pequenos que mal aparecem ao
 microscópio.
 
-{% include figure.html n="2" img="21-2.png"
+{% include figure.html n="2" img="posts/genoma-de-uma-ave-canora/fig-2.png"
    alt="Os três tipos de cromossomos do diamante-mandarim"
    caption="Comparação dos três tipos de cromossomos do diamante-mandarim."
    ai="Claude" %}
@@ -136,7 +136,7 @@ extremamente repetitivo e historicamente o mais difícil de montar em qualquer
 ave. Você pode acompanhar as figuras do próprio paper, [clicando
 aqui](https://doi.org/10.1016/j.cell.2026.07.018).
 
-{% include figure.html n="3" img="21-3.png"
+{% include figure.html n="3" img="posts/genoma-de-uma-ave-canora/fig-3.png"
    alt="Comparação esquemática do genoma anterior e o novo genoma T2T"
    caption="Comparação esquemática do genoma anterior (com lacunas) e o novo genoma T2T (completo)."
    ai="Claude" %}
@@ -164,12 +164,12 @@ cromossomos-ponto do diamante-mandarim, uma espécie de “receita” estrutural
 vai do telômero ao centrômero, passa por regiões de heterocromatina e
 eucromatina e termina em outro telômero, sempre na mesma ordem.
 
-{% include figure.html n="4" img="21-4.png"
+{% include figure.html n="4" img="posts/genoma-de-uma-ave-canora/fig-4.png"
    alt="O satélite centromérico Tgut716A e o complexo do cinetocoro"
    caption="Representação do satélite centromérico Tgut716A e o complexo do cinetocoro."
    ai="Claude" %}
 
-{% include figure.html n="5" img="21-5.png"
+{% include figure.html n="5" img="posts/genoma-de-uma-ave-canora/fig-5.png"
    alt="O modelo TCHEST de organização dos cromossomos-ponto"
    caption="Representação do modelo TCHEST de organização dos cromossomos-ponto."
    ai="Claude" %}

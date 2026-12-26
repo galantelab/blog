@@ -8,7 +8,7 @@ description: >-
 author: hconceicao
 categories: [ "Retrocópia", "Câncer" ]
 paper: mercuri2023
-image: assets/images/7.jpg
+image: assets/images/posts/retrocopias-e-micrornas/cover.jpg
 image_ai: [ "ChatGPT" ]
 ---
 
@@ -74,7 +74,7 @@ retroduplicados de carona com o gene em que eles se localizavam e 7 vieram de
 uma sequência que só existe através das junções de exons. Como na figura
 esquemática abaixo:
 
-{% include figure.html n="1" img="7-1.png"
+{% include figure.html n="1" img="posts/retrocopias-e-micrornas/fig-1.png"
    alt="Esquema das classes de retro-miRs"
    caption="Classes de *retro-miRs* identificadas no estudo."
    cite="mercuri2023" fig="1" adapted=true license="CC BY 4.0" %}

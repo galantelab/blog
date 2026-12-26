@@ -8,7 +8,7 @@ description: >-
 author: dmombach
 categories: [ "Elementos transponíveis", "Câncer", "Medicina de precisão" ]
 paper: mombach2024
-image: assets/images/8.jpg
+image: assets/images/posts/genes-saltadores-e-cisplatina/cover.jpg
 image_ai: [ "ChatGPT" ]
 ---
 

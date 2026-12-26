@@ -1,6 +1,8 @@
 # Verifica o cabeçalho de todos os posts antes de publicar:
 # - temas (categories:) contra _data/topics.yml;
-# - estudo do grupo (paper:): cada chave precisa existir em _bibliography/references.bib.
+# - estudo do grupo (paper:): cada chave precisa existir em _bibliography/references.bib;
+# - imagens: a capa (image:) e as figuras (img="...") precisam existir e ficar na
+#   pasta do artigo, assets/images/posts/<nome do arquivo sem a data>/.
 # Roda no GitHub Actions; se houver erro, o site não é publicado.
 # Para rodar no seu computador, na pasta do blog:
 #   docker run --rm -v "$PWD":/app -w /app ruby:2.7.2 ruby .github/scripts/check_posts.rb
@@ -21,6 +23,24 @@ Dir.glob("_posts/*.md").sort.each do |path|
   errors << "#{path}: nenhum tema em categories:" if cats.empty?
   errors << "#{path}: #{cats.size} temas; o máximo é 5" if cats.size > 5
   errors << "#{path}: tema repetido" if cats.uniq.size != cats.size
+  slug = File.basename(path, ".md").sub(/\A\d{4}-\d{2}-\d{2}-/, "")
+  folder = "assets/images/posts/#{slug}/"
+  image = data["image"].to_s
+  if image.empty?
+    errors << "#{path}: sem capa em image:"
+  elsif !image.start_with?(folder)
+    errors << "#{path}: a capa (image:) deve ficar em #{folder}"
+  elsif !File.file?(image)
+    errors << "#{path}: a capa #{image} não existe"
+  end
+  text.scan(/img="([^"]+)"/).flatten.each do |img|
+    file = "assets/images/#{img}"
+    if !file.start_with?(folder)
+      errors << "#{path}: a figura img=\"#{img}\" deve ficar em #{folder}"
+    elsif !File.file?(file)
+      errors << "#{path}: a figura #{file} não existe"
+    end
+  end
   Array(data["paper"]).each do |key|
     errors << "#{path}: paper \"#{key}\" não está em _bibliography/references.bib" unless bib_keys.include?(key.to_s)
   end

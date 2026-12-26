@@ -17,7 +17,7 @@ editors:
     affiliation: Instituto de Ensino e Pesquisa, Hospital Sírio-Libanês, São Paulo, SP, Brasil
 ---
 {% comment %}
-  Imagens em domínio público (assets/images/quem-somos/). Cada legenda traz
+  Imagens em domínio público (assets/images/pages/quem-somos/). Cada legenda traz
   primeiro a nossa explicação da cena e depois "Imagem:" com o nome da obra,
   autor, ano, acervo e "via Wikimedia Commons", sem link, como nos artigos.
 
@@ -30,7 +30,7 @@ editors:
 
 <section class="about-row" markdown="1">
 <figure class="about-figure">
-  <img class="rounded" src="{{ '/assets/images/quem-somos/grupo.jpg' | relative_url }}" alt="Gravura de um grande palácio com colunas, onde dezenas de pessoas estudam globos, mapas, instrumentos e livros" width="1114" height="750" loading="lazy">
+  <img class="rounded" src="{{ '/assets/images/pages/quem-somos/grupo.jpg' | relative_url }}" alt="Gravura de um grande palácio com colunas, onde dezenas de pessoas estudam globos, mapas, instrumentos e livros" width="1114" height="750" loading="lazy">
   <figcaption>Cena imaginária em que pessoas de várias áreas, como astronomia, geografia, geometria e mecânica, trabalham lado a lado no mesmo palácio. Imagem: <em>A Academia das Ciências e das Belas-Artes</em>, Sébastien Le Clerc, 1698. Web Gallery of Art, via Wikimedia Commons. Domínio público.</figcaption>
 </figure>
 <div class="about-text article-post serif-font" markdown="1">
@@ -48,7 +48,7 @@ que se copiam e mudam de lugar no genoma.
 
 <section class="about-row" markdown="1">
 <figure class="about-figure">
-  <img class="rounded" src="{{ '/assets/images/quem-somos/por-que-escrevemos.jpg' | relative_url }}" alt="Gravura de um cientista fazendo uma demonstração para uma plateia lotada, com adultos e crianças" width="1096" height="801" loading="lazy">
+  <img class="rounded" src="{{ '/assets/images/pages/quem-somos/por-que-escrevemos.jpg' | relative_url }}" alt="Gravura de um cientista fazendo uma demonstração para uma plateia lotada, com adultos e crianças" width="1096" height="801" loading="lazy">
   <figcaption>Michael Faraday em uma das palestras de Natal para jovens que a Royal Institution, em Londres, oferece desde 1825 e que continuam até hoje. Faraday apresentou 19 dessas séries. Imagem: <em>Faraday dando uma palestra na Royal Institution</em>, gravura a partir de desenho de Alexander Blaikley, 1856. <em>The Illustrated London News</em>, via Wikimedia Commons. Domínio público.</figcaption>
 </figure>
 <div class="about-text article-post serif-font" markdown="1">
@@ -64,7 +64,7 @@ professores, pacientes e a qualquer pessoa curiosa.
 
 <section class="about-row" markdown="1">
 <figure class="about-figure">
-  <img class="rounded" src="{{ '/assets/images/quem-somos/nossa-pesquisa.jpg' | relative_url }}" alt="Gravura de um salão com grandes colunas, onde estudiosos leem e discutem rolos de papiro enquanto outros os guardam em estantes" width="1000" height="1017" loading="lazy">
+  <img class="rounded" src="{{ '/assets/images/pages/quem-somos/nossa-pesquisa.jpg' | relative_url }}" alt="Gravura de um salão com grandes colunas, onde estudiosos leem e discutem rolos de papiro enquanto outros os guardam em estantes" width="1000" height="1017" loading="lazy">
   <figcaption>Reconstituição imaginária, feita com base em alguns vestígios arqueológicos, da biblioteca que, a partir do século III a.C., reuniu no Egito boa parte do conhecimento do mundo antigo em rolos de papiro. Imagem: <em>A Grande Biblioteca de Alexandria</em>, O. Von Corven, século XIX. Wikimedia Commons. Domínio público.</figcaption>
 </figure>
 <div class="about-text article-post serif-font" markdown="1">
@@ -81,7 +81,7 @@ explicados aqui estão reunidos em
 
 <section class="about-row" markdown="1">
 <figure class="about-figure">
-  <img class="rounded" src="{{ '/assets/images/quem-somos/livre.jpg' | relative_url }}" alt="Gravura de uma oficina com três homens imprimindo gravuras em uma prensa, com as cópias secando no varal" width="1200" height="819" loading="lazy">
+  <img class="rounded" src="{{ '/assets/images/pages/quem-somos/livre.jpg' | relative_url }}" alt="Gravura de uma oficina com três homens imprimindo gravuras em uma prensa, com as cópias secando no varal" width="1200" height="819" loading="lazy">
   <figcaption>Numa oficina de Paris, os impressores entintam a chapa de cobre gravada, limpam o excesso e a passam na prensa. Cada passagem rende mais uma cópia, e as cópias secam penduradas no alto. Imagem: <em>Como se imprimem as gravuras em talho-doce</em>, Abraham Bosse, 1642. Musée Carnavalet, via Wikimedia Commons. Domínio público.</figcaption>
 </figure>
 <div class="about-text article-post serif-font" markdown="1">
@@ -97,7 +97,7 @@ republicado com crédito, sob a licença
 
 <section class="about-row" markdown="1">
 <figure class="about-figure">
-  <img class="rounded" src="{{ '/assets/images/quem-somos/seguro.jpg' | relative_url }}" alt="Gravura de um homem e uma mulher medindo a posição de uma estrela através de um grande sextante suspenso" width="786" height="1100" loading="lazy">
+  <img class="rounded" src="{{ '/assets/images/pages/quem-somos/seguro.jpg' | relative_url }}" alt="Gravura de um homem e uma mulher medindo a posição de uma estrela através de um grande sextante suspenso" width="786" height="1100" loading="lazy">
   <figcaption>Johannes e Elisabeth Hevelius medem a posição de uma estrela com um sextante, em Danzig (hoje Gdańsk, na Polônia). Elisabeth Hevelius (1647–1693) é considerada uma das primeiras mulheres astrônomas: trabalhou com o marido nas observações e, depois da morte dele, completou e publicou seu grande catálogo de estrelas. Imagem: gravura de Isaac Saal a partir de desenho de Andreas Stech, do livro <em>Machinae coelestis</em>, de Johannes Hevelius, 1673. Library of Congress, via Wikimedia Commons. Domínio público.</figcaption>
 </figure>
 <div class="about-text article-post serif-font" markdown="1">
@@ -112,7 +112,7 @@ publicados e trazem as referências, para quem quiser ir à fonte.
 
 <section class="about-row" markdown="1">
 <figure class="about-figure">
-  <img class="rounded" src="{{ '/assets/images/quem-somos/onde-estamos.jpg' | relative_url }}" alt="Mapa antigo da cidade de São Paulo, com o rio Tietê e o traçado das ruas" width="1200" height="840" loading="lazy">
+  <img class="rounded" src="{{ '/assets/images/pages/quem-somos/onde-estamos.jpg' | relative_url }}" alt="Mapa antigo da cidade de São Paulo, com o rio Tietê e o traçado das ruas" width="1200" height="840" loading="lazy">
   <figcaption>A cidade de São Paulo em 1897, no mapa organizado pela Intendência de Obras. Imagem: <em>Planta Geral da Capital de São Paulo</em>, sob a direção de Gomes Cardim, 1897. Arquivo Histórico de São Paulo, via Wikimedia Commons. Domínio público.</figcaption>
 </figure>
 <div class="about-text article-post serif-font" markdown="1">
@@ -130,7 +130,7 @@ Rua Professor Daher Cutait, 69, Bela Vista<br>
 
 <section class="about-row" markdown="1">
 <figure class="about-figure">
-  <img class="rounded" src="{{ '/assets/images/quem-somos/expediente.jpg' | relative_url }}" alt="Página de rosto impressa com o título Le Journal des Sçavans, a data de 1665 e um ornamento ao centro" width="668" height="1100" loading="lazy">
+  <img class="rounded" src="{{ '/assets/images/pages/quem-somos/expediente.jpg' | relative_url }}" alt="Página de rosto impressa com o título Le Journal des Sçavans, a data de 1665 e um ornamento ao centro" width="668" height="1100" loading="lazy">
   <figcaption>Página de rosto do primeiro número do <em>Journal des sçavans</em>, publicado em Paris em 5 de janeiro de 1665 e considerado o primeiro periódico científico da Europa. Imagem: <em>Le Journal des sçavans</em>, n.º 1, 1665. Wikimedia Commons. Domínio público.</figcaption>
 </figure>
 <div class="about-text article-post serif-font" markdown="1">

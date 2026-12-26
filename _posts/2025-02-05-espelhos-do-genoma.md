@@ -7,7 +7,7 @@ description: >-
   doenças.
 author: tmiller
 categories: [ "Retrocópia", "LINE-1", "Elementos transponíveis", "Evolução" ]
-image: assets/images/9.jpg
+image: assets/images/posts/espelhos-do-genoma/cover.jpg
 image_ai: [ "ChatGPT" ]
 ---
 
@@ -68,7 +68,7 @@ ser abduzido no citoplasma pelas proteínas de um outro gene, mais precisamente
 um **elemento móvel** (transponível) do genoma. O gene responsável por tal crime
 se chama **LINE1** (ou apenas **L1** para os íntimos) {% cite kaessmann2009 %}.
 
-{% include figure.html n="1" img="9-1.jpg"
+{% include figure.html n="1" img="posts/espelhos-do-genoma/fig-1.jpg"
    alt="Esquema da transcrição e tradução de genes codificadores"
    caption="O RNA mensageiro (RNAm) é transcrito a partir do DNA
             no núcleo da célula. Em seguida, ele é transportado para o citoplasma,
@@ -99,7 +99,7 @@ outros genes codificadores , o L1 é transcrito para o seu RNA mensageiro no
 núcleo e este, ao se transladar para o citoplasma, poderá ser traduzido nas
 proteínas supracitadas.
 
-{% include figure.html n="2" img="9-2.png"
+{% include figure.html n="2" img="posts/espelhos-do-genoma/fig-2.png"
    alt="Esquema do ciclo de duplicação do L1"
    caption="Ciclo de duplicação do L1. (A) O gene de L1 é transcrito
             num RNA mensageiro bicistrônico (L1 RNA). (B) L1 RNA é transportado para

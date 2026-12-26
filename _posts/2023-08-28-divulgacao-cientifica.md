@@ -7,7 +7,7 @@ description: >-
   inspira novos cientistas.
 author: tmiller
 categories: [ "Divulgação científica" ]
-image: assets/images/1.jpg
+image: assets/images/posts/divulgacao-cientifica/cover.jpg
 image_ai: [ "ChatGPT" ]
 ---
 
