@@ -1752,6 +1752,32 @@ ol.publications li + li {
   }
 }
 
+/* Expediente: "Como citar" o blog (_includes/blog_citation.html) */
+.blog-citation-title {
+  margin: 32px 0 0;
+  font-family: "PT Serif", serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.blog-citation {
+  font-family: "PT Sans", sans-serif;
+  font-size: 0.95rem;
+}
+
+.blog-citation p {
+  margin: 0 0 12px;
+}
+
+.blog-citation-status {
+  display: block;
+  margin-top: 8px;
+}
+
+.blog-citation-status:empty {
+  display: none;
+}
+
 /* Celulares: foto sempre acima do texto, uma coluna */
 @media (max-width: 767px) {
   .about-statement {

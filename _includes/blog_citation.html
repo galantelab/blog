@@ -1,0 +1,35 @@
+{% comment %}
+  "Como citar" o blog como um todo, no expediente da página Quem somos:
+  referência ABNT, com a data de acesso preenchida por assets/js/date.js.
+  Os dados vêm de "title", "subtitle" e "masthead" no _config.yml; o ISSN só
+  aparece depois de preenchido. Na ABNT, o subtítulo começa com minúscula.
+{% endcomment %}
+{%- assign m = site.masthead -%}
+{%- assign blog_url = '/' | absolute_url -%}
+{%- assign subtitle_rest = site.subtitle | slice: 1, site.subtitle.size -%}
+<h3 class="blog-citation-title">Como citar</h3>
+<div class="citation-box blog-citation">
+  <p id="blog-citation-text">{{ site.title | upcase }}: {{ site.subtitle | slice: 0 | downcase }}{{ subtitle_rest }}. {{ m.city }}: {{ m.publisher }}, {{ m.since }}-.{% if m.issn != "" %} ISSN {{ m.issn }}.{% endif %} Disponível em: {{ blog_url }}. Acesso em: <span id="curDate"></span>.</p>
+  <button class="btn btn-outline-dark" type="button" id="copy-blog-citation">Copiar citação</button>
+  <span class="blog-citation-status" id="blog-citation-status" role="status"></span>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  document.getElementById('copy-blog-citation').addEventListener('click', function () {
+    var source = document.getElementById('blog-citation-text');
+    var status = document.getElementById('blog-citation-status');
+    var text = source.textContent.replace(/\s+/g, ' ').trim();
+    function selectText() {
+      window.getSelection().selectAllChildren(source);
+      status.textContent = 'Não foi possível copiar. O texto está selecionado: copie manualmente.';
+    }
+    if (!navigator.clipboard) {
+      selectText();
+      return;
+    }
+    navigator.clipboard.writeText(text).then(function () {
+      status.textContent = 'Citação copiada!';
+    }, selectText);
+  });
+});
+</script>

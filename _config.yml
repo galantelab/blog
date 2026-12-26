@@ -1,6 +1,19 @@
 title: Galanteslab
+# Subtítulo: na página inicial, no expediente e na citação do blog (sem ponto final)
+subtitle: Genoma, câncer e bioinformática explicados por quem faz a pesquisa
 author: Thiago L. A. Miller
 email: tmiller@mochsl.org.br
+# Expediente (página Quem somos), como pede o Centro Brasileiro do ISSN.
+# O ISSN, quando concedido, aparece no expediente e na citação do blog.
+masthead:
+  responsible:
+    name: Pedro A. F. Galante
+    email: pgalante@mochsl.org.br
+  founder: Thiago L. A. Miller
+  publisher: Instituto de Ensino e Pesquisa do Hospital Sírio-Libanês
+  city: São Paulo
+  since: 2023
+  issn: ""
 timezone: America/Sao_Paulo
 locale: pt-BR
 lang: pt-BR

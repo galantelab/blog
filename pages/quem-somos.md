@@ -6,14 +6,14 @@ description: >-
   O blog do Galanteslab, grupo de bioinformática do Hospital Sírio-Libanês:
   quem somos, por que escrevemos e quem edita os artigos.
 statement: >-
-  Pesquisa em genômica e câncer explicada em português, por quem faz a
-  pesquisa, para quem quiser entender.
+  Pesquisa em genômica, câncer e bioinformática explicada em português, por
+  quem faz a pesquisa, para quem quiser entender.
 editors:
   - id: pgalante
     role: Editor-chefe
     affiliation: Instituto de Ensino e Pesquisa, Hospital Sírio-Libanês, São Paulo, SP, Brasil
   - id: tmiller
-    role: Editor executivo<br>e idealizador do projeto
+    role: Editor executivo
     affiliation: Instituto de Ensino e Pesquisa, Hospital Sírio-Libanês, São Paulo, SP, Brasil
 ---
 {% comment %}
@@ -38,8 +38,8 @@ editors:
 ## O grupo
 
 Somos um grupo de bioinformática fundado em junho de 2011. Fazemos parte do
-Centro de Oncologia Molecular do Instituto de Ensino e Pesquisa do Hospital
-Sírio-Libanês, em São Paulo. Estudamos o genoma e os genes ativos de células
+Instituto de Ensino e Pesquisa do Hospital Sírio-Libanês, em São Paulo.
+Estudamos o genoma e os genes ativos de células
 normais e doentes, com foco no câncer e nos elementos móveis: trechos do DNA
 que se copiam e mudam de lugar no genoma.
 
@@ -119,8 +119,6 @@ publicados e trazem as referências, para quem quiser ir à fonte.
 
 ## Onde estamos
 
-Galanteslab<br>
-Centro de Oncologia Molecular<br>
 Instituto de Ensino e Pesquisa do Hospital Sírio-Libanês<br>
 Rua Professor Daher Cutait, 69, Bela Vista<br>
 01308-060, São Paulo, SP, Brasil
@@ -140,8 +138,9 @@ Rua Professor Daher Cutait, 69, Bela Vista<br>
 {% comment %}
   O expediente reúne, num só lugar, as informações que o Centro Brasileiro
   do ISSN (CBISSN/Ibict) pede: tipo de publicação, periodicidade, início,
-  responsável com e-mail (author e email do _config.yml), instituição com
-  endereço e corpo editorial (logo abaixo, em "Editores").
+  fundador, responsável com e-mail, instituição com endereço e ISSN (os
+  dados vêm de "masthead" no _config.yml), a citação do blog e o corpo
+  editorial (logo abaixo, em "Editores").
 {% endcomment %}
 
 ## Expediente
@@ -154,6 +153,8 @@ Seguem os dados para bibliotecas, catálogos e quem quiser nos citar:
 <dl class="about-facts">
   <dt>Título</dt>
   <dd>{{ site.title }}</dd>
+  <dt>Subtítulo</dt>
+  <dd>{{ site.subtitle }}</dd>
   <dt>Tipo</dt>
   <dd>Publicação eletrônica de divulgação científica</dd>
   <dt>Periodicidade</dt>
@@ -164,11 +165,19 @@ Seguem os dados para bibliotecas, catálogos e quem quiser nos citar:
   <dd>Português</dd>
   <dt>Licença</dt>
   <dd><a href="https://creativecommons.org/licenses/by/4.0/deed.pt_BR">Creative Commons Atribuição 4.0</a></dd>
+  {%- if site.masthead.issn != "" %}
+  <dt>ISSN</dt>
+  <dd>{{ site.masthead.issn }}</dd>
+  {%- endif %}
+  <dt>Fundador</dt>
+  <dd>{{ site.masthead.founder }}</dd>
   <dt>Responsável</dt>
-  <dd>{{ site.author }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+  <dd>{{ site.masthead.responsible.name }}<br><a href="mailto:{{ site.masthead.responsible.email }}">{{ site.masthead.responsible.email }}</a></dd>
   <dt>Instituição</dt>
-  <dd>Instituto de Ensino e Pesquisa do Hospital Sírio-Libanês<br>Rua Professor Daher Cutait, 69, Bela Vista<br>01308-060, São Paulo, SP, Brasil</dd>
+  <dd>{{ site.masthead.publisher }}<br>Rua Professor Daher Cutait, 69, Bela Vista<br>01308-060, São Paulo, SP, Brasil</dd>
 </dl>
+
+{% include blog_citation.html %}
 
 </div>
 </section>
