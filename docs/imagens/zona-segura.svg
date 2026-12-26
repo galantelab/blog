@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="420" viewBox="0 0 730 420" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0.5" y="0.5" width="729" height="383" fill="#f6d5d5" stroke="#333"/>
+  <text x="365" y="24" font-size="14" fill="#b42318" text-anchor="middle">margem: pode ser cortada</text>
+  <rect x="58" y="38" width="614" height="307" fill="#d7eed6" stroke="#2e7d32" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="365" y="185" font-size="26" font-weight="bold" fill="#2e7d32" text-anchor="middle">ZONA SEGURA</text>
+  <text x="365" y="212" font-size="15" fill="#2e7d32" text-anchor="middle">rostos, título, elemento principal</text>
+  <text x="365" y="408" font-size="14" fill="#333" text-anchor="middle">730 × 383 px · folga de ~8% nas laterais e ~10% em cima e embaixo</text>
+</svg>

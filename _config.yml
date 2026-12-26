@@ -47,6 +47,7 @@ exclude:
   - LICENSE
   - Dockerfile
   - docker-compose.yml
+  - docs
 
 # Autores: veja _data/authors.yml
 
