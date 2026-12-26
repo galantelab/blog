@@ -9,7 +9,7 @@ Bem-vindo ao blog do {{ site.title }}!
 Ao acessar e utilizar o nosso blog, você concorda com os seguintes termos e condições.
 Se você não concordar com esses termos, pedimos que não utilize este site.
 
-### Uso do Site
+### Uso do site
 
 O {{ site.title }} é um blog de divulgação científica sem fins lucrativos, dedicado a fornecer
 informações educativas e de acesso livre.
@@ -25,7 +25,7 @@ Todo o conteúdo do blog, incluindo textos, imagens e figuras, segue essa licen�
 indicado de outra forma. Imagens e figuras de outras pessoas ou instituições trazem na legenda a
 fonte e a licença própria, e seguem as condições definidas por seus autores.
 
-### Perguntas dos Leitores
+### Perguntas dos leitores
 
 Você pode enviar perguntas aos pesquisadores pelo formulário ao final de cada artigo. As perguntas
 são lidas pela equipe antes de qualquer publicação, e podemos selecionar quais serão respondidas
@@ -39,7 +39,7 @@ e a dignidade de qualquer indivíduo ou grupo.
 **Saúde**: Os artigos e as respostas têm caráter educativo e não substituem a consulta com um
 profissional de saúde.
 
-### Responsabilidade e Limitações
+### Responsabilidade e limitações
 
 Todo o conteúdo do {{ site.title }} é fornecido apenas para fins informativos e educacionais.
 Não nos responsabilizamos por quaisquer decisões tomadas com base nas informações disponíveis neste site.
@@ -47,7 +47,7 @@ Não nos responsabilizamos por quaisquer decisões tomadas com base nas informa�
 O {{ site.title }} não se responsabiliza por opiniões expressas nas perguntas enviadas
 pelos leitores.
 
-### Alterações nos Termos
+### Alterações nos termos
 
 Podemos atualizar estes termos quando o blog mudar. A data abaixo indica a última atualização.
 
