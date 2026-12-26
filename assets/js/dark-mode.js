@@ -19,7 +19,7 @@
 
   function saved() {
     try {
-      return localStorage.getItem('tema');
+      return localStorage.getItem('theme');
     } catch (e) {
       return null;
     }
@@ -28,7 +28,7 @@
   button.addEventListener('click', function () {
     var theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     try {
-      localStorage.setItem('tema', theme);
+      localStorage.setItem('theme', theme);
     } catch (e) { /* navegação sem armazenamento: vale só nesta página */ }
     apply(theme);
   });

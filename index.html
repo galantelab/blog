@@ -9,8 +9,8 @@ layout: default
 {% comment %}
   Destaque: o post mais recente com "featured: true"; se não houver, o mais recente.
 {% endcomment %}
-{% assign destaque = site.posts | where: "featured", true | first %}
-{% unless destaque %}{% assign destaque = site.posts.first %}{% endunless %}
+{% assign featured_post = site.posts | where: "featured", true | first %}
+{% unless featured_post %}{% assign featured_post = site.posts.first %}{% endunless %}
 
 {% if paginator.page == 1 %}
 <!-- Intro + featured post
@@ -24,16 +24,16 @@ layout: default
       <a href="#artigos" class="home-link">Ver todos os artigos</a>
     </p>
   </div>
-  <a class="home-featured" href="{{ destaque.url | relative_url }}">
-    {% if destaque.image %}
+  <a class="home-featured" href="{{ featured_post.url | relative_url }}">
+    {% if featured_post.image %}
     <span class="cover-frame">
-      <img src="{{ site.baseurl }}/{{ destaque.image }}" alt="" width="730" height="383">
-      {% include group_tag.html post=destaque %}
+      <img src="{{ site.baseurl }}/{{ featured_post.image }}" alt="" width="730" height="383">
+      {% include group_tag.html post=featured_post %}
     </span>
     {% endif %}
     <span class="home-featured-text">
-      <span class="post-meta">{% unless destaque.image %}{% include group_tag.html post=destaque %}{% endunless %}{% if destaque.featured %}Em destaque{% else %}Artigo mais recente{% endif %} · {% include /functions/reading_time.html content=destaque.content %}</span>
-      <strong class="serif-font">{{ destaque.title }}</strong>
+      <span class="post-meta">{% unless featured_post.image %}{% include group_tag.html post=featured_post %}{% endunless %}{% if featured_post.featured %}Em destaque{% else %}Artigo mais recente{% endif %} · {% include /functions/reading_time.html content=featured_post.content %}</span>
+      <strong class="serif-font">{{ featured_post.title }}</strong>
     </span>
   </a>
 </section>

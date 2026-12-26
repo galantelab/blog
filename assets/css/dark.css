@@ -3,27 +3,27 @@
  * O atributo data-theme é definido no <head> e por assets/js/dark-mode.js.
  */
 :root[data-theme="dark"] {
-  --fundo: #0f1a2a;
-  --caixa: #1a2a40;
-  --destaque: #17405f;
-  --texto: #d7dfe8;
-  --titulo: #f1f5f9;
-  --suave: #a9b7c7;
-  --borda: #3a4e68;
-  --azul: #83ccf7;
-  --tinta: #10223a;
+  --background: #0f1a2a;
+  --surface: #1a2a40;
+  --highlight: #17405f;
+  --text: #d7dfe8;
+  --heading: #f1f5f9;
+  --muted: #a9b7c7;
+  --border: #3a4e68;
+  --accent: #83ccf7;
+  --ink: #10223a;
   color-scheme: dark;
 }
 
 [data-theme="dark"] body,
 [data-theme="dark"] .navigation-wrap,
 [data-theme="dark"] .pagination {
-  color: var(--texto);
-  background: var(--fundo);
+  color: var(--text);
+  background: var(--background);
 }
 
 [data-theme="dark"] .start-header.scroll-on {
-  box-shadow: 0 1px 0 var(--borda);
+  box-shadow: 0 1px 0 var(--border);
 }
 
 [data-theme="dark"] h1,
@@ -34,38 +34,38 @@
 [data-theme="dark"] h6,
 [data-theme="dark"] .h2,
 [data-theme="dark"] .h4 {
-  color: var(--titulo);
+  color: var(--heading);
 }
 
 [data-theme="dark"] .text-dark,
 [data-theme="dark"] a.text-dark:hover,
 [data-theme="dark"] a.text-dark:focus {
-  color: var(--titulo) !important;
+  color: var(--heading) !important;
 }
 
 [data-theme="dark"] .text-muted,
 [data-theme="dark"] a.text-muted:hover {
-  color: var(--suave) !important;
+  color: var(--muted) !important;
 }
 
 [data-theme="dark"] .post-meta,
 [data-theme="dark"] .home-topics span,
 [data-theme="dark"] .topic-count,
 [data-theme="dark"] blockquote {
-  color: var(--suave);
+  color: var(--muted);
 }
 
 [data-theme="dark"] .article-post,
 [data-theme="dark"] .navbar-toggler,
 [data-theme="dark"] .header-search button {
-  color: var(--texto);
+  color: var(--text);
 }
 
 [data-theme="dark"] .border-bottom,
 [data-theme="dark"] .search-results li,
 [data-theme="dark"] blockquote,
 [data-theme="dark"] hr {
-  border-color: var(--borda) !important;
+  border-color: var(--border) !important;
 }
 
 /* Caixas */
@@ -81,23 +81,23 @@
 [data-theme="dark"] .citation-box,
 [data-theme="dark"] .question,
 [data-theme="dark"] .author-header {
-  background: var(--caixa);
+  background: var(--surface);
 }
 
 [data-theme="dark"] .home-hero {
-  color: var(--titulo);
-  background: var(--destaque);
+  color: var(--heading);
+  background: var(--highlight);
 }
 
 [data-theme="dark"] .home-featured {
-  color: var(--titulo);
-  background: var(--caixa);
+  color: var(--heading);
+  background: var(--surface);
 }
 
 [data-theme="dark"] .alert {
-  color: var(--texto);
-  border-color: var(--azul) !important;
-  background: var(--caixa);
+  color: var(--text);
+  border-color: var(--accent) !important;
+  background: var(--surface);
 }
 
 /* Botões e temas */
@@ -106,9 +106,9 @@
 [data-theme="dark"] .btn-dark:hover,
 [data-theme="dark"] .btn-dark:focus,
 [data-theme="dark"] .btn-dark:not(:disabled):not(.disabled):active {
-  color: var(--tinta) !important;
-  border-color: var(--azul);
-  background: var(--azul);
+  color: var(--ink) !important;
+  border-color: var(--accent);
+  background: var(--accent);
 }
 
 [data-theme="dark"] .btn-dark:hover {
@@ -117,15 +117,15 @@
 }
 
 [data-theme="dark"] .btn-outline-dark {
-  color: var(--titulo);
-  border-color: var(--suave);
+  color: var(--heading);
+  border-color: var(--muted);
 }
 
 [data-theme="dark"] .btn-outline-dark:hover,
 [data-theme="dark"] .home-topics a:not(.home-topics-all):hover,
 [data-theme="dark"] .home-topics a:not(.home-topics-all):hover span {
-  color: var(--tinta);
-  background: var(--azul);
+  color: var(--ink);
+  background: var(--accent);
 }
 
 [data-theme="dark"] .home-topics a:not(.home-topics-all) {
@@ -133,19 +133,19 @@
 }
 
 [data-theme="dark"] .badge-dark {
-  color: var(--titulo);
-  background: var(--caixa);
+  color: var(--heading);
+  background: var(--surface);
 }
 
 [data-theme="dark"] a:focus-visible,
 [data-theme="dark"] .btn:focus-visible {
-  outline-color: var(--azul);
+  outline-color: var(--accent);
 }
 
 /* Textos dos artigos */
 
 [data-theme="dark"] .article-post a:hover {
-  color: var(--tinta);
+  color: var(--ink);
 }
 
 [data-theme="dark"] mark {
@@ -163,26 +163,26 @@
 }
 
 [data-theme="dark"] figcaption {
-  color: var(--suave);
+  color: var(--muted);
   opacity: 1;
 }
 
 [data-theme="dark"] .post-table table {
-  background-color: var(--caixa);
+  background-color: var(--surface);
 }
 
 [data-theme="dark"] .post-table caption {
-  color: var(--suave);
+  color: var(--muted);
 }
 
 [data-theme="dark"] .post-table th,
 [data-theme="dark"] .post-table td {
-  border-color: var(--borda);
+  border-color: var(--border);
 }
 
 [data-theme="dark"] .post-table th {
-  color: var(--titulo);
-  background-color: var(--destaque);
+  color: var(--heading);
+  background-color: var(--highlight);
 }
 
 [data-theme="dark"] .post-table td:nth-child(3) {
@@ -218,41 +218,41 @@
 [data-theme="dark"] .form-control,
 [data-theme="dark"] .form-control:focus,
 [data-theme="dark"] .header-search {
-  color: var(--titulo);
+  color: var(--heading);
   border-color: #6f86a3;
-  background: var(--caixa);
+  background: var(--surface);
 }
 
 [data-theme="dark"] .header-search input {
-  color: var(--titulo);
+  color: var(--heading);
 }
 
 [data-theme="dark"] ::placeholder {
-  color: var(--suave);
+  color: var(--muted);
   opacity: 1;
 }
 
 [data-theme="dark"] .share-links a,
 [data-theme="dark"] .share-links button {
-  color: var(--titulo);
+  color: var(--heading);
   border-color: #6f86a3;
-  background: var(--fundo);
+  background: var(--background);
 }
 
 [data-theme="dark"] .share-links a:hover,
 [data-theme="dark"] .share-links button:hover {
-  color: var(--tinta);
-  border-color: var(--azul);
-  background: var(--azul);
+  color: var(--ink);
+  border-color: var(--accent);
+  background: var(--accent);
 }
 
 [data-theme="dark"] .use-box {
   border-color: #2e4562;
-  background: var(--fundo);
+  background: var(--background);
 }
 
 [data-theme="dark"] .share-box {
-  background: var(--caixa);
+  background: var(--surface);
 }
 
 [data-theme="dark"] .end-mark {
@@ -263,13 +263,13 @@
 [data-theme="dark"] ol.bibliography,
 [data-theme="dark"] .article-post h2#referencias,
 [data-theme="dark"] .article-post h2:has(+ ol.bibliography) {
-  color: var(--suave);
+  color: var(--muted);
 }
 
 /* "Voltar ao topo" */
 [data-theme="dark"] .back-to-top {
-  color: var(--tinta);
-  background: var(--azul);
+  color: var(--ink);
+  background: var(--accent);
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
 }
 
@@ -279,27 +279,27 @@
 
 /* Estudos do grupo */
 [data-theme="dark"] .group-paper {
-  border-left-color: var(--azul);
-  background: var(--destaque);
+  border-left-color: var(--accent);
+  background: var(--highlight);
 }
 
 [data-theme="dark"] .group-paper .group-paper-label {
-  color: var(--titulo);
+  color: var(--heading);
 }
 
 [data-theme="dark"] .group-paper .group-paper-ref {
-  color: var(--texto);
+  color: var(--text);
 }
 
-/* Fundo das caixas, não o do painel de boas-vindas (--destaque), para a aba
+/* Fundo das caixas, não o do painel de boas-vindas (--highlight), para a aba
    não sumir na capa do destaque */
 [data-theme="dark"] .group-tag {
-  color: var(--azul);
-  background: var(--caixa);
+  color: var(--accent);
+  background: var(--surface);
 }
 
 [data-theme="dark"] .cover-frame .group-tag {
-  box-shadow: 1px 1px 0 var(--azul);
+  box-shadow: 1px 1px 0 var(--accent);
 }
 
 /* Página Quem somos */
@@ -308,26 +308,26 @@
 [data-theme="dark"] .editor-role,
 [data-theme="dark"] .editor-affiliation,
 [data-theme="dark"] .about-facts dt {
-  color: var(--suave);
+  color: var(--muted);
 }
 
 [data-theme="dark"] .about-statement {
-  color: var(--titulo);
+  color: var(--heading);
 }
 
 [data-theme="dark"] .about-row,
 [data-theme="dark"] .about-people {
-  border-top-color: var(--borda);
+  border-top-color: var(--border);
 }
 
 /* Rodapé */
 [data-theme="dark"] .site-footer {
-  color: var(--suave);
-  background: var(--caixa);
+  color: var(--muted);
+  background: var(--surface);
 }
 
 [data-theme="dark"] .footer-bottom {
-  border-top-color: var(--borda);
+  border-top-color: var(--border);
 }
 
 [data-theme="dark"] .footer-title,
@@ -335,9 +335,9 @@
 [data-theme="dark"] .footer-subtitle,
 [data-theme="dark"] .footer-heading,
 [data-theme="dark"] .footer-links a:hover {
-  color: var(--titulo);
+  color: var(--heading);
 }
 
 [data-theme="dark"] .footer-links a {
-  color: var(--suave);
+  color: var(--muted);
 }
