@@ -18,20 +18,30 @@ topmenu:
 - title: Quem somos
   url: "quem-somos/"
 
-# Footer Menu
+# Footer Menu: colunas do rodapé (título da coluna e seus links)
 footermenu:
 
-- title: Página inicial
-  url: ""
+- title: O blog
+  links:
+  - title: Temas
+    url: "categorias/"
+  - title: Nossa pesquisa
+    url: "nossa-pesquisa/"
+  - title: Quem somos
+    url: "quem-somos/"
+  - title: Expediente
+    url: "quem-somos/#expediente"
 
-- title: Termos de uso
-  url: "termos-de-uso/"
+- title: Contato
+  links:
+  - title: Fale conosco
+    url: "fale-conosco/"
+  - title: Feed (RSS)
+    url: "feed/"
 
-- title: Política de privacidade
-  url: "politica-de-privacidade/"
-
-- title: Fale conosco
-  url: "fale-conosco/"
-
-- title: Feed (RSS)
-  url: "feed/"
+- title: Políticas
+  links:
+  - title: Termos de uso
+    url: "termos-de-uso/"
+  - title: Política de privacidade
+    url: "politica-de-privacidade/"

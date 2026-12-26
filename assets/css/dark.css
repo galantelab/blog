@@ -84,8 +84,7 @@
   background: var(--caixa);
 }
 
-[data-theme="dark"] .home-hero,
-[data-theme="dark"] .home-about {
+[data-theme="dark"] .home-hero {
   color: var(--titulo);
   background: var(--destaque);
 }
@@ -210,7 +209,7 @@
   filter: contrast(1.08) brightness(0.82);
 }
 
-[data-theme="dark"] footer a img {
+[data-theme="dark"] .footer-license img {
   filter: invert(1);
 }
 
@@ -319,4 +318,26 @@
 [data-theme="dark"] .about-row,
 [data-theme="dark"] .about-people {
   border-top-color: var(--borda);
+}
+
+/* Rodapé */
+[data-theme="dark"] .site-footer {
+  color: var(--suave);
+}
+
+[data-theme="dark"] .site-footer,
+[data-theme="dark"] .footer-bottom {
+  border-top-color: var(--borda);
+}
+
+[data-theme="dark"] .footer-title,
+[data-theme="dark"] .footer-title:hover,
+[data-theme="dark"] .footer-subtitle,
+[data-theme="dark"] .footer-heading,
+[data-theme="dark"] .footer-links a:hover {
+  color: var(--titulo);
+}
+
+[data-theme="dark"] .footer-links a {
+  color: var(--suave);
 }

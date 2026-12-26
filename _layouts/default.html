@@ -127,15 +127,43 @@
 
     <!-- Footer
     ================================================== -->
-    <footer class="container py-3 my-4">
-      <ul class="nav justify-content-center border-bottom pb-3 mb-3">
-      {% for item in site.data.menus.footermenu %}
-        <li class="nav-item">
-          <a href="{% unless item.external %}{{site.baseurl}}/{% endunless %}{{item.url}}" class="nav-link px-2 text-muted">{{item.title}}</a>
-        </li>
-      {% endfor %}
-      </ul>
-      <p class="text-center text-muted" xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><span property="dct:title">{{ site.title }}</span> está licenciado sob <a href="http://creativecommons.org/licenses/by/4.0/deed.pt-br" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="{{ site.baseurl }}/assets/images/cc.svg" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="{{ site.baseurl }}/assets/images/by.svg" alt=""></a></p>
+    {% comment %}
+      Rodapé de todas as páginas: à esquerda, logo, subtítulo e o tipo de
+      publicação; à direita, colunas de links (_data/menus.yml, footermenu);
+      embaixo, a licença e o ISSN (este só aparece quando masthead.issn, no
+      _config.yml, estiver preenchido).
+    {% endcomment %}
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <a class="footer-title" href="{{ site.baseurl }}/">
+              {% if site.logo %}<img src="{{ site.baseurl }}/{{ site.logo }}" alt="" width="36" height="35">{% endif %}
+              <span>{{ site.title }}</span>
+            </a>
+            <p class="footer-subtitle">{{ site.subtitle }}.</p>
+            <p class="footer-note">Publicação eletrônica de divulgação científica em fluxo contínuo desde {{ site.masthead.since }}.</p>
+          </div>
+          <nav class="footer-links" aria-label="Rodapé">
+            {%- for group in site.data.menus.footermenu %}
+            <div>
+              <h2 class="footer-heading">{{ group.title }}</h2>
+              <ul>
+                {%- for item in group.links %}
+                <li><a href="{% unless item.external %}{{ site.baseurl }}/{% endunless %}{{ item.url }}">{{ item.title }}</a></li>
+                {%- endfor %}
+              </ul>
+            </div>
+            {%- endfor %}
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <p class="footer-license" xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><span property="dct:title">{{ site.title }}</span> está licenciado sob <a href="http://creativecommons.org/licenses/by/4.0/deed.pt-br" target="_blank" rel="license noopener noreferrer">CC BY 4.0<img src="{{ site.baseurl }}/assets/images/cc.svg" alt=""><img src="{{ site.baseurl }}/assets/images/by.svg" alt=""></a></p>
+          {%- if site.masthead.issn != "" %}
+          <p class="footer-issn">ISSN {{ site.masthead.issn }}</p>
+          {%- endif %}
+        </div>
+      </div>
     </footer>
 
     <!-- JavaScript
