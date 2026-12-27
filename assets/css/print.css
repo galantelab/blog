@@ -101,6 +101,15 @@ a,
   content: none;
 }
 
+/* Quadro: o fundo não sai na impressão, então ganha uma borda */
+.article-box {
+  margin-right: 0;
+  margin-left: 0;
+  border: 1px solid #999;
+  border-left: 4px solid #999;
+  background: none;
+}
+
 /* Figuras, tabelas e títulos sem quebra entre páginas */
 figure,
 img,

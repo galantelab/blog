@@ -1,0 +1,19 @@
+{% comment %}
+  Quadro: um texto à parte, que explica um conceito sem interromper o artigo.
+  Abre com box_start.html e fecha com box_end.html; entre os dois, Markdown normal.
+
+    {% include box_start.html n="1" title="O que é transição epitélio-mesênquima?" %}
+    Texto do quadro, com listas, **negrito**, links e citações.
+
+    **Subtítulo dentro do quadro**
+
+    Mais texto.
+    {% include box_end.html %}
+
+  n:     número do quadro. Dá o endereço #quadro1, para links no texto:
+         (veja o [Quadro 1](#quadro1)).
+  title: título do quadro. Ele não entra em "Neste artigo".
+{% endcomment %}
+<aside class="article-box"{% if include.n %} id="quadro{{ include.n }}" aria-labelledby="quadro{{ include.n }}-title"{% endif %} markdown="1">
+<p class="article-box-label">Quadro{% if include.n %} {{ include.n }}{% endif %}</p>
+{% if include.title %}<p class="article-box-title"{% if include.n %} id="quadro{{ include.n }}-title"{% endif %}>{{ include.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}

@@ -291,6 +291,20 @@
   color: var(--text);
 }
 
+/* Quadros dentro do artigo */
+[data-theme="dark"] .article-box {
+  border-left-color: var(--accent);
+  background: var(--surface);
+}
+
+[data-theme="dark"] .article-box .article-box-label {
+  color: var(--accent);
+}
+
+[data-theme="dark"] .article-box .article-box-title {
+  color: var(--heading);
+}
+
 /* Fundo das caixas, não o do painel de boas-vindas (--highlight), para a aba
    não sumir na capa do destaque */
 [data-theme="dark"] .group-tag {

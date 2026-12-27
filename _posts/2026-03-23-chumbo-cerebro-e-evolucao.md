@@ -167,7 +167,7 @@ profundamente a arquitetura e o funcionamento do cérebro.**
 Para investigar como a exposição ao chumbo pode afetar o desenvolvimento
 cerebral humano, os pesquisadores utilizaram <mark>organoides cerebrais</mark>,
 modelos experimentais cada vez mais importantes na biologia moderna
-(para saber mais, veja o [Box 1](#box)).
+(para saber mais, veja o [Quadro 1](#quadro1)).
 
 Esses elegantes “mini-cérebros” permitem aos investigadores observar os efeitos
 diretos da exposição ambiental em tecidos semelhantes \- tanto molecularmente
@@ -189,15 +189,14 @@ aprendizado e tomada de decisão, enquanto o tálamo atua como uma central de
 retransmissão, regulando e modulando as informações sensoriais e motoras que
 chegam ao córtex.
 
-<div id="box" class="alert alert-info border-primary" role="alert" markdown="1">
-<b><u>BOX | O que são organoides cerebrais e por que eles são tão importantes?</u></b>
+{% include box_start.html n="1" title="O que são organoides cerebrais e por que eles são tão importantes?" %}
 
 Organoides cerebrais são estruturas tridimensionais cultivadas em laboratório a
 partir de células-tronco pluripotentes. Em condições controladas, essas células
 se organizam espontaneamente e formam tecidos que imitam aspectos-chave do
 desenvolvimento do cérebro humano.
 
-Como eles são feitos?
+**Como eles são feitos?**
 
 De forma resumida:
 
@@ -206,7 +205,7 @@ De forma resumida:
 3. Em ambiente tridimensional, essas células passam a se auto-organizar
 4. O resultado são estruturas que lembram regiões do cérebro em desenvolvimento
 
-Que tipos de organoides existem?
+**Que tipos de organoides existem?**
 
 Hoje, já existem diferentes modelos, como:
 
@@ -214,7 +213,7 @@ Hoje, já existem diferentes modelos, como:
 * Organoides de regiões específicas (como cérebro anterior ou posterior)
 * Organoides mais complexos, que combinam múltiplas regiões (“assembloides”)
 
-Por que usar organoides?
+**Por que usar organoides?**
 
 Eles permitem:
 
@@ -223,7 +222,7 @@ Eles permitem:
 * Analisar alterações genéticas e moleculares em contexto humano
 * Reduzir a dependência de modelos animais para certas perguntas
 
-Relevância translacional
+**Relevância translacional**
 
 Além de estudos evolutivos, organoides cerebrais são amplamente usados para:
 
@@ -232,7 +231,7 @@ Espectro Autista (TEA)
 - Testes de toxicidade ambiental
 - Estudos sobre neurodesenvolvimento e câncer
 - Avaliação de potenciais terapias e intervenções
-</div>
+{% include box_end.html %}
 
 ## Evolução não acontece no vácuo
 

@@ -1455,6 +1455,50 @@ a:focus-visible,
   text-underline-offset: 3px;
 }
 
+/* Quadro: texto à parte dentro do artigo (_includes/box_start.html) */
+.article-box {
+  margin: 32px 0;
+  padding: 20px 24px;
+  border-left: 4px solid #83ccf7;
+  border-radius: 6px;
+  background: #f3f6f9;
+}
+
+.article-box > :last-child {
+  margin-bottom: 0;
+}
+
+.article-box .article-box-label {
+  margin-bottom: 2px;
+  font-family: "PT Sans", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1c6ea4;
+}
+
+.article-box .article-box-title {
+  margin-bottom: 14px;
+  font-family: "PT Sans", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #10223a;
+}
+
+/* No celular, o quadro ocupa a largura da tela: o texto fica tão largo quanto o do artigo */
+@media (max-width: 575px) {
+  .article-box {
+    margin-right: -20px;
+    margin-left: -20px;
+    padding: 18px 20px 18px 16px;
+    border-radius: 0;
+  }
+
+  .article-box .article-box-title {
+    font-size: 1.25rem;
+  }
+}
+
 /* Etiqueta "Nossa pesquisa" nos cartões (_includes/group_tag.html) */
 .group-tag {
   display: inline-block;
