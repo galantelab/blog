@@ -1,13 +1,38 @@
-<nav class="pagination" role="pagination">
-  {% if paginator.previous_page %}
-    {% if paginator.previous_page == 1 %}
-      <a class="newer-posts" href="{{site.baseurl}}/" title="Página anterior">&laquo; Mais recentes</a>
-    {% else %}
-      <a class="newer-posts" href="{{ paginator.previous_page_path | prepend: site.baseurl | replace: '//', '/' }}" title="Página anterior">&laquo; Mais recentes</a>
+{% comment %}
+  Paginação da página inicial: « 1 2 3 4 5 ».
+  Com mais de 7 páginas, mostra a primeira, a última e as vizinhas da atual,
+  com "…" no lugar das demais (ex.: « 1 … 4 5 6 … 12 »).
+  O endereço das páginas vem de paginate_path, em _config.yml.
+{% endcomment %}
+{% assign current = paginator.page %}
+{% assign total = paginator.total_pages %}
+<nav class="pagination-nav" aria-label="Paginação">
+  <ul class="pagination-list">
+    {% if paginator.previous_page %}
+    <li><a class="pagination-link" href="{{ paginator.previous_page_path | relative_url }}" rel="prev" aria-label="Página anterior (artigos mais recentes)">&laquo;</a></li>
     {% endif %}
-  {% endif %}
-  <span class="page-number d-none"> &nbsp; &nbsp; Página {{ paginator.page }} de {{ paginator.total_pages }} &nbsp; &nbsp; </span>
-  {% if paginator.next_page %}
-    <a class="older-posts" href="{{ paginator.next_page_path | prepend: site.baseurl | replace: '//', '/' }}" title="Próxima página">Mais antigas &raquo;</a>
-  {% endif %}
+    {% assign gap = false %}
+    {% for n in (1..total) %}
+      {% assign distance = n | minus: current | abs %}
+      {% if total <= 7 or n == 1 or n == total or distance <= 1 %}
+        {% assign gap = false %}
+        {% if n == 1 %}
+          {% assign path = "/" %}
+        {% else %}
+          {% assign path = site.paginate_path | replace: ":num", n %}
+        {% endif %}
+        {% if n == current %}
+    <li><span class="pagination-link is-current" aria-current="page">{{ n }}</span></li>
+        {% else %}
+    <li><a class="pagination-link" href="{{ path | relative_url }}" aria-label="Página {{ n }}">{{ n }}</a></li>
+        {% endif %}
+      {% elsif gap == false %}
+        {% assign gap = true %}
+    <li><span class="pagination-gap" aria-hidden="true">…</span></li>
+      {% endif %}
+    {% endfor %}
+    {% if paginator.next_page %}
+    <li><a class="pagination-link" href="{{ paginator.next_page_path | relative_url }}" rel="next" aria-label="Próxima página (artigos mais antigos)">&raquo;</a></li>
+    {% endif %}
+  </ul>
 </nav>

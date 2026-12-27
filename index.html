@@ -21,7 +21,7 @@ layout: default
     <p>{{ site.subtitle }}.</p>
     <p class="home-hero-links">
       <a href="#comece" class="btn btn-dark text-white">Comece por aqui</a>
-      <a href="#artigos" class="home-link">Ver todos os artigos</a>
+      <a href="#artigos" class="home-link">Ver artigos mais recentes</a>
     </p>
   </div>
   <a class="home-featured" href="{{ featured_post.url | relative_url }}">
@@ -32,7 +32,7 @@ layout: default
     </span>
     {% endif %}
     <span class="home-featured-text">
-      <span class="post-meta">{% unless featured_post.image %}{% include group_tag.html post=featured_post %}{% endunless %}{% if featured_post.featured %}Em destaque{% else %}Artigo mais recente{% endif %} · {% include /functions/reading_time.html content=featured_post.content %}</span>
+      <span class="post-meta">{% unless featured_post.image %}{% include group_tag.html post=featured_post %}{% endunless %}{% if featured_post.featured %}Em destaque{% else %}Última publicação{% endif %} · {% include /functions/reading_time.html content=featured_post.content %}</span>
       <strong class="serif-font">{{ featured_post.title }}</strong>
     </span>
   </a>
@@ -75,11 +75,15 @@ layout: default
 <!-- Posts
 ================================================== -->
 <section class="home-section" id="artigos">
+  {% comment %} Intervalo de artigos mostrado nesta página (ex.: 13–22 de 22) {% endcomment %}
+  {% assign first = paginator.page | minus: 1 | times: paginator.per_page | plus: 1 %}
+  {% assign last = first | plus: paginator.posts.size | minus: 1 %}
   {% if paginator.page == 1 %}
-  <h2 class="serif-font">Todos os artigos</h2>
+  <h2 class="serif-font">Artigos mais recentes</h2>
   {% else %}
   <h1 class="h2 serif-font">Artigos, página {{ paginator.page }}</h1>
   {% endif %}
+  <p class="home-count">{% if first == last %}{{ first }}{% else %}{{ first }}–{{ last }}{% endif %} de {{ paginator.total_posts }} artigos</p>
   <div class="row">
     {% for post in paginator.posts %}
     <div class="col-md-6 col-lg-4 mb-5">
@@ -88,10 +92,6 @@ layout: default
     {% endfor %}
   </div>
   {% if paginator.total_pages > 1 %}
-  <div class="bottompagination">
-    <span class="navigation">
-      {% include pagination.html %}
-    </span>
-  </div>
+  {% include pagination.html %}
   {% endif %}
 </section>

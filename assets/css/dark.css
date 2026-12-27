@@ -16,8 +16,7 @@
 }
 
 [data-theme="dark"] body,
-[data-theme="dark"] .navigation-wrap,
-[data-theme="dark"] .pagination {
+[data-theme="dark"] .navigation-wrap {
   color: var(--text);
   background: var(--background);
 }
@@ -354,5 +353,27 @@
 }
 
 [data-theme="dark"] .footer-links a {
+  color: var(--muted);
+}
+
+[data-theme="dark"] .pagination-link {
+  color: var(--heading);
+  border-color: #6f86a3;
+}
+
+[data-theme="dark"] a.pagination-link:hover,
+[data-theme="dark"] a.pagination-link:focus {
+  color: var(--ink);
+  background: var(--accent);
+}
+
+[data-theme="dark"] .pagination-link.is-current {
+  color: var(--ink);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+[data-theme="dark"] .pagination-gap,
+[data-theme="dark"] .home-count {
   color: var(--muted);
 }
