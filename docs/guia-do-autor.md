@@ -86,6 +86,71 @@ Para a conversão sair certa:
 - **Não use** colunas, notas de rodapé, quebras de página nem fontes
   diferentes: o blog tem um visual único, e elas se perdem na conversão.
 
+### 1.2 Um exemplo completo
+
+Para ver tudo junto, aqui está o documento de um artigo de brincadeira: o
+artigo, o estudo e o gene não existem, e o ET de Varginha e o ET Bilu são
+personagens do folclore brasileiro. Ele aparece como no Google Docs; as notas
+em vermelho explicam o que foi feito e não fazem parte do documento.
+
+<style>
+.gdoc { border: 1px solid #dadce0; box-shadow: 0 1px 4px rgba(0,0,0,.15); background: #fff; padding: 22pt 30pt; margin: 8pt 0; font: 10.5pt/1.45 Arial, 'Liberation Sans', sans-serif; color: #000; break-inside: auto; }
+.gdoc p { margin: 0 0 7pt; }
+h3[id="12-um-exemplo-completo"] { break-before: page; }
+.gdoc .gd-title { font-size: 22pt; line-height: 1.2; margin: 6pt 0 4pt; }
+.gdoc .gd-h2 { font-size: 15pt; margin: 14pt 0 6pt; }
+.gdoc .gd-meta { margin: 0; }
+.gdoc .gd-img { border: 1.5px dashed #9aa0a6; background: #f1f3f4; color: #5f6368; text-align: center; padding: 18pt 0; margin: 8pt 0 4pt; }
+.gdoc .gd-img.cover { padding: 38pt 0; }
+.gdoc .gd-yellow { background: #fff2cc; }
+.gdoc .gd-blue { background: #c9daf8; padding: 6pt 8pt; margin: 8pt 0; }
+.gdoc .gd-blue p { margin: 0 0 4pt; }
+.gdoc .gd-note { font: italic 8.5pt/1.3 'Noto Sans', sans-serif; color: #b3261e; margin: -2pt 0 8pt; }
+</style>
+<div class="gdoc">
+<div class="gd-img cover">[imagem da capa: ilustração horizontal, em 16:9]</div>
+<p class="gd-title">Gene XXX presente no DNA do ET de Varginha é detectado no genoma do ET Bilu</p>
+<p class="gd-note">↑ estilo "Título"</p>
+<p class="gd-meta">Autor: Thiago L. A. Miller</p>
+<p class="gd-meta">Temas: Genômica, Bioinformática, Evolução</p>
+<p class="gd-meta">Estudo do grupo (DOI): 10.0000/exemplo.2026.001</p>
+<p class="gd-meta">Capa: feita com o Gemini</p>
+<p class="gd-meta">Descrição (opcional): Uma análise de genomas extraterrestres encontrou o mesmo gene em dois visitantes famosos do Brasil e sugere que eles descendem de um ancestral comum.</p>
+<p>Endereço (opcional): gene-xxx-dos-ets</p>
+<p class="gd-note">↑ linhas para os editores, em texto normal</p>
+<p class="gd-h2">Busque conhecimento</p>
+<p class="gd-note">↑ estilo "Título 2"</p>
+<p>Em 1996, moradores de Varginha (MG) contaram ter visto uma criatura de pele marrom e olhos vermelhos. Anos depois, o ET Bilu ficou famoso ao pedir que a humanidade "busque conhecimento". Nosso grupo, em parceria com a NASA, sequenciou amostras atribuídas aos dois (Bilu et al., 2026). <span class="gd-yellow">Os dois genomas têm o mesmo gene, que chamamos de <i>XXX</i>.</span></p>
+<p class="gd-note">↑ realce amarelo: uma frase importante</p>
+<p>Veja no Quadro 1 o que são genes ortólogos.</p>
+<div class="gd-img">[imagem da Figura 1]</div>
+<p>Figura 1: Árvore evolutiva com o ET de Varginha e o ET Bilu no mesmo ramo, longe dos humanos. Fonte: elaboração própria.</p>
+<div class="gd-blue">
+<p>Quadro: O que é um gene ortólogo?</p>
+<p>Genes ortólogos são versões de um mesmo gene em espécies diferentes, herdadas de um ancestral comum.</p>
+</div>
+<p class="gd-note">↑ realce azul-claro em todo o quadro, do título ao fim</p>
+<p class="gd-h2">Referências</p>
+<p>Bilu, E. T. et al. Shared XXX gene in two extraterrestrial genomes. Journal of Imaginary Genomics, 2026. DOI: 10.0000/exemplo.2026.001</p>
+</div>
+
+Na conversão:
+
+- **A capa** vira a imagem do topo e dos cartões, com o crédito "Gemini".
+- **O título** vira o título da página.
+- **As linhas para os editores** viram o cabeçalho da página e somem do
+  texto: "Autor" liga o artigo ao seu perfil; os temas aparecem no topo e
+  em "Leia também"; a descrição vai para os cartões e as prévias de links;
+  o endereço vira `.../blog/gene-xxx-dos-ets/`.
+- **O DOI do estudo do grupo** acrescenta o quadro "Este artigo explica um
+  estudo do nosso grupo". Por isso a conversão pode sugerir encurtar "Nosso
+  grupo, em parceria com a NASA, sequenciou...", que repete o que o quadro
+  já diz.
+- **(Bilu et al., 2026)** vira uma citação com link para a referência
+  completa, no padrão da ABNT, gerada a partir do DOI.
+- **A frase em amarelo** aparece realçada; **o bloco em azul-claro** vira o
+  Quadro 1; **a Figura 1** ganha a legenda e o crédito "Elaboração própria".
+
 ## 2. Antes de escrever
 
 - **Para quem:** estudantes, professores, pacientes e qualquer pessoa curiosa.
