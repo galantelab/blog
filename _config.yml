@@ -27,9 +27,6 @@ paginate: 12
 # Endereço das páginas seguintes da página inicial (ex.: /blog/pagina/2/)
 paginate_path: "/pagina/:num/"
 formspree: xeqbgnlg
-feed_items: 10
-feed_update_period: daily
-feed_update_frequency: 1
 markdown: kramdown
 kramdown:
   syntax_highlighter_opts:
