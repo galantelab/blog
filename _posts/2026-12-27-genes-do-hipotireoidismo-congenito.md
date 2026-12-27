@@ -2,9 +2,9 @@
 layout: post
 title: "Além de um único gene: como variantes em FOXE1 e DUOX2 ajudam a explicar o hipotireoidismo congênito"
 description: >-
-  Estudo com participação do nosso grupo mostra que variantes comuns em
-  FOXE1 e raras em DUOX2 somam efeitos e ajudam a explicar a má-formação
-  da tireoide no hipotireoidismo congênito.
+  Variantes comuns em FOXE1 e raras em DUOX2 somam seus efeitos e ajudam a
+  explicar por que a tireoide se forma de modo incompleto no hipotireoidismo
+  congênito.
 author: fferreira
 categories: [ "Doenças genéticas", "Genômica", "Bioinformática", "Medicina de precisão" ]
 paper: brust2027
@@ -19,10 +19,10 @@ o que acontece quando uma condição relativamente frequente na triagem neonatal
 maioria dos pacientes? Um estudo recém-publicado na revista *Molecular and
 Cellular Endocrinology* {% cite brust2027 %}, **no qual nosso grupo participou
 ativamente e contribuiu com análises de bioinformática e genômica**, ajuda a
-desvendar esse quebra-cabeça. Ao investigar o exoma de pacientes brasileiros
+desvendar esse quebra-cabeça. <mark>Ao investigar o exoma de pacientes brasileiros
 com disgenesia tireoidiana, o trabalho revela que a combinação de variações
 genéticas frequentes na população (polimorfismos) e variantes raras sustenta
-um modelo poligênico para a má-formação da glândula tireoide.
+um modelo poligênico para a má-formação da glândula tireoide.</mark>
 
 ## Resumo
 
@@ -53,9 +53,9 @@ um modelo poligênico para a má-formação da glândula tireoide.
 
 ## O enigma genético do hipotireoidismo congênito
 
-O hipotireoidismo congênito (HC) é uma das causas evitáveis mais importantes de
+<mark>O hipotireoidismo congênito (HC) é uma das causas evitáveis mais importantes de
 deficiência intelectual na infância, sendo rastreado logo nos primeiros dias
-de vida pelo
+de vida pelo</mark>
 [Teste do Pezinho](https://www.gov.br/saude/pt-br/composicao/saes/triagem-neonatal)
 {% cite brasil_triagem %}. Em cerca de 80% a 85% dos casos, o problema decorre
 da disgenesia tireoidiana (DT) — um defeito na formação ou na migração
@@ -130,8 +130,8 @@ poligênica.
    alt="Tabela colorida com 35 pacientes nas colunas e cerca de 50 genes nas linhas; a linha de FOXE1 aparece quase toda em laranja"
    caption=caption cite="brust2027" fig="1" license="CC BY 4.0" width="80%" %}
 
-O panorama mostrou algo revelador: não havia uma única mutação rara
-recorrente explicando todos os casos. Em contrapartida, dois atores
+<mark>O panorama mostrou algo revelador: não havia uma única mutação rara
+recorrente explicando todos os casos.</mark> Em contrapartida, dois atores
 moleculares chamaram a atenção pela frequência e pela possível cooperação
 biológica: **polimorfismos comuns em *FOXE1*** e **variantes raras em
 *DUOX2***.
@@ -229,9 +229,9 @@ de impacto das variantes de *DUOX2*:
    apenas a variante truncada p.F966SfsX29 (que perde 554 aminoácidos e
    domínios funcionais essenciais) reduziu significativamente a geração de
    peróxido de hidrogênio. As outras quatro variantes mantiveram atividade
-   enzimática semelhante à proteína normal, mostrando que o teste bioquímico
+   enzimática semelhante à proteína normal, <mark>mostrando que o teste bioquímico
    clássico de H<sub>2</sub>O<sub>2</sub> não captura todos os efeitos
-   biológicos dessas alterações.
+   biológicos dessas alterações.</mark>
 2. **Desregulação de marcadores de adesão e migração celular (EMT):** embora
    a formação de esferoides 3D em laboratório não tenha apresentado alteração
    morfológica visível em sete dias, quatro das cinco variantes (p.R516H,
@@ -265,8 +265,8 @@ foi necessária reorientação espacial para visualização adequada.
 
 ## Um modelo poligênico para entender doenças complexas
 
-Um dos méritos deste trabalho é mostrar por que a genética do desenvolvimento
-raramente cabe em caixinhas rígidas. Primeiro, ao comparar pacientes
+<mark>Um dos méritos deste trabalho é mostrar por que a genética do desenvolvimento
+raramente cabe em caixinhas rígidas.</mark> Primeiro, ao comparar pacientes
 brasileiros com o banco ABraOM e com controles locais, o estudo evidencia como
 a **ancestralidade miscigenada da população brasileira** influencia a
 frequência de variantes de risco — reforçando a importância de bancos
@@ -288,6 +288,6 @@ na arquitetura combinada do nosso genoma**. Ao integrar sequenciamento de
 exoma, genética populacional brasileira, ensaios celulares e modelagem
 estrutural de proteínas, este estudo mostra que polimorfismos em *FOXE1* e
 variantes raras em *DUOX2* atuam como peças complementares na suscetibilidade
-ao hipotireoidismo congênito, abrindo novos caminhos para compreender o
+ao hipotireoidismo congênito, <mark>abrindo novos caminhos para compreender o
 desenvolvimento embrionário da tireoide e aprimorar o aconselhamento genético
-no futuro.
+no futuro.</mark>
