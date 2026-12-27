@@ -93,11 +93,16 @@ temas. Mark each one as a suggestion in the report, with a short reason.
 ### 1. Understand the draft
 
 - Read `draft.md` and `manifest.json` in full.
-- If the author used the blog's article template (tables "Dados do
-  artigo", "Temas", "Estudo do grupo", "Capa", "Figuras", "Referências",
-  "Perfil do autor"), take the fields from the tables in the manifest and
-  drop the template's own text. Grey text in the manifest is template
-  instructions: leave it out.
+- The author's guide (`docs/guia-do-autor.md`, section 1.1) asks for this
+  order: the cover as the first image, the title (style "Título"), then
+  lines for the editors ("Autor:", "Temas:", "Tema novo:", "Estudo do grupo
+  (DOI):", "Capa:", "Descrição:", "Endereço:"), the text, and a
+  "Referências" heading with DOIs. Take the editor lines into the front
+  matter and the report; they never go in the body. Drafts that don't
+  follow the guide are fine: find the same information where it is, and
+  ask for what is missing.
+- Grey text in the manifest is usually a note to the editors: read it,
+  leave it out of the post, and mention it in the report.
 - Document comments in the manifest are notes between author and editor:
   list them in the report; never publish them.
 - Highlights come in the draft as `<mark data-bg="#colour">` and in the
@@ -212,7 +217,7 @@ image_ai: [ "Gemini" ]
 
 - Folder: `assets/images/posts/<endereço>/`.
 - **Cover:** the editor may send it separately; otherwise it is in the
-  template's "Capa" section or is the first image. Copy it, unchanged, as
+  is the first image (the guide puts it before the title). Copy it, unchanged, as
   `assets/images/posts/<endereço>/cover.jpg` (or `.png` if it is a PNG, and
   say so). Don't crop or resize it: the editor adjusts the cover. Report
   its size: every cover on the blog is 730×383 (1.91:1), so any other size
@@ -237,8 +242,11 @@ image_ai: [ "Gemini" ]
 
 ### 8. Boxes
 
-A box ("Box", "BOX", a shaded paragraph or table set apart) becomes a
-Quadro, documented at the top of `_includes/box_start.html`:
+A box becomes a Quadro. The author's guide (`docs/guia-do-autor.md`,
+section 6) asks for a line "Quadro: título" and a light blue background
+over the block; older drafts use "Box", "BOX", another shading colour, or a
+one-cell table. The Quadro is documented at the top of
+`_includes/box_start.html`:
 
 ```liquid
 {% include box_start.html n="1" title="Título do quadro" %}

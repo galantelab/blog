@@ -1,10 +1,12 @@
 # Guia do autor do blog Galanteslab
 
 Este guia reúne tudo o que você precisa para escrever um artigo para o blog:
-do título à capa, das figuras às referências. Ele acompanha o **modelo de
-artigo no Google Docs**: preencha o modelo e consulte este guia quando tiver
-dúvida. Você não precisa saber Markdown nem mexer no código do site; quem
-publica converte o seu documento.
+do título à capa, das figuras às referências. Você escreve no **Google Docs**,
+como faria com qualquer texto; não precisa saber Markdown nem mexer no código
+do site. Os editores convertem o seu documento em uma página do blog com uma
+ferramenta própria, que também confere licenças, figuras e referências. Para
+que a conversão saia certa, siga as recomendações da
+[seção 1.1](#11-como-preparar-o-documento).
 
 ## Sumário
 
@@ -23,14 +25,66 @@ publica converte o seu documento.
 
 ## 1. Como funciona
 
-1. Faça uma cópia do modelo de artigo no Google Docs e preencha cada parte.
-2. Envie o documento, as figuras e a capa (arquivos originais) aos editores.
-3. Os editores revisam o texto com você.
-4. Quem publica converte o documento em uma página do blog e confere tudo
-   antes de publicar.
+1. Escreva o artigo no Google Docs, seguindo a
+   [seção 1.1](#11-como-preparar-o-documento).
+2. Coloque a capa no topo do documento e cada figura no lugar onde ela entra
+   no texto, com a legenda logo abaixo (veja as seções 8 e 9).
+3. Compartilhe o documento com os editores (acesso de edição ou de
+   comentário) e envie também os **arquivos originais** da capa e das
+   figuras: o Google Docs reduz a qualidade das imagens que ficam dentro do
+   documento.
+4. Os editores convertem o documento. A conversão corrige a formatação, erros
+   de gramática e de digitação e repetições (por exemplo, dizer no começo que o
+   estudo é do grupo, o que o quadro do estudo já informa). Ela não reescreve o
+   seu texto: toda mudança fica listada, e dúvidas sobre o conteúdo voltam para
+   você como perguntas.
+5. Você revisa a página antes da publicação.
 
 O blog é uma publicação eletrônica de divulgação científica em fluxo contínuo:
 cada artigo sai assim que fica pronto, sem datas fixas.
+
+### 1.1 Como preparar o documento
+
+O documento segue esta ordem:
+
+1. **A capa**, como primeira imagem.
+2. **O título**, na primeira linha de texto, com o estilo "Título".
+3. **As informações para os editores**, logo abaixo do título, uma por linha,
+   começando pelo nome do campo:
+
+   ```text
+   Autor: Filipe F. dos Santos
+   Temas: Doenças genéticas, Genômica, Bioinformática
+   Tema novo (opcional): Tireoide — Desenvolvimento e doenças da glândula tireoide.
+   Estudo do grupo (DOI): 10.1016/j.mce.2026.112923
+   Capa: feita com o Gemini
+   Descrição (opcional): Uma ou duas frases, de 140 a 170 caracteres.
+   Endereço (opcional): genes-do-hipotireoidismo-congenito
+   ```
+
+   Essas linhas não aparecem no blog: elas viram o cabeçalho da página.
+4. **O texto**, com as figuras e os quadros nos seus lugares.
+5. **As referências**, sob um título "Referências", com o DOI de cada uma.
+
+Para a conversão sair certa:
+
+- **Use os estilos do Google Docs** (menu Formatar > Estilos de parágrafo):
+  "Título" para o título, "Título 2" para as seções, "Título 3" para as
+  subseções. Não faça subtítulos só aumentando ou negritando a letra.
+- **Use as listas do Google Docs** (marcadores ou numeração), em vez de
+  digitar "-" ou "1." no começo da linha.
+- **Figuras:** insira a imagem no texto (Inserir > Imagem), com a legenda logo
+  abaixo, começando por "Figura 1:". Não use caixas de texto, desenhos
+  (Inserir > Desenho) nem imagens lado a lado; se precisar de várias imagens
+  juntas, monte uma só.
+- **Tabelas:** use as tabelas do Google Docs, não uma imagem de tabela.
+- **Cores:** só duas têm significado. Realce **amarelo** marca uma frase
+  importante; realce **azul-claro** marca um quadro (seção 6). Não use outras
+  cores de texto ou de fundo.
+- **Comentários** do Google Docs são bem-vindos para conversar com os
+  editores: eles não vão para o blog.
+- **Não use** colunas, notas de rodapé, quebras de página nem fontes
+  diferentes: o blog tem um visual único, e elas se perdem na conversão.
 
 ## 2. Antes de escrever
 
@@ -51,7 +105,11 @@ cada artigo sai assim que fica pronto, sem datas fixas.
 ## 3. Título, descrição e endereço
 
 **Título:** curto e concreto, dizendo do que o artigo trata. Pode ser uma
-pergunta.
+pergunta. No Google Docs, escreva-o na primeira linha de texto, com o estilo
+"Título".
+
+A descrição e o endereço curto são opcionais: se você não enviar, os editores
+sugerem os dois e você aprova.
 
 **Descrição:** 1 ou 2 frases, com cerca de 140 a 170 caracteres, dizendo o que
 o leitor vai aprender. Ela aparece nos cartões do blog, nas prévias de links
@@ -80,8 +138,8 @@ Evolução · Genômica · Bioinformática · Medicina de precisão · Doenças
 genéticas · Splicing alternativo · Neurociência · Inteligência artificial ·
 História da ciência · Mulheres na ciência · Divulgação científica · Carreira
 
-**Sugerir um tema novo:** se nenhum tema serve, sugira um no modelo, com o
-nome e uma descrição de uma frase. Um tema novo entra na lista quando servir
+**Sugerir um tema novo:** se nenhum tema serve, sugira um nas informações
+para os editores (seção 1.1), com o nome e uma descrição de uma frase. Um tema novo entra na lista quando servir
 para pelo menos 2 artigos (ou houver outro previsto) e não se sobrepuser a um
 tema existente. Evite temas amplos demais ("Ciência", "DNA") e nomes de um só
 gene: eles ficam no texto e na busca.
@@ -89,7 +147,7 @@ gene: eles ficam no texto e na busca.
 ## 5. Artigo sobre um estudo do grupo
 
 Se o artigo explica um estudo publicado pelo nosso grupo, informe o **DOI**
-desse estudo no modelo. O artigo ganha então o quadro "Este artigo explica um
+desse estudo nas informações para os editores (seção 1.1). O artigo ganha então o quadro "Este artigo explica um
 estudo do nosso grupo", com o link para a revista, e passa a aparecer na
 página [Nossa pesquisa](https://galantelab.github.io/blog/nossa-pesquisa/).
 Não é preciso colocar no texto um link para o estudo completo.
@@ -99,10 +157,18 @@ Não é preciso colocar no texto um link para o estudo completo.
 - **Abertura:** comece pelo que interessa ao leitor: uma pergunta, um fato
   surpreendente, uma situação do dia a dia.
 - **Subtítulos:** divida o texto em seções com subtítulos curtos. Eles viram
-  o índice do artigo.
+  o índice do artigo. No Google Docs, use os estilos "Título 2" para as seções
+  e "Título 3" para as subseções, em vez de só aumentar ou negritar a letra.
 - **Parágrafos curtos:** de 3 a 5 frases.
 - **Destaques:** use *itálico* para nomes científicos (*Homo sapiens*) e
-  termos estrangeiros, e **negrito** com moderação, para ideias-chave.
+  termos estrangeiros, e **negrito** com moderação, para ideias-chave. Para
+  marcar uma frase importante como se fosse com marca-texto, use o realce
+  **amarelo** do Google Docs: ela aparece realçada no blog.
+- **Quadros:** uma explicação à parte, que o leitor pode pular sem perder o
+  fio do texto (por exemplo, "O que são organoides cerebrais?"). No Google
+  Docs, comece com uma linha "Quadro: título do quadro" e realce o bloco
+  inteiro em **azul-claro**. No texto, cite-o como "veja o Quadro 1". No blog, ele aparece em
+  uma caixa cinza com o título "Quadro 1".
 - **Links:** escreva o link sobre as palavras que o descrevem ("veja a
   [página do projeto](https://...)"), não "clique aqui".
 - **Tamanho:** a maioria dos artigos do blog leva de 3 a 10 minutos de
@@ -124,7 +190,10 @@ importante deve ter uma referência.
 
 ## 8. Figuras
 
-Cada figura precisa de cinco informações, que o modelo pede em um quadro:
+Coloque cada figura no documento, no lugar onde ela entra, com a legenda
+logo abaixo, começando por "Figura 1:", "Figura 2:"... Na última frase da
+legenda, escreva a fonte ("Fonte: ..."). Cada figura precisa de cinco
+informações:
 
 1. **Arquivo:** o original, na maior resolução que você tiver (PNG para
    gráficos e esquemas; JPG para fotos e ilustrações). Numere as figuras na
@@ -269,8 +338,12 @@ elementos principais no centro, fundo contínuo nas bordas.
 
 ### 9.7 Crédito da capa
 
-Informe no modelo como a capa foi feita, como nas figuras: por você, com
-ajuda de IA (diga quais ferramentas) ou de terceiros (autor, link e licença).
+Coloque a capa no topo do documento, antes do título, e envie também o arquivo
+original. Informe como ela foi feita na linha "Capa:" das informações para
+os editores (seção 1.1): por você, com ajuda de IA (diga quais ferramentas)
+ou de terceiros (autor, link e licença). Sem essa
+informação, a capa não pode ser publicada. Os editores fazem o ajuste final
+para 730 × 383.
 
 ### 9.8 Checklist da capa
 
@@ -299,83 +372,90 @@ No primeiro artigo, envie também:
 
 ## 11. Checklist antes de enviar
 
-- [ ] Título e descrição (cerca de 140 a 170 caracteres).
-- [ ] Endereço curto: 2 a 5 palavras, minúsculas, sem acentos, com hífens.
-- [ ] De 1 a 5 temas da lista (ou a sugestão de um tema novo, com descrição).
-- [ ] DOI do estudo do grupo, se o artigo explicar um.
-- [ ] Texto com subtítulos e termos técnicos explicados.
+- [ ] Capa como primeira imagem; título na linha seguinte, com o estilo
+  "Título".
+- [ ] Informações para os editores abaixo do título: autor, temas (de 1 a 5),
+  DOI do estudo do grupo (se houver) e como a capa foi feita.
+- [ ] Subtítulos com os estilos "Título 2" e "Título 3"; termos técnicos
+  explicados.
 - [ ] Toda citação no texto está na lista de referências, com DOI.
-- [ ] Cada figura com arquivo, legenda, texto alternativo, fonte e licença.
-- [ ] Capa no formato certo, com o crédito.
+- [ ] Cada figura no lugar certo, com legenda, fonte e, se for de terceiros,
+  licença.
+- [ ] Capa no topo do documento, no formato certo, com o crédito.
+- [ ] Arquivos originais da capa e das figuras enviados.
+- [ ] Documento compartilhado com os editores.
 - [ ] Perfil de autor (só no primeiro artigo).
 
 ## 12. Apêndice: para quem publica
 
-Esta parte é para quem converte o documento em uma página do blog.
+Esta parte é para os editores, que convertem o documento em uma página do
+blog.
 
-**Arquivo do post:** `_posts/AAAA-MM-DD-<endereço>.md`, com a data de
-publicação e o endereço curto.
+**Com o Claude Code** (o caminho normal), na pasta do blog:
 
-**Cabeçalho:**
-
-```yaml
----
-layout: post
-title: "O genoma completo de uma ave canora"
-description: >-
-  Publicamos o primeiro genoma completo, de ponta a ponta, de uma ave
-  canora, o diamante-mandarim, revelando milhares de genes antes
-  invisíveis e novas retrocópias.
-author: lcoliveira
-categories: [ "Genômica", "Retrocópia", "Evolução" ]
-paper: formenti2026
-image: assets/images/posts/genoma-de-uma-ave-canora/cover.jpg
-image_ai: [ "Claude" ]
----
+```text
+/import-article <link do Google Docs ou arquivo .zip exportado>
 ```
 
-- `author`: o identificador em `_data/authors.yml` (autor novo: acrescente
-  lá, com a foto em `assets/images/authors/<id>.jpg`).
-- `categories`: os temas, exatamente como em `_data/topics.yml`. Tema novo:
-  acrescente primeiro em `_data/topics.yml`, com a descrição.
-- `paper`: a chave do estudo do grupo em `_bibliography/references.bib` (uma
-  lista, se forem vários). Só quando o artigo explica um estudo do grupo.
-- Crédito da capa: `image_own: true`, `image_ai: [ "ChatGPT", "Gemini" ]` ou
-  `image_source: "[Autor](https://...), via Wikimedia Commons"` com
-  `image_license: "CC BY-SA 4.0"`.
+A ferramenta (`.claude/skills/import-article/`) cria um ramo com o post,
+copia as imagens para `assets/images/posts/<endereço>/`, gera as referências
+a partir dos DOIs, confere licenças e autoria no Crossref, monta as figuras e
+os quadros e entrega um relatório: erros, avisos, sugestões (descrição,
+endereço, temas), cada mudança no texto (antes e depois) e perguntas para o
+autor, prontas para encaminhar. Ela não faz commit nem publica: o editor
+revisa e decide. As regras que ela segue estão em `SKILL.md`, na mesma pasta.
 
-**Imagens:** tudo em `assets/images/posts/<endereço>/`: a capa como
-`cover.jpg` e as figuras como `fig-1.png`, `fig-2.png`… na ordem do texto.
-Sempre com o caminho completo, como no exemplo acima.
+O .zip vem do Google Docs em Arquivo > Fazer download > Página da Web (.html,
+compactado). Substitua as imagens pelos originais que o autor enviou e
+ajuste a capa para 730 × 383.
 
-**Figuras no texto:** use `{% include figure.html %}`. As opções (legenda,
-fonte, licença, IA, adaptação, largura) estão explicadas no começo de
-`_includes/figure.html`. Exemplo:
+**À mão**, se precisar:
 
-```liquid
-{% include figure.html n="1" img="posts/genoma-de-uma-ave-canora/fig-1.png"
-   alt="Desenho de um diamante-mandarim"
-   caption="Representação do pássaro diamante-mandarim (*Taeniopygia guttata*)."
-   ai="Claude" %}
-```
+- **Arquivo do post:** `_posts/AAAA-MM-DD-<endereço>.md`, com a data de
+  publicação e o endereço curto.
+- **Cabeçalho:**
 
-**Citações:** cada referência entra em `_bibliography/references.bib`, com a
-chave no padrão sobrenome do primeiro autor + ano (`formenti2026`). No texto,
-`(Formenti et al., 2026)` vira `{% cite formenti2026 %}`. Para gerar a
-entrada a partir do DOI, use por exemplo `curl -LH "Accept: application/x-bibtex"
-https://doi.org/<DOI>`. Regras do `.bib`: títulos em sentence case;
-instituições como autor entre chaves (`{Name,}`); partículas de sobrenome com
-maiúscula.
+  ```yaml
+  ---
+  layout: post
+  title: "O genoma completo de uma ave canora"
+  description: >-
+    Publicamos o primeiro genoma completo, de ponta a ponta, de uma ave
+    canora, o diamante-mandarim, revelando milhares de genes antes
+    invisíveis e novas retrocópias.
+  author: lcoliveira
+  categories: [ "Genômica", "Retrocópia", "Evolução" ]
+  paper: formenti2026
+  image: assets/images/posts/genoma-de-uma-ave-canora/cover.jpg
+  image_ai: [ "Claude" ]
+  ---
+  ```
 
-**Perguntas dos leitores:** as respostas publicadas ficam em
-`_data/questions.yml` (instruções no começo do arquivo).
+  `author` é o identificador em `_data/authors.yml`; `categories`, os temas
+  de `_data/topics.yml`; `paper`, a chave do estudo do grupo em
+  `_bibliography/references.bib`. Crédito da capa: `image_own: true`,
+  `image_ai: [ ... ]` ou `image_source` com `image_license`.
+- **Imagens:** a capa como `cover.jpg` (730 × 383) e as figuras como
+  `fig-1.png`, `fig-2.png`… na ordem do texto, todas em
+  `assets/images/posts/<endereço>/`.
+- **Figuras:** `{% include figure.html %}`, com as opções explicadas no
+  começo de `_includes/figure.html`.
+- **Quadros:** `{% include box_start.html n="1" title="..." %}` … `{% include
+  box_end.html %}`, explicados no começo de `_includes/box_start.html`.
+- **Citações:** `{% cite chave %}`, com a entrada em
+  `_bibliography/references.bib` (gerada do DOI com `curl -LH "Accept:
+  application/x-bibtex" https://doi.org/<DOI>`).
+- **Perguntas dos leitores:** em `_data/questions.yml` (instruções no começo
+  do arquivo).
 
-**Antes de publicar:** rode a verificação, que também roda no GitHub antes
-de cada publicação:
+**Antes de publicar**, rode as duas verificações:
 
 ```sh
+docker run --rm -v "$PWD":/app -w /app ruby:2.7.2 ruby .claude/skills/import-article/scripts/check_article.rb _posts/<arquivo>.md
 docker run --rm -v "$PWD":/app -w /app ruby:2.7.2 ruby .github/scripts/check_posts.rb
 ```
 
-Ela confere os temas, a chave `paper`, a capa e as figuras (que precisam
-existir e ficar na pasta do artigo).
+A primeira confere o artigo novo (capa, créditos, licenças, descrição,
+citações, vocabulário); a segunda roda também no GitHub antes de cada
+publicação e confere temas, a chave `paper`, a capa e as figuras de todos os
+posts.
