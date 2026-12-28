@@ -16,10 +16,10 @@ masthead:
 timezone: America/Sao_Paulo
 locale: pt-BR
 lang: pt-BR
-baseurl: "/blog"
-# Endereço dos artigos: só o nome do arquivo, sem data nem temas (ex.: /blog/genoma-de-uma-ave-canora/)
+baseurl: ""
+# Endereço dos artigos: só o nome do arquivo, sem data nem temas (ex.: /genoma-de-uma-ave-canora/)
 permalink: /:title/
-url: "https://galantelab.github.io"
+url: "https://blog.galanteslab.com.br"
 logo: assets/images/site/logo.png
 favicon: assets/images/site/favicon.ico
 # Paginação (jekyll-paginate-v2): a página inicial e as páginas de cada tema,

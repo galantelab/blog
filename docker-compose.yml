@@ -1,5 +1,5 @@
 # Servidor local do blog: docker compose up -d
-# Depois, abra http://localhost:4000/blog/ (as páginas se atualizam ao salvar).
+# Depois, abra http://localhost:4000/ (as páginas se atualizam ao salvar).
 #
 # A cada início, o bundle install instala o que faltar e cria ou atualiza o
 # Gemfile.lock; as gems ficam em .bundle/ (ignorada pelo git e pelo Jekyll),

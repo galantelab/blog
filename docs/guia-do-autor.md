@@ -195,7 +195,7 @@ porque links compartilhados e citações apontam para ele.
 Escolha de **1 a 5 temas** da lista aprovada, escritos exatamente como nela.
 Os temas organizam o blog e alimentam a seção "Leia também" no fim de cada
 artigo. A lista oficial, com a descrição de cada tema, está na página
-[Temas](https://galantelab.github.io/blog/temas/) do blog. Em dezembro
+[Temas](https://blog.galanteslab.com.br/temas/) do blog. Em dezembro
 de 2026 ela tinha:
 
 Câncer · Elementos transponíveis · LINE-1 · Retrovírus endógenos · Retrocópia ·
@@ -214,7 +214,7 @@ gene: eles ficam no texto e na busca.
 Se o artigo explica um estudo publicado pelo nosso grupo, informe o **DOI**
 desse estudo nas informações para os editores (seção 1.1). O artigo ganha então o quadro "Este artigo explica um
 estudo do nosso grupo", com o link para a revista, e passa a aparecer na
-página [Nossa pesquisa](https://galantelab.github.io/blog/nossa-pesquisa/).
+página [Nossa pesquisa](https://blog.galanteslab.com.br/nossa-pesquisa/).
 Não é preciso colocar no texto um link para o estudo completo.
 
 ## 6. O texto
