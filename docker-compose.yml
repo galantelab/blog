@@ -1,24 +1,39 @@
+# Servidor local do blog: docker compose up -d
+# Depois, abra http://localhost:4000/blog/ (as páginas se atualizam ao salvar).
+#
+# A cada início, o bundle install instala o que faltar e cria ou atualiza o
+# Gemfile.lock; as gems ficam em .bundle/ (ignorada pelo git e pelo Jekyll),
+# então só a primeira vez demora. Roda com o seu usuário, para que os
+# arquivos criados não fiquem com o root.
+#
+# Outra porta: PORT=4001 docker compose up -d
+# Ver o andamento: docker compose logs -f
+#
+# O Dockerfile é usado só pela publicação (GitHub Actions).
 services:
-  bundle:
-    image: ruby:2.7.2
-    volumes:
-      - .:/usr/src/app
-    working_dir: /usr/src/app
-    command: sh -c "[ -f Gemfile.lock ] || bundle install"
-
   server:
+    image: ruby:2.7.2
     container_name: blog-server
-    build: ./
     restart: always
-    network_mode: host
+    user: "${UID:-1000}:${GID:-1000}"
+    working_dir: /srv/blog
     volumes:
-      - ./:/usr/srv/app
+      - ./:/srv/blog
+    ports:
+      - "127.0.0.1:${PORT:-4000}:4000"
+    environment:
+      HOME: /tmp
+      # GEM_HOME, e não BUNDLE_PATH: assim o Ruby enxerga as versões novas de
+      # gems como uri antes do Bundler carregar (senão: "already activated uri")
+      GEM_HOME: /srv/blog/.bundle/gems
+      PATH: /srv/blog/.bundle/gems/bin:/usr/local/bin:/usr/bin:/bin
+      BUNDLE_APP_CONFIG: /srv/blog/.bundle
+      # Evita a consulta à API do GitHub (jekyll-github-metadata)
+      PAGES_REPO_NWO: galantelab/blog
     command: >
-      bundle exec jekyll serve
-      --trace
+      sh -c "bundle install &&
+      exec bundle exec jekyll serve
+      --host 0.0.0.0
       --watch
       --incremental
-      --destination /tmp/_site
-    depends_on:
-      bundle:
-        condition: service_completed_successfully
+      --destination /tmp/_site"
