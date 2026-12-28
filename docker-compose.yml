@@ -10,7 +10,8 @@
 # Ver o andamento: docker compose logs -f
 #
 # Ruby 2.7, como na publicação (.github/workflows/jekyll.yml): troque nos dois
-# lugares juntos.
+# lugares juntos. Ao trocar a imagem, apague .bundle/gems (as gems compiladas
+# dependem das bibliotecas da imagem; senão: "libffi.so.6: cannot open").
 services:
   server:
     image: ruby:2.7
