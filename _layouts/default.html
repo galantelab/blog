@@ -8,7 +8,7 @@
     {% if page.autopages %}
     {% include topic_head.html %}
     {% elsif paginator and paginator.page > 1 %}
-    <title>Artigos, página {{ paginator.page }} | {{ site.title }}</title>
+    <title>{{ page.paged_title | default: "Artigos" }}, página {{ paginator.page }} | {{ site.title }}</title>
     {% seo title=false %}
     {% else %}
     {% seo %}

@@ -33,12 +33,11 @@ ol.bibliography li + li {
   color: rgba(0, 0, 0, 0.72);
 }
 
-/* Listas com muitos links (Referências, página Nossa pesquisa): o mesmo
+/* Listas com muitos links (Referências): o mesmo
    sublinhado amarelo do texto, mais fino e interrompido nas letras com
    perna (g, p, q). No texto corrido ele fica grosso (4px): é o que mostra
    que é link, porque o amarelo tem pouco contraste com o branco. */
-.article-post ol.bibliography a,
-.article-post ol.publications a {
+.article-post ol.bibliography a {
   text-decoration-thickness: 2px;
   text-decoration-color: rgba(255, 229, 31, 0.85);
   text-decoration-skip-ink: auto;
@@ -1660,22 +1659,106 @@ html:not(.js) .theme-toggle,
   }
 }
 
-/* Página Nossa pesquisa */
-ol.publications {
-  padding-left: 1.2em;
+/* Página Nossa pesquisa: um estudo por linha, com a capa do artigo ao lado;
+   o mais recente (.study-featured, só na primeira página) vem maior */
+.studies {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-ol.publications li + li {
-  margin-top: 1.4em;
+.study {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
+  gap: 32px;
+  align-items: start;
+  padding: 36px 0;
+  border-top: 1px solid #dee2e6;
 }
 
-.publication-ref {
-  margin-bottom: 4px;
+.study:first-child {
+  padding-top: 12px;
+  border-top: 0;
 }
 
-.publication-post {
-  font-family: "PT Sans", sans-serif;
-  font-size: 0.95em;
+.study-featured {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.study-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.study h2 {
+  margin: 0 0 8px;
+  font-size: 1.4rem;
+  line-height: 1.3;
+}
+
+.study-featured h2 {
+  font-size: 1.9rem;
+}
+
+.study h2 a {
+  color: inherit;
+}
+
+.study h2 a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.study-description {
+  margin: 0;
+  color: #3d4852;
+}
+
+.study-paper {
+  margin-top: 16px;
+  padding-left: 14px;
+  border-left: 3px solid #83ccf7;
+}
+
+.study-source {
+  margin: 0 0 2px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1c6ea4;
+}
+
+.study-ref {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #5c6670;
+  overflow-wrap: anywhere;
+}
+
+.study-ref a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 767px) {
+  .study,
+  .study-featured {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 28px 0;
+  }
+
+  .study:first-child {
+    padding-top: 4px;
+  }
+
+  .study-featured h2 {
+    font-size: 1.5rem;
+  }
 }
 
 /* Página Quem somos (_layouts/about.html): largura total, seções com foto

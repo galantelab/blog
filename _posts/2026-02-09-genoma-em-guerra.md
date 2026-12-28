@@ -8,6 +8,7 @@ description: >-
 author: ndalessandre
 categories: [ "Retrovírus endógenos", "Elementos transponíveis", "Câncer" ]
 paper: arantes2025
+tags: [ "nossa-pesquisa" ]
 image: assets/images/posts/genoma-em-guerra/cover.jpg
 image_ai: [ "Gemini" ]
 ---

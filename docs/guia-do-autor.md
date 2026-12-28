@@ -491,6 +491,7 @@ ajuste a capa para 730 × 383.
   author: lcoliveira
   categories: [ "Genômica", "Retrocópia", "Evolução" ]
   paper: formenti2026
+  tags: [ "nossa-pesquisa" ]
   image: assets/images/posts/genoma-de-uma-ave-canora/cover.jpg
   image_ai: [ "Claude" ]
   ---
@@ -498,7 +499,8 @@ ajuste a capa para 730 × 383.
 
   `author` é o identificador em `_data/authors.yml`; `categories`, os temas
   de `_data/topics.yml`; `paper`, a chave do estudo do grupo em
-  `_bibliography/references.bib`. Crédito da capa: `image_own: true`,
+  `_bibliography/references.bib`, sempre com `tags: [ "nossa-pesquisa" ]`,
+  que põe o artigo na página Nossa pesquisa. Crédito da capa: `image_own: true`,
   `image_ai: [ ... ]` ou `image_source` com `image_license`.
 - **Imagens:** a capa como `cover.jpg` (730 × 383) e as figuras como
   `fig-1.png`, `fig-2.png`… na ordem do texto, todas em

@@ -382,6 +382,22 @@
   color: var(--muted);
 }
 
+[data-theme="dark"] .study {
+  border-color: var(--border);
+}
+
+[data-theme="dark"] .study-description {
+  color: var(--text);
+}
+
+[data-theme="dark"] .study-source {
+  color: var(--accent);
+}
+
+[data-theme="dark"] .study-ref {
+  color: var(--muted);
+}
+
 [data-theme="dark"] .topic-glyph {
   color: var(--heading);
   --glyph-accent: #2f86bd;

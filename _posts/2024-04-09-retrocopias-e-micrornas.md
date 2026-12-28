@@ -8,6 +8,7 @@ description: >-
 author: hconceicao
 categories: [ "Retrocópia", "Câncer" ]
 paper: mercuri2023
+tags: [ "nossa-pesquisa" ]
 image: assets/images/posts/retrocopias-e-micrornas/cover.jpg
 image_ai: [ "ChatGPT" ]
 ---

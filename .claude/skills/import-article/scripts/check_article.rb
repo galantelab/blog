@@ -158,8 +158,13 @@ cited = body.scan(/\{%\s*cite\s+([^%]+?)\s*%\}/).flatten.flat_map(&:split) +
 cited.uniq.reject { |k| k.start_with?("-") }.each do |k|
   errors << "citação \"#{k}\" não está em _bibliography/references.bib" unless keys.include?(k)
 end
+entries = bib.split(/^(?=@)/).map { |e| [e[/\A@\w+\{([^,\s]+),/, 1], e] }.to_h
+has_tag = Array(data["tags"]).include?("nossa-pesquisa")
+errors << "tem paper: mas falta tags: [ \"nossa-pesquisa\" ]" if data["paper"] && !has_tag
+errors << "tem a tag nossa-pesquisa mas não tem paper:" if has_tag && !data["paper"]
 Array(data["paper"]).each do |k|
-  errors << "paper \"#{k}\" não está em _bibliography/references.bib" unless keys.include?(k.to_s)
+  next errors << "paper \"#{k}\" não está em _bibliography/references.bib" unless keys.include?(k.to_s)
+  errors << "o estudo \"#{k}\" precisa de journal_full (nome completo da revista) em _bibliography/references.bib" unless entries[k.to_s].to_s =~ /^\s*journal_full\s*=/
 end
 dups = bib.scan(/doi\s*=\s*["{]([^"}]+)["}]/i).flatten.map(&:downcase).tally.select { |_, n| n > 1 }.keys
 warnings << "DOI repetido em references.bib: #{dups.join(', ')}" unless dups.empty?

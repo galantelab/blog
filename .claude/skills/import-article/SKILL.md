@@ -143,6 +143,7 @@ temas. Mark each one as a suggestion in the report, with a short reason.
                  characterization of rare {DUOX2} variants",
     author    = "Brust, Ester Saraiva and Galante, Pedro Alexandre Favoretto",
     journal   = "Mol. Cell. Endocrinol.",
+    journal_full = "Molecular and Cellular Endocrinology",
     publisher = "Elsevier BV",
     volume    =  623,
     pages     = "112923",
@@ -178,7 +179,13 @@ curl -s https://api.crossref.org/works/<DOI>
 - `message.author`: if any author is a lab member (compare with the
   `citation_name` entries in `_data/authors.yml`; Pedro A. F. Galante leads
   the group), the article explains a study of the group: set
-  `paper: <key>`. Then the text needs no link to the full study.
+  `paper: <key>` and `tags: [ "nossa-pesquisa" ]` (the page Nossa pesquisa
+  lists posts by this tag; the check fails if one comes without the other).
+  Then the text needs no link to the full study. Add the
+  journal's full name to that `.bib` entry as `journal_full` (Crossref's
+  `message.container-title`, e.g. `journal_full = "Molecular and Cellular
+  Endocrinology"`): the page Nossa pesquisa shows it, and the check fails
+  without it. `journal` keeps the ISO 4 abbreviation for the reference.
 
 ### 6. Front matter
 
@@ -192,6 +199,7 @@ description: >-
 author: fferreira
 categories: [ "Doenças genéticas", "Genômica" ]
 paper: brust2027
+tags: [ "nossa-pesquisa" ]
 image: assets/images/posts/<endereço>/cover.jpg
 image_ai: [ "Gemini" ]
 ---

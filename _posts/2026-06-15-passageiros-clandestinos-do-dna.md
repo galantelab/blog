@@ -8,6 +8,7 @@ description: >-
 author: ndalessandre
 categories: [ "LINE-1", "Elementos transponíveis", "Câncer" ]
 paper: pessoa2026
+tags: [ "nossa-pesquisa" ]
 image: assets/images/posts/passageiros-clandestinos-do-dna/cover.jpg
 image_ai: [ "Claude", "Gemini" ]
 ---

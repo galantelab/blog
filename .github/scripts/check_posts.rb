@@ -1,6 +1,9 @@
 # Verifica o cabeçalho de todos os posts antes de publicar:
 # - temas (categories:) contra _data/topics.yml;
 # - estudo do grupo (paper:): cada chave precisa existir em _bibliography/references.bib;
+#   a entrada precisa do nome completo da revista (journal_full), que a página
+#   Nossa pesquisa mostra; paper: e tags: [ "nossa-pesquisa" ] andam juntos (a
+#   página lista os posts pela tag);
 # - imagens: a capa (image:) e as figuras (img="...") precisam existir e ficar na
 #   pasta do artigo, assets/images/posts/<nome do arquivo sem a data>/.
 # Roda no GitHub Actions; se houver erro, o site não é publicado.
@@ -11,7 +14,10 @@ require "date"
 
 topics = YAML.safe_load(File.read("_data/topics.yml")).map { |t| t["name"] }
 by_lower = topics.map { |t| [t.downcase, t] }.to_h
-bib_keys = File.read("_bibliography/references.bib", encoding: "utf-8").scan(/^@\w+\{([^,\s]+),/).flatten
+bib = File.read("_bibliography/references.bib", encoding: "utf-8")
+bib_keys = bib.scan(/^@\w+\{([^,\s]+),/).flatten
+# chave => texto da entrada, para ver os campos dos estudos do grupo
+bib_entries = bib.split(/^(?=@)/).map { |e| [e[/\A@\w+\{([^,\s]+),/, 1], e] }.to_h
 errors = []
 
 Dir.glob("_posts/*.md").sort.each do |path|
@@ -41,8 +47,12 @@ Dir.glob("_posts/*.md").sort.each do |path|
       errors << "#{path}: a figura #{file} não existe"
     end
   end
+  has_tag = Array(data["tags"]).include?("nossa-pesquisa")
+  errors << "#{path}: tem paper: mas falta tags: [ \"nossa-pesquisa\" ]" if data["paper"] && !has_tag
+  errors << "#{path}: tem a tag nossa-pesquisa mas não tem paper:" if has_tag && !data["paper"]
   Array(data["paper"]).each do |key|
-    errors << "#{path}: paper \"#{key}\" não está em _bibliography/references.bib" unless bib_keys.include?(key.to_s)
+    next errors << "#{path}: paper \"#{key}\" não está em _bibliography/references.bib" unless bib_keys.include?(key.to_s)
+    errors << "#{path}: o estudo \"#{key}\" precisa de journal_full (nome completo da revista) em _bibliography/references.bib" unless bib_entries[key.to_s].to_s =~ /^\s*journal_full\s*=/
   end
   cats.each do |c|
     next if topics.include?(c)

@@ -7,6 +7,7 @@ description: >-
 author: hconceicao
 categories: [ "Retrocópia", "Bioinformática" ]
 paper: conceicao2024
+tags: [ "nossa-pesquisa" ]
 image: assets/images/posts/retrocopias-e-rcpedia/cover.jpg
 image_own: true
 ---
