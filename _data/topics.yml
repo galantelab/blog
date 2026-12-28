@@ -13,77 +13,98 @@
 # só gene: eles ficam no texto e na busca.
 #
 # A página Temas mostra os temas nesta ordem, com a descrição.
+# glyph: o desenho do tema, em assets/images/pages/temas/<glyph>.svg. Um só
+# arquivo serve aos modos claro e escuro (_includes/topic_glyph.html). Tema novo
+# pode ficar sem glyph até o desenho existir.
+#
 # A verificação: .github/scripts/check_posts.rb (roda no GitHub antes de publicar).
 
 - name: "Câncer"
+  glyph: cancer
   description: >-
     Como alterações no DNA levam ao câncer e o que a genômica revela sobre
     diagnóstico e tratamento.
 
 - name: "Elementos transponíveis"
+  glyph: elementos-transponiveis
   description: >-
     Os "genes saltadores": trechos de DNA que se movem ou se copiam no genoma.
 
 - name: "LINE-1"
+  glyph: line-1
   description: >-
     O elemento transponível ainda ativo no genoma humano, que ocupa cerca de
     17% do nosso DNA.
 
 - name: "Retrovírus endógenos"
+  glyph: retrovirus-endogenos
   description: >-
     Vestígios de vírus que infectaram nossos ancestrais e ficaram no nosso DNA.
 
 - name: "Retrocópia"
+  glyph: retrocopia
   description: >-
     Cópias de genes feitas a partir do RNA e reinseridas no genoma.
 
 - name: "Evolução"
+  glyph: evolucao
   description: >-
     Como o genoma muda ao longo do tempo e o que isso conta sobre a nossa
     história.
 
 - name: "Genômica"
+  glyph: genomica
   description: >-
     A leitura e a análise de genomas inteiros.
 
 - name: "Bioinformática"
+  glyph: bioinformatica
   description: >-
     Computação e estatística para analisar dados biológicos.
 
 - name: "Medicina de precisão"
+  glyph: medicina-de-precisao
   description: >-
     Diagnóstico e tratamento guiados pelas características genéticas de cada
     paciente ou tumor.
 
 - name: "Doenças genéticas"
+  glyph: doencas-geneticas
   description: >-
     Doenças causadas por variantes no DNA, e como identificá-las.
 
 - name: "Splicing alternativo"
+  glyph: splicing-alternativo
   description: >-
     Como um mesmo gene pode produzir várias versões de RNA e de proteína.
 
 - name: "Neurociência"
+  glyph: neurociencia
   description: >-
     O cérebro, seu desenvolvimento e suas doenças.
 
 - name: "Inteligência artificial"
+  glyph: inteligencia-artificial
   description: >-
     O que a inteligência artificial pode fazer, e onde ela falha, na pesquisa
     biomédica.
 
 - name: "História da ciência"
+  glyph: historia-da-ciencia
   description: >-
     As pessoas e as descobertas que construíram a genética e a genômica.
 
 - name: "Mulheres na ciência"
+  glyph: mulheres-na-ciencia
   description: >-
     Cientistas mulheres e suas contribuições.
 
 - name: "Divulgação científica"
+  glyph: divulgacao-cientifica
   description: >-
     Por que e como levar a ciência para fora dos laboratórios.
 
 - name: "Carreira"
+  glyph: carreira
   description: >-
     Caminhos, oportunidades e experiências de quem trabalha com ciência.

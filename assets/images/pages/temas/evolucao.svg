@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" color="#10223a" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <g id="glyph">
+    <path d="M32 60V47M14 15v32h30V30M32 15v15h22V15"/>
+    <circle cx="14" cy="10" r="5"/>
+    <circle cx="32" cy="10" r="5"/>
+    <circle cx="54" cy="10" r="5" style="fill:var(--glyph-accent,#83ccf7)"/>
+  </g>
+</svg>

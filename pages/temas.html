@@ -20,6 +20,7 @@ permalink: "/temas/"
   {% unless topic_posts %}{% continue %}{% endunless %}
   <li>
     <a class="topic-tile" href="{{ topic.name | slugify: "latin" | prepend: "/temas/" | append: "/" | relative_url }}">
+      {% include topic_glyph.html topic=topic %}
       <strong class="serif-font">{{ topic.name }}</strong>
       <span class="topic-tile-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}artigo{% else %}artigos{% endif %}</span>
       <span class="topic-tile-description">{{ topic.description }}</span>

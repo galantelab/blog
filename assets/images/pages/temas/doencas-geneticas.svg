@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" color="#10223a" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <g id="glyph">
+    <path d="M17 8h7v14h-7zM47 8a7 7 0 0 1 0 14z" style="fill:var(--glyph-accent,#83ccf7);stroke:none"/>
+    <path d="M10 8h14v14H10zM24 15h16M32 15v27M14 42V32h36v10"/>
+    <circle cx="47" cy="15" r="7"/>
+    <circle cx="14" cy="49" r="7"/>
+    <path d="M25 42h14v14H25z"/>
+    <circle cx="50" cy="49" r="7" style="fill:var(--glyph-accent,#83ccf7)"/>
+  </g>
+</svg>

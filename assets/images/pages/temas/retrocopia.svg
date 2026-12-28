@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" color="#10223a" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <g id="glyph">
+    <path d="M4 9h11v12H4zM25 9h14v12H25zM49 9h11v12H49zM15 15h10M39 15h10M32 27v13M26 35l6 6 6-6"/>
+    <path d="M14 46h36v12H14z" style="fill:var(--glyph-accent,#83ccf7)"/>
+    <path d="M25 46v12M39 46v12"/>
+  </g>
+</svg>

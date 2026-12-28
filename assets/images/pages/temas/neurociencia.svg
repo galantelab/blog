@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" color="#10223a" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <g id="glyph">
+    <path d="M22 16V10l-5-6M22 10l5-6M14 24H8l-5-5M8 24l-5 6M16 30l-5 6-7 1M11 36l1 8M28 18l6-5 0-7M34 13l8 0M28 30C36 37 37 42 46 45l9-3M46 45l8 7M46 45l0 10"/>
+    <circle cx="22" cy="24" r="8" style="fill:var(--glyph-accent,#83ccf7)"/>
+    <circle cx="57" cy="41" r="2.6" style="fill:currentColor;stroke:none"/>
+    <circle cx="56" cy="54" r="2.6" style="fill:currentColor;stroke:none"/>
+    <circle cx="46" cy="58" r="2.6" style="fill:currentColor;stroke:none"/>
+  </g>
+</svg>

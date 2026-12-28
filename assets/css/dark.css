@@ -382,6 +382,11 @@
   color: var(--muted);
 }
 
+[data-theme="dark"] .topic-glyph {
+  color: var(--heading);
+  --glyph-accent: #2f86bd;
+}
+
 [data-theme="dark"] .topic-tile {
   border-color: var(--border);
 }

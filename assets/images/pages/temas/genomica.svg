@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" color="#10223a" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <g id="glyph">
+    <path d="M11 34h16v6h-16z" style="fill:var(--glyph-accent,#83ccf7)"/>
+    <path d="M11 46h16v5h-16z" style="fill:var(--glyph-accent,#83ccf7)"/>
+    <rect x="11" y="4" width="16" height="22" rx="8"/>
+    <rect x="11" y="26" width="16" height="34" rx="8"/>
+    <path d="M11 15h16"/>
+    <path d="M37 34h16v6h-16z" style="fill:var(--glyph-accent,#83ccf7)"/>
+    <path d="M37 46h16v5h-16z" style="fill:var(--glyph-accent,#83ccf7)"/>
+    <rect x="37" y="4" width="16" height="22" rx="8"/>
+    <rect x="37" y="26" width="16" height="34" rx="8"/>
+    <path d="M37 15h16"/>
+  </g>
+</svg>

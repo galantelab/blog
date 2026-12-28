@@ -1,0 +1,9 @@
+{% comment %}
+  Glifo de um tema: recebe topic, um item de _data/topics.yml.
+  O arquivo vem de assets/images/pages/temas/, pela chave glyph de
+  _data/topics.yml. Com <use> (e não <img>), o desenho herda as cores da página
+  e acompanha o botão de modo escuro. Só decora: o nome do tema vem ao lado.
+{% endcomment %}
+{% if include.topic.glyph %}
+<svg class="topic-glyph" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="{{ include.topic.glyph | prepend: "/assets/images/pages/temas/" | append: ".svg#glyph" | relative_url }}"></use></svg>
+{% endif %}
