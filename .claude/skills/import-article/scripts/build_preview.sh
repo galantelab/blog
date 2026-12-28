@@ -12,13 +12,15 @@ out=${1:-$(mktemp -d)}
 work=$(mktemp -d)
 mkdir -p "$out"
 cd "$repo"
-# arquivos do git (rastreados e novos, sem os ignorados) e o Gemfile.lock, que é ignorado
+# arquivos do git (rastreados e novos, sem os ignorados)
 git ls-files -co --exclude-standard -z | xargs -0 cp --parents -t "$work"
-cp Gemfile.lock "$work/"
+# Ruby 2.7 com o seu usuário, como o docker-compose.yml; as gems ficam em
+# .bundle/gems no blog e são reaproveitadas pelo servidor local.
 # PAGES_REPO_NWO: sem ele o jekyll-github-metadata não acha o repositório
-docker run --rm -e PAGES_REPO_NWO=galantelab/blog -v "$work":/src -v "$out":/o -w /src \
-  blog-server:latest bundle exec jekyll build --future -d /o/blog
-# o contêiner grava como root; devolve os arquivos ao usuário
-docker run --rm -v "$work":/src -v "$out":/o blog-server:latest chown -R "$(id -u):$(id -g)" /src /o
+mkdir -p "$repo/.bundle/gems"
+docker run --rm -u "$(id -u):$(id -g)" -e HOME=/tmp -e GEM_HOME=/gems \
+  -e PATH=/gems/bin:/usr/local/bin:/usr/bin:/bin -e PAGES_REPO_NWO=galantelab/blog \
+  -v "$repo/.bundle/gems":/gems -v "$work":/src -v "$out":/o -w /src ruby:2.7 \
+  sh -c 'bundle install --quiet && bundle exec jekyll build --future -d /o/blog'
 rm -rf "$work"
 echo "site: $out/blog"

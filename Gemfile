@@ -43,3 +43,8 @@ gem "jekyll-scholar", group: :jekyll_plugins
 
 # Fix 'syntax error, unexpected ')' _.__send__(:empty?, ...)'
 gem "forwardable", "1.3.1"
+
+# A versão do open-uri que vem com o Ruby 2.7, sem dependências. As mais novas
+# puxam a gem uri 1.x, que conflita com a uri embutida no Ruby 2.7
+# ("You have already activated uri 0.10.0").
+gem "open-uri", "0.1.0"

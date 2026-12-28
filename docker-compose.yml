@@ -9,10 +9,11 @@
 # Outra porta: PORT=4001 docker compose up -d
 # Ver o andamento: docker compose logs -f
 #
-# O Dockerfile é usado só pela publicação (GitHub Actions).
+# Ruby 2.7, como na publicação (.github/workflows/jekyll.yml): troque nos dois
+# lugares juntos.
 services:
   server:
-    image: ruby:2.7.2
+    image: ruby:2.7
     container_name: blog-server
     restart: always
     user: "${UID:-1000}:${GID:-1000}"
@@ -23,8 +24,7 @@ services:
       - "127.0.0.1:${PORT:-4000}:4000"
     environment:
       HOME: /tmp
-      # GEM_HOME, e não BUNDLE_PATH: assim o Ruby enxerga as versões novas de
-      # gems como uri antes do Bundler carregar (senão: "already activated uri")
+      # Gems instaladas em .bundle/gems, dentro do projeto
       GEM_HOME: /srv/blog/.bundle/gems
       PATH: /srv/blog/.bundle/gems/bin:/usr/local/bin:/usr/bin:/bin
       BUNDLE_APP_CONFIG: /srv/blog/.bundle
