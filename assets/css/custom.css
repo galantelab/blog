@@ -1459,10 +1459,8 @@ html:not(.js) .theme-toggle,
 /* Página de um tema (/temas/<tema>/) */
 .topic-kicker {
   margin-bottom: 4px;
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
 
 .topic-page-number {
