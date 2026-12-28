@@ -12,7 +12,6 @@ layout: default
 {% assign last = first | plus: paginator.posts.size | minus: 1 %}
 
 <section class="topic-page">
-  <p class="topic-kicker"><a href="{{ "/temas/" | relative_url }}">Temas</a></p>
   {% include topic_glyph.html topic=topic %}
   <h1 class="serif-font">{{ topic_name }}{% if paginator.page > 1 %}<span class="topic-page-number">, página {{ paginator.page }}</span>{% endif %}</h1>
   {% if topic.description %}
@@ -29,4 +28,5 @@ layout: default
   {% if paginator.total_pages > 1 %}
   {% include pagination.html %}
   {% endif %}
+  <p class="topic-all"><a href="{{ "/temas/" | relative_url }}">Ver todos os temas</a></p>
 </section>
