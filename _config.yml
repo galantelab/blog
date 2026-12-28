@@ -22,9 +22,30 @@ permalink: /:title/
 url: "https://galantelab.github.io"
 logo: assets/images/site/logo.png
 favicon: assets/images/site/favicon.ico
-paginate: 12
-# Endereço das páginas seguintes da página inicial (ex.: /blog/pagina/2/)
-paginate_path: "/pagina/:num/"
+# Paginação (jekyll-paginate-v2): a página inicial e as páginas de cada tema,
+# 12 artigos por página; as seguintes em .../pagina/2/
+pagination:
+  enabled: true
+  per_page: 12
+  permalink: "/pagina/:num/"
+  title: ":title, página :num"
+  sort_field: date
+  sort_reverse: true
+# Uma página por tema em /temas/<tema>/, gerada a partir de categories: dos posts
+autopages:
+  enabled: true
+  categories:
+    layouts:
+      - topic.html
+    title: ":cat"
+    permalink: "/temas/:cat/"
+    slugify:
+      mode: latin
+      case: false
+  tags:
+    enabled: false
+  collections:
+    enabled: false
 formspree: xeqbgnlg
 markdown: kramdown
 kramdown:
@@ -56,7 +77,7 @@ social:
 
 # Plugins
 plugins:
-  - jekyll-paginate
+  - jekyll-paginate-v2
   - jekyll-sitemap
   - jekyll-feed
   - jekyll-seo-tag

@@ -49,7 +49,6 @@
 
 [data-theme="dark"] .post-meta,
 [data-theme="dark"] .home-topics span,
-[data-theme="dark"] .topic-count,
 [data-theme="dark"] blockquote {
   color: var(--muted);
 }
@@ -376,4 +375,23 @@
 [data-theme="dark"] .pagination-gap,
 [data-theme="dark"] .home-count {
   color: var(--muted);
+}
+
+[data-theme="dark"] .topic-lead,
+[data-theme="dark"] .topic-tile-description {
+  color: var(--muted);
+}
+
+[data-theme="dark"] .topic-tile {
+  border-color: var(--border);
+}
+
+[data-theme="dark"] .topic-tile:hover,
+[data-theme="dark"] .topic-tile:focus {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+[data-theme="dark"] .topic-tile-count {
+  color: var(--accent);
 }

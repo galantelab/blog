@@ -1,0 +1,21 @@
+{% comment %}
+  Cabeçalho das páginas de tema (layout topic). O jekyll-seo-tag daria a elas o
+  título "cancer" (o endereço) e a descrição do blog; aqui vêm o nome e a
+  descrição do tema, de _data/topics.yml.
+{% endcomment %}
+{% assign topic_name = page.autopages.display_name %}
+{% assign topic = site.data.topics | where: "name", topic_name | first %}
+{% capture topic_title %}{{ topic_name }}{% if paginator.page > 1 %}, página {{ paginator.page }}{% endif %}{% endcapture %}
+{% assign topic_url = page.url | remove: "index.html" | absolute_url %}
+<title>{{ topic_title }} | {{ site.title }}</title>
+<meta name="description" content="{{ topic.description | strip_html | escape }}">
+<link rel="canonical" href="{{ topic_url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="{{ topic_title }}">
+<meta property="og:description" content="{{ topic.description | strip_html | escape }}">
+<meta property="og:url" content="{{ topic_url }}">
+<meta property="og:image" content="{{ site.logo | absolute_url }}">
+{% if paginator.previous_page %}<link rel="prev" href="{{ paginator.previous_page_path | absolute_url }}">{% endif %}
+{% if paginator.next_page %}<link rel="next" href="{{ paginator.next_page_path | absolute_url }}">{% endif %}

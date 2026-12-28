@@ -4,6 +4,9 @@ description: >-
   Blog de divulgação científica do Galanteslab: genoma, câncer, genes saltadores
   e bioinformática explicados em português por quem faz a pesquisa.
 layout: default
+# Paginação: veja pagination em _config.yml
+pagination:
+  enabled: true
 ---
 
 {% comment %}
@@ -64,10 +67,10 @@ layout: default
   <ul class="home-topics">
     {% for tema in site.data.home.topics %}
     {% if site.categories[tema] %}
-    <li><a href="{{ site.baseurl }}/categorias/#{{ tema | slugify: "latin" }}">{{ tema }} <span>{{ site.categories[tema].size }}</span></a></li>
+    <li><a href="{{ site.baseurl }}/temas/{{ tema | slugify: "latin" }}/">{{ tema }} <span>{{ site.categories[tema].size }}</span></a></li>
     {% endif %}
     {% endfor %}
-    <li><a class="home-topics-all" href="{{ site.baseurl }}/categorias/">Todos os temas</a></li>
+    <li><a class="home-topics-all" href="{{ site.baseurl }}/temas/">Todos os temas</a></li>
   </ul>
 </section>
 {% endif %}

@@ -47,7 +47,7 @@ post_class: post-template
       <ul class="home-topics post-topics" aria-label="Temas deste artigo">
         {% assign sortedCategories = page.categories | sort %}
         {% for category in sortedCategories %}
-        <li><a href="{{ site.baseurl }}/categorias/#{{ category | slugify: "latin" }}">{{ category }}</a></li>
+        <li><a href="{{ site.baseurl }}/temas/{{ category | slugify: "latin" }}/">{{ category }}</a></li>
         {% endfor %}
       </ul>
       <!-- Post Title -->

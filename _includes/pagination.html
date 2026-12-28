@@ -1,9 +1,12 @@
 {% comment %}
-  Paginação da página inicial: « 1 2 3 4 5 ».
+  Paginação da página inicial e das páginas de tema: « 1 2 3 4 5 ».
   Com mais de 7 páginas, mostra a primeira, a última e as vizinhas da atual,
   com "…" no lugar das demais (ex.: « 1 … 4 5 6 … 12 »).
-  O endereço das páginas vem de paginate_path, em _config.yml.
+  O endereço das páginas segue pagination.permalink, em _config.yml, a partir
+  da primeira página (ex.: /temas/cancer/ e /temas/cancer/pagina/2/).
 {% endcomment %}
+{% assign first_path = paginator.first_page_path | default: "/" %}
+{% assign base = first_path | split: "index.html" | first %}
 {% assign current = paginator.page %}
 {% assign total = paginator.total_pages %}
 <nav class="pagination-nav" aria-label="Paginação">
@@ -17,9 +20,9 @@
       {% if total <= 7 or n == 1 or n == total or distance <= 1 %}
         {% assign gap = false %}
         {% if n == 1 %}
-          {% assign path = "/" %}
+          {% assign path = base %}
         {% else %}
-          {% assign path = site.paginate_path | replace: ":num", n %}
+          {% assign path = site.pagination.permalink | replace: ":num", n | remove_first: "/" | prepend: base %}
         {% endif %}
         {% if n == current %}
     <li><span class="pagination-link is-current" aria-current="page">{{ n }}</span></li>

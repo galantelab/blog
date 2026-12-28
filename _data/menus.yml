@@ -10,7 +10,7 @@ topmenu:
   url: ""
 
 - title: Temas
-  url: "categorias/"
+  url: "temas/"
 
 - title: Nossa pesquisa
   url: "nossa-pesquisa/"
@@ -24,7 +24,7 @@ footermenu:
 - title: O blog
   links:
   - title: Temas
-    url: "categorias/"
+    url: "temas/"
   - title: Nossa pesquisa
     url: "nossa-pesquisa/"
   - title: Quem somos

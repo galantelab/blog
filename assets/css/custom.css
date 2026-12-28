@@ -1397,13 +1397,76 @@ html:not(.js) .theme-toggle,
   }
 }
 
-/* Página Temas: número de artigos ao lado do nome do tema */
-.topic-count {
-  margin-left: 4px;
-  font-family: "PT Sans", sans-serif;
-  font-size: 0.8em;
-  font-weight: 400;
+/* Índice dos temas (/temas/): um quadro por tema, em grade */
+.topic-lead {
+  max-width: 46rem;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+  color: #3d4852;
+}
+
+.topic-index {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.topic-tile {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 18px 20px;
+  color: inherit;
+  border: 1px solid #c9d3dd;
+  border-radius: 8px;
+}
+
+.topic-tile:hover,
+.topic-tile:focus {
+  color: inherit;
+  text-decoration: none;
+  border-color: #10223a;
+  box-shadow: inset 0 0 0 1px #10223a;
+}
+
+.topic-tile strong {
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.topic-tile:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.topic-tile-count {
+  margin: 2px 0 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1c6ea4;
+}
+
+.topic-tile-description {
+  font-size: 0.95rem;
+  line-height: 1.5;
   color: #5c6670;
+}
+
+/* Página de um tema (/temas/<tema>/) */
+.topic-kicker {
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.topic-page-number {
+  font-weight: 400;
 }
 
 /* Aviso de temas fora da lista (só em desenvolvimento) */

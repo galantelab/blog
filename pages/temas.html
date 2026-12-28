@@ -1,0 +1,29 @@
+---
+layout: default
+title: Temas
+description: >-
+  Os temas do blog do Galanteslab, de câncer e genes saltadores a evolução e
+  carreira, cada um com a descrição e os artigos publicados.
+permalink: "/temas/"
+---
+{% comment %}
+  Índice dos temas: os de _data/topics.yml, na ordem da lista, com descrição e
+  número de artigos. Cada um leva à sua página, /temas/<tema>/ (layout topic).
+  Temas ainda sem artigos não aparecem.
+{% endcomment %}
+<h1 class="serif-font">Temas</h1>
+<p class="topic-lead">Escolha um tema para ver todos os artigos sobre ele.</p>
+
+<ul class="topic-index">
+  {% for topic in site.data.topics %}
+  {% assign topic_posts = site.categories[topic.name] %}
+  {% unless topic_posts %}{% continue %}{% endunless %}
+  <li>
+    <a class="topic-tile" href="{{ topic.name | slugify: "latin" | prepend: "/temas/" | append: "/" | relative_url }}">
+      <strong class="serif-font">{{ topic.name }}</strong>
+      <span class="topic-tile-count">{{ topic_posts.size }} {% if topic_posts.size == 1 %}artigo{% else %}artigos{% endif %}</span>
+      <span class="topic-tile-description">{{ topic.description }}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>

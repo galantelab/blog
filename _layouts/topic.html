@@ -1,0 +1,31 @@
+---
+layout: default
+---
+{% comment %}
+  Página de um tema, gerada pelo jekyll-paginate-v2 (autopages em _config.yml)
+  para cada tema usado em categories: dos posts: /temas/<tema>/.
+  O nome e a descrição vêm de _data/topics.yml.
+{% endcomment %}
+{% assign topic_name = page.autopages.display_name %}
+{% assign topic = site.data.topics | where: "name", topic_name | first %}
+{% assign first = paginator.page | minus: 1 | times: paginator.per_page | plus: 1 %}
+{% assign last = first | plus: paginator.posts.size | minus: 1 %}
+
+<section class="topic-page">
+  <p class="topic-kicker"><a href="{{ "/temas/" | relative_url }}">Temas</a></p>
+  <h1 class="serif-font">{{ topic_name }}{% if paginator.page > 1 %}<span class="topic-page-number">, página {{ paginator.page }}</span>{% endif %}</h1>
+  {% if topic.description %}
+  <p class="topic-lead">{{ topic.description }}</p>
+  {% endif %}
+  <p class="home-count">{% if first == last %}{{ first }}{% else %}{{ first }}–{{ last }}{% endif %} de {{ paginator.total_posts }} {% if paginator.total_posts == 1 %}artigo{% else %}artigos{% endif %}</p>
+  <div class="row">
+    {% for post in paginator.posts %}
+    <div class="col-md-6 col-lg-4 mb-5">
+      {% include postbox.html %}
+    </div>
+    {% endfor %}
+  </div>
+  {% if paginator.total_pages > 1 %}
+  {% include pagination.html %}
+  {% endif %}
+</section>

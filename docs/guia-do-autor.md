@@ -195,7 +195,7 @@ porque links compartilhados e citações apontam para ele.
 Escolha de **1 a 5 temas** da lista aprovada, escritos exatamente como nela.
 Os temas organizam o blog e alimentam a seção "Leia também" no fim de cada
 artigo. A lista oficial, com a descrição de cada tema, está na página
-[Temas](https://galantelab.github.io/blog/categorias/) do blog. Em dezembro
+[Temas](https://galantelab.github.io/blog/temas/) do blog. Em dezembro
 de 2026 ela tinha:
 
 Câncer · Elementos transponíveis · LINE-1 · Retrovírus endógenos · Retrocópia ·
