@@ -38,5 +38,4 @@
   });
 
   apply(root.getAttribute('data-theme') || 'light');
-  button.hidden = false;
 })();

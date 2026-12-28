@@ -939,7 +939,8 @@ a:focus-visible,
   background: none;
 }
 
-.theme-toggle[hidden],
+/* Sem JavaScript o botão não funciona: só aparece com a classe js, posta no <head> */
+html:not(.js) .theme-toggle,
 .theme-sun,
 [data-theme="dark"] .theme-moon {
   display: none;
