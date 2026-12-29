@@ -140,8 +140,8 @@ Na conversão:
 - **O título** vira o título da página.
 - **As linhas para os editores** viram o cabeçalho da página e somem do
   texto: "Autor" liga o artigo ao seu perfil; os temas aparecem no topo e
-  em "Leia também"; a descrição vai para os cartões e as prévias de links;
-  o endereço vira `.../blog/gene-xxx-dos-ets/`.
+  escolhem os "Artigos relacionados"; a descrição vai para os cartões e as
+  prévias de links; o endereço vira `.../blog/gene-xxx-dos-ets/`.
 - **O DOI do estudo do grupo** acrescenta o quadro "Este artigo explica um
   estudo do nosso grupo". Por isso a conversão pode sugerir encurtar "Nosso
   grupo, em parceria com a NASA, sequenciou...", que repete o que o quadro
@@ -193,8 +193,8 @@ porque links compartilhados e citações apontam para ele.
 ## 4. Temas
 
 Escolha de **1 a 5 temas** da lista aprovada, escritos exatamente como nela.
-Os temas organizam o blog e alimentam a seção "Leia também" no fim de cada
-artigo. A lista oficial, com a descrição de cada tema, está na página
+Os temas organizam o blog e escolhem os "Artigos relacionados" no fim de
+cada artigo. A lista oficial, com a descrição de cada tema, está na página
 [Temas](https://blog.galanteslab.com.br/temas/) do blog. Em dezembro
 de 2026 ela tinha:
 
@@ -292,7 +292,7 @@ informações:
 ## 9. Capa
 
 Todo artigo tem uma imagem de capa. Ela aparece no topo do artigo, nos
-cartões da página inicial, em "Leia também" e nas prévias de links.
+cartões da página inicial, no fim dos outros artigos e nas prévias de links.
 
 ### 9.1 O formato em resumo
 

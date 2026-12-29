@@ -569,12 +569,17 @@ summary:focus-visible {
   overflow-wrap: anywhere;
 }
 
-/* "Leia também": depois de uma linha, na largura da página, com três cartões
+/* Fim do artigo (_includes/related.html): depois de uma linha, na largura da
+   página, "Artigos relacionados" e "Leia também", cada um com três cartões
    como os da página inicial, sem resumo nem data (_includes/postbox.html) */
 .related {
   margin-top: 56px;
   padding-top: 40px;
   border-top: 1px solid var(--border);
+}
+
+.related-set + .related-set {
+  margin-top: 48px;
 }
 
 .related h2,

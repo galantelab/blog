@@ -1,31 +1,85 @@
 {% comment %}
-  "Leia também": os 3 artigos com mais categorias em comum. Se faltarem,
-  completa com os mais recentes. O anterior e o próximo já aparecem logo acima.
-  Os cartões são os da página inicial (postbox.html), na versão simples.
+  Fim do artigo, na largura da página, com os cartões da página inicial
+  (postbox.html) na versão simples. Dois grupos de 3 artigos, sem repetir o
+  próprio artigo, o anterior e o próximo (que já aparecem logo acima):
+
+  "Artigos relacionados": os que têm mais temas em comum com este; no empate,
+  os mais recentes. Se faltarem, completa com os mais recentes.
+
+  "Leia também": sorteados entre os que sobraram, de preferência de outros
+  assuntos: primeiro os sem nenhum tema em comum, depois os com um, e assim
+  por diante. O sorteio acontece quando o site é gerado: os três mudam a cada
+  publicação, não a cada visita.
 {% endcomment %}
-{% assign related = "" | split: "" %}
 {% assign levels = "6,5,4,3,2,1,0" | split: "," %}
+{% assign related = "" | split: "" %}
+{% assign used = "" | split: "" | push: page.url | push: page.previous.url | push: page.next.url %}
+
+{%- comment %} Artigos relacionados: do maior número de temas em comum para o menor {% endcomment %}
 {% for level in levels %}
   {% assign wanted = level | plus: 0 %}
   {% for post in site.posts %}
     {% if related.size >= 3 %}{% break %}{% endif %}
-    {% if post.url == page.url or post.url == page.previous.url or post.url == page.next.url %}{% continue %}{% endif %}
+    {% if used contains post.url %}{% continue %}{% endif %}
     {% assign shared = 0 %}
     {% for category in post.categories %}
       {% if page.categories contains category %}{% assign shared = shared | plus: 1 %}{% endif %}
     {% endfor %}
-    {% if shared == wanted %}{% assign related = related | push: post %}{% endif %}
+    {% if shared == wanted %}
+      {% assign related = related | push: post %}
+      {% assign used = used | push: post.url %}
+    {% endif %}
   {% endfor %}
 {% endfor %}
-{% if related.size > 0 %}
-<section class="related">
-  <h2>Leia também</h2>
-  <div class="row">
-    {% for post in related %}
-    <div class="col-md-4">
-      {% include postbox.html simple=true %}
-    </div>
+
+{%- comment %} Leia também: sorteio, do menor número de temas em comum para o maior {% endcomment %}
+{% assign others = "" | split: "" %}
+{% assign levels_up = levels | reverse %}
+{% for level in levels_up %}
+  {% if others.size >= 3 %}{% break %}{% endif %}
+  {% assign wanted = level | plus: 0 %}
+  {% assign candidates = "" | split: "" %}
+  {% for post in site.posts %}
+    {% if used contains post.url %}{% continue %}{% endif %}
+    {% assign shared = 0 %}
+    {% for category in post.categories %}
+      {% if page.categories contains category %}{% assign shared = shared | plus: 1 %}{% endif %}
     {% endfor %}
-  </div>
-</section>
+    {% if shared == wanted %}{% assign candidates = candidates | push: post %}{% endif %}
+  {% endfor %}
+  {%- comment %} sample com 1 devolve o artigo, não uma lista: por isso o caso à parte {% endcomment %}
+  {% if candidates.size > 1 %}{% assign candidates = candidates | sample: candidates.size %}{% endif %}
+  {% for post in candidates %}
+    {% if others.size >= 3 %}{% break %}{% endif %}
+    {% assign others = others | push: post %}
+  {% endfor %}
+{% endfor %}
+
+{% if related.size > 0 or others.size > 0 %}
+<div class="related">
+  {% if related.size > 0 %}
+  <section class="related-set" aria-labelledby="artigos-relacionados">
+    <h2 id="artigos-relacionados">Artigos relacionados</h2>
+    <div class="row">
+      {% for post in related %}
+      <div class="col-md-4">
+        {% include postbox.html simple=true %}
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+  {% if others.size > 0 %}
+  <section class="related-set" aria-labelledby="leia-tambem">
+    <h2 id="leia-tambem">Leia também</h2>
+    <div class="row">
+      {% for post in others %}
+      <div class="col-md-4">
+        {% include postbox.html simple=true %}
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+</div>
 {% endif %}
