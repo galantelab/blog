@@ -138,17 +138,17 @@ Rua Professor Daher Cutait, 69, Bela Vista<br>
 {% comment %}
   O expediente reúne, num só lugar, as informações que o Centro Brasileiro
   do ISSN (CBISSN/Ibict) pede: tipo de publicação, periodicidade, início,
-  fundador, responsável com e-mail, instituição com endereço e ISSN (os
-  dados vêm de "masthead" no _config.yml), a citação do blog e o corpo
-  editorial (logo abaixo, em "Editores").
+  editor-chefe e editor executivo com e-mail, vínculo institucional com
+  endereço e ISSN (os dados vêm de "masthead" no _config.yml), a citação do
+  blog e o corpo editorial (logo abaixo, em "Editores").
 {% endcomment %}
 
 ## Expediente
 
-O blog do Galanteslab é uma publicação eletrônica de divulgação científica,
-em fluxo contínuo desde agosto de 2023. Cada artigo é publicado
-individualmente, com data completa, sem agrupamento em volumes ou fascículos.
-Seguem os dados para bibliotecas, catálogos e quem quiser nos citar:
+O Galanteslab é uma publicação eletrônica de divulgação científica,
+em fluxo contínuo desde agosto de 2023. Cada artigo é publicado assim que
+fica pronto e identificado pela sua data completa de publicação. Seguem os
+dados para bibliotecas, catálogos e quem quiser nos citar:
 
 <dl class="about-facts">
   <dt>Título</dt>
@@ -169,12 +169,12 @@ Seguem os dados para bibliotecas, catálogos e quem quiser nos citar:
   <dt>ISSN</dt>
   <dd>{{ site.masthead.issn }}</dd>
   {%- endif %}
-  <dt>Fundador</dt>
-  <dd>{{ site.masthead.founder }}</dd>
-  <dt>Responsável</dt>
-  <dd>{{ site.masthead.responsible.name }}<br><a href="mailto:{{ site.masthead.responsible.email }}">{{ site.masthead.responsible.email }}</a></dd>
-  <dt>Instituição</dt>
-  <dd>{{ site.masthead.publisher }}<br>Rua Professor Daher Cutait, 69, Bela Vista<br>01308-060, São Paulo, SP, Brasil</dd>
+  <dt>Editor-chefe</dt>
+  <dd>{{ site.masthead.editor_in_chief.name }}<br><a href="mailto:{{ site.masthead.editor_in_chief.email }}">{{ site.masthead.editor_in_chief.email }}</a></dd>
+  <dt>Editor executivo e fundador</dt>
+  <dd>{{ site.masthead.executive_editor.name }}<br><a href="mailto:{{ site.masthead.executive_editor.email }}">{{ site.masthead.executive_editor.email }}</a></dd>
+  <dt>Vínculo institucional</dt>
+  <dd>{{ site.masthead.institution }}<br>Rua Professor Daher Cutait, 69, Bela Vista<br>01308-060, São Paulo, SP, Brasil</dd>
 </dl>
 
 {% include blog_citation.html %}

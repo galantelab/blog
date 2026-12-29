@@ -9,7 +9,7 @@
 {%- assign subtitle_rest = site.subtitle | slice: 1, site.subtitle.size -%}
 <h3 class="blog-citation-title">Como citar</h3>
 <div class="citation-box blog-citation">
-  <p id="blog-citation-text">{{ site.title | upcase }}: {{ site.subtitle | slice: 0 | downcase }}{{ subtitle_rest }}. {{ m.city }}: {{ m.publisher }}, {{ m.since }}-.{% if m.issn != "" %} ISSN {{ m.issn }}.{% endif %} Disponível em: {{ blog_url }}. Acesso em: <span id="curDate"></span>.</p>
+  <p id="blog-citation-text">{{ site.title | upcase }}: {{ site.subtitle | slice: 0 | downcase }}{{ subtitle_rest }}. {{ m.city }}: {{ m.institution }}, {{ m.since }}-.{% if m.issn != "" %} ISSN {{ m.issn }}.{% endif %} Disponível em: {{ blog_url }}. Acesso em: <span id="curDate"></span>.</p>
   <button class="btn btn-outline-dark" type="button" id="copy-blog-citation">Copiar citação</button>
   <span class="blog-citation-status" id="blog-citation-status" role="status"></span>
 </div>
