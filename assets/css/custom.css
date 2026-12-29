@@ -1283,6 +1283,8 @@ html:not(.js) .theme-toggle,
   text-align: right;
 }
 
+/* No celular, um abaixo do outro e os dois à esquerda: título longo alinhado à
+   direita fica difícil de ler numa tela estreita */
 @media (max-width: 575px) {
   .post-nav {
     grid-template-columns: minmax(0, 1fr);
@@ -1291,6 +1293,7 @@ html:not(.js) .theme-toggle,
 
   .post-nav-next {
     grid-column: 1;
+    text-align: left;
   }
 }
 
