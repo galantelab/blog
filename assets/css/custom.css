@@ -1659,32 +1659,24 @@ html:not(.js) .theme-toggle,
   }
 }
 
-/* Página Nossa pesquisa: um estudo por linha, com a capa do artigo ao lado;
-   o mais recente (.study-featured, só na primeira página) vem maior */
+/* Página Nossa pesquisa: cada artigo numa caixa, ao lado do estudo original
+   que ele explica; duas caixas por linha a partir de 1200px, uma abaixo disso;
+   nos celulares (menos de 600px), o estudo vai embaixo do artigo */
 .studies {
-  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  margin: 8px 0 40px;
   padding: 0;
   list-style: none;
 }
 
 .study {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
-  gap: 32px;
-  align-items: start;
-  padding: 36px 0;
-  border-top: 1px solid #dee2e6;
-}
-
-.study:first-child {
-  padding-top: 12px;
-  border-top: 0;
-}
-
-.study-featured {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 40px;
-  align-items: center;
+  grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  overflow: hidden;
 }
 
 .study-cover img {
@@ -1694,13 +1686,10 @@ html:not(.js) .theme-toggle,
 }
 
 .study h2 {
-  margin: 0 0 8px;
-  font-size: 1.4rem;
-  line-height: 1.3;
-}
-
-.study-featured h2 {
-  font-size: 1.9rem;
+  margin: 0;
+  padding: 16px 18px 8px;
+  font-size: 1.2rem;
+  line-height: 1.35;
 }
 
 .study h2 a {
@@ -1713,29 +1702,42 @@ html:not(.js) .theme-toggle,
   text-underline-offset: 4px;
 }
 
-.study-description {
-  margin: 0;
-  color: #3d4852;
+.study-meta {
+  padding: 0 18px 20px;
 }
 
-.study-paper {
+.study-papers {
+  padding: 18px;
+  background: #f3f6f9;
+}
+
+.study-paper + .study-paper {
   margin-top: 16px;
-  padding-left: 14px;
-  border-left: 3px solid #83ccf7;
+  padding-top: 16px;
+  border-top: 1px solid #dee2e6;
+}
+
+.study-label,
+.study-ref {
+  font-size: 0.875rem;
+  color: #5c6670;
+}
+
+.study-label {
+  margin: 0 0 4px;
 }
 
 .study-source {
-  margin: 0 0 2px;
-  font-size: 0.95rem;
+  margin: 0 0 8px;
+  font-size: 1rem;
   font-weight: 700;
+  line-height: 1.35;
   color: #1c6ea4;
 }
 
 .study-ref {
   margin: 0;
-  font-size: 0.875rem;
   line-height: 1.5;
-  color: #5c6670;
   overflow-wrap: anywhere;
 }
 
@@ -1744,20 +1746,28 @@ html:not(.js) .theme-toggle,
   text-underline-offset: 2px;
 }
 
-@media (max-width: 767px) {
-  .study,
-  .study-featured {
+.study-link {
+  margin: 10px 0 0;
+  font-size: 0.9rem;
+}
+
+.study-link a {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-decoration-color: #83ccf7;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 1199px) {
+  .studies {
     grid-template-columns: minmax(0, 1fr);
-    gap: 16px;
-    padding: 28px 0;
   }
+}
 
-  .study:first-child {
-    padding-top: 4px;
-  }
-
-  .study-featured h2 {
-    font-size: 1.5rem;
+@media (max-width: 599px) {
+  .study {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

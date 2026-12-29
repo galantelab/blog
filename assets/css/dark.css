@@ -382,18 +382,20 @@
   color: var(--muted);
 }
 
-[data-theme="dark"] .study {
+[data-theme="dark"] .study,
+[data-theme="dark"] .study-paper + .study-paper {
   border-color: var(--border);
 }
 
-[data-theme="dark"] .study-description {
-  color: var(--text);
+[data-theme="dark"] .study-papers {
+  background: var(--surface);
 }
 
 [data-theme="dark"] .study-source {
   color: var(--accent);
 }
 
+[data-theme="dark"] .study-label,
 [data-theme="dark"] .study-ref {
   color: var(--muted);
 }
