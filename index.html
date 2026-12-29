@@ -20,7 +20,7 @@ pagination:
 ================================================== -->
 <section class="hero home-hero rounded">
   <div class="home-hero-text">
-    <h1 class="serif-font">Traduzindo o Código da Vida para uma linguagem acessível</h1>
+    <h1>Traduzindo o Código da Vida para uma linguagem acessível</h1>
     <p>{{ site.subtitle }}.</p>
     <p class="home-hero-links">
       <a href="#comece" class="btn btn-dark text-white">Comece por aqui</a>
@@ -44,7 +44,7 @@ pagination:
 <!-- Where to start
 ================================================== -->
 <section class="home-section" id="comece">
-  <h2 class="serif-font">Novo por aqui? Comece por estas perguntas</h2>
+  <h2>Novo por aqui? Comece por estas perguntas</h2>
   <div class="row">
     {% for item in site.data.home.start %}
     {% assign post = site.posts | where: "slug", item.slug | first %}
@@ -63,7 +63,7 @@ pagination:
 <!-- Topics
 ================================================== -->
 <section class="home-section">
-  <h2 class="serif-font">Explore por tema</h2>
+  <h2>Explore por tema</h2>
   <ul class="home-topics">
     {% for tema in site.data.home.topics %}
     {% if site.categories[tema] %}
@@ -82,9 +82,9 @@ pagination:
   {% assign first = paginator.page | minus: 1 | times: paginator.per_page | plus: 1 %}
   {% assign last = first | plus: paginator.posts.size | minus: 1 %}
   {% if paginator.page == 1 %}
-  <h2 class="serif-font">Artigos mais recentes</h2>
+  <h2>Artigos mais recentes</h2>
   {% else %}
-  <h1 class="serif-font">Artigos, página {{ paginator.page }}</h1>
+  <h1>Artigos, página {{ paginator.page }}</h1>
   {% endif %}
   <p class="home-count">{% if first == last %}{{ first }}{% else %}{{ first }}–{{ last }}{% endif %} de {{ paginator.total_posts }} artigos</p>
   <div class="row">

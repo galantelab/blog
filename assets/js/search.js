@@ -175,7 +175,7 @@
       var title = document.createElement('h2');
       var link = document.createElement('a');
       var meta = document.createElement('p');
-      title.className = 'h4 serif-font card-title';
+      title.className = 'h4 card-title';
       link.href = r.post.url;
       link.textContent = r.post.titulo;
       meta.className = 'post-meta';

@@ -28,7 +28,7 @@ paged_title: Nossa pesquisa
 {% assign first = paginator.page | minus: 1 | times: paginator.per_page | plus: 1 %}
 {% assign last = first | plus: paginator.posts.size | minus: 1 %}
 
-<h1 class="serif-font">Nossa pesquisa{% if paginator.page > 1 %}<span class="topic-page-number">, página {{ paginator.page }}</span>{% endif %}</h1>
+<h1>Nossa pesquisa{% if paginator.page > 1 %}<span class="topic-page-number">, página {{ paginator.page }}</span>{% endif %}</h1>
 <p class="topic-lead">Estes são os estudos do nosso grupo que já foram explicados
 aqui no blog.</p>
 <p class="home-count">{% if first == last %}{{ first }}{% else %}{{ first }}–{{ last }}{% endif %} de {{ paginator.total_posts }} {% if paginator.total_posts == 1 %}artigo{% else %}artigos{% endif %}</p>
@@ -43,7 +43,7 @@ aqui no blog.</p>
         <img src="{{ site.baseurl }}/{{ post.image }}" alt="" width="730" height="383"{% if forloop.index > 4 %} loading="lazy"{% endif %}>
       </a>
       {%- endif %}
-      <h2 class="serif-font"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
       <p class="post-meta study-meta">
         {% include /functions/author_link.html id=post.author %}<br>
         <time datetime="{{ post.date | date: "%Y-%m-%d" }}">{% include /functions/date_to_string_pt.html date=post.date %}</time>

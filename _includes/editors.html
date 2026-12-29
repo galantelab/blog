@@ -5,7 +5,7 @@
 {% endcomment %}
 {% if page.editors %}
 <section class="about-people" aria-labelledby="editores">
-  <h2 class="serif-font" id="editores">Editores</h2>
+  <h2 id="editores">Editores</h2>
   <ul class="editor-list">
     {%- for editor in page.editors %}
     {%- assign person = site.data.authors[editor.id] %}

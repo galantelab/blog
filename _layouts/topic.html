@@ -13,7 +13,7 @@ layout: default
 
 <section class="topic-page">
   {% include topic_glyph.html topic=topic %}
-  <h1 class="serif-font">{{ topic_name }}{% if paginator.page > 1 %}<span class="topic-page-number">, página {{ paginator.page }}</span>{% endif %}</h1>
+  <h1>{{ topic_name }}{% if paginator.page > 1 %}<span class="topic-page-number">, página {{ paginator.page }}</span>{% endif %}</h1>
   {% if topic.description %}
   <p class="topic-lead">{{ topic.description }}</p>
   {% endif %}
