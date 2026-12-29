@@ -1,3 +1,7 @@
+{%- comment -%}
+  Cartão de um artigo (variável post). Com simple=true, sem o resumo e a data:
+  capa, título, autor e tempo de leitura ("Leia também", em related.html).
+{%- endcomment -%}
 <!-- begin post -->
 <article class="card">
   {% if post.image %}
@@ -10,11 +14,15 @@
   {% endif %}
   <div class="card-block">
     <h3 class="card-title h4"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-    <p class="card-text text-muted">{% if post.description %}{{ post.description | escape }}{% else %}{{ post.excerpt | strip_html | truncatewords: 20 }}{% endif %}</p>
+    {% unless include.simple %}<p class="card-text text-muted">{% if post.description %}{{ post.description | escape }}{% else %}{{ post.excerpt | strip_html | truncatewords: 20 }}{% endif %}</p>{% endunless %}
     <p class="post-meta">
-      {% unless post.image %}{% include group_tag.html post=post %}{% endunless %}{% include /functions/author_link.html id=post.author %}<br>
+      {% unless post.image %}{% include group_tag.html post=post %}{% endunless %}{% include /functions/author_link.html id=post.author %}
+      {%- if include.simple %}
+      <span class="card-time"><span class="card-dot">·</span> {% include /functions/reading_time.html content=post.content %}</span>
+      {%- else %}<br>
       <time datetime="{{ post.date | date: "%Y-%m-%d" }}">{% include /functions/date_to_string_pt.html date=post.date %}</time>
       · {% include /functions/reading_time.html content=post.content %}
+      {%- endif %}
     </p>
   </div>
 </article>

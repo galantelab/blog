@@ -1,6 +1,7 @@
 {% comment %}
   "Leia também": os 3 artigos com mais categorias em comum. Se faltarem,
-  completa com os mais recentes. O anterior e o próximo já aparecem no fim da página.
+  completa com os mais recentes. O anterior e o próximo já aparecem logo acima.
+  Os cartões são os da página inicial (postbox.html), na versão simples.
 {% endcomment %}
 {% assign related = "" | split: "" %}
 {% assign levels = "6,5,4,3,2,1,0" | split: "," %}
@@ -22,22 +23,7 @@
   <div class="row">
     {% for post in related %}
     <div class="col-md-4">
-      <a class="related-post" href="{{ post.url | relative_url }}">
-        {% if post.image %}
-        <span class="cover-frame">
-          <img class="rounded" src="{{ site.baseurl }}/{{ post.image }}" alt="" width="730" height="383" loading="lazy">
-          {% include group_tag.html post=post %}
-        </span>
-        {% endif %}
-        <span>
-          {%- if post.image and post.paper %}
-          {%- comment %} Em celulares a miniatura é pequena: a etiqueta sai da capa e vem acima do título {% endcomment %}
-          <span class="related-kicker">{% include group_tag.html post=post %}</span>
-          {%- endif %}
-          <strong class="serif-font">{{ post.title }}</strong>
-          <span class="post-meta">{% unless post.image %}{% include group_tag.html post=post %}{% endunless %}{% include /functions/reading_time.html content=post.content %}</span>
-        </span>
-      </a>
+      {% include postbox.html simple=true %}
     </div>
     {% endfor %}
   </div>

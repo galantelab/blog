@@ -240,7 +240,6 @@ figcaption,
 .home-featured:hover strong,
 .home-start:hover strong,
 .card-title a:hover,
-.related-post:hover strong,
 .post-nav a:hover strong,
 .topic-tile:hover strong,
 .study h2 a:hover,
@@ -409,7 +408,6 @@ figcaption,
 /* Títulos nos cartões: a mesma cor dos outros títulos */
 .home-start strong,
 .home-featured strong,
-.related-post strong,
 .post-nav strong,
 .topic-tile strong {
   color: var(--heading);
@@ -571,41 +569,49 @@ summary:focus-visible {
   overflow-wrap: anywhere;
 }
 
+/* "Leia também": depois de uma linha, na largura da página, com três cartões
+   como os da página inicial, sem resumo nem data (_includes/postbox.html) */
 .related {
-  margin-top: 3rem;
+  margin-top: 56px;
+  padding-top: 40px;
+  border-top: 1px solid var(--border);
 }
 
 .related h2,
 .questions > h2 {
-  margin-bottom: 16px;
-}
-
-.related-post {
-  display: block;
   margin-bottom: 20px;
 }
 
-.related-post strong {
-  display: block;
-  margin: 10px 0 4px;
-  font-size: 1.05rem;
-  line-height: 1.35;
+.card-time {
+  white-space: nowrap;
 }
 
-.related-post .post-meta {
-  display: block;
+/* Tablets: três colunas estreitas, título menor */
+@media (min-width: 768px) and (max-width: 991px) {
+  .related .card-title {
+    font-size: 1.2rem;
+  }
+}
+
+/* Cartões estreitos: o tempo de leitura fica abaixo do autor, sem o ponto */
+@media (max-width: 374px), (min-width: 768px) and (max-width: 1199px) {
+  .card-time {
+    display: block;
+  }
+
+  .card-dot {
+    display: none;
+  }
 }
 
 @media (max-width: 767px) {
-  .related-post {
-    display: grid;
-    grid-template-columns: 110px minmax(0, 1fr);
-    gap: 14px;
-    align-items: start;
+  .related {
+    margin-top: 40px;
+    padding-top: 32px;
   }
 
-  .related-post strong {
-    margin-top: 0;
+  .related [class^="col-"] + [class^="col-"] {
+    margin-top: 40px;
   }
 }
 
@@ -1257,14 +1263,8 @@ html:not(.js) .theme-toggle,
 .post-nav {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-  margin-top: 48px;
-}
-
-.post-nav a {
-  padding: 18px 22px;
-  border-radius: var(--radius);
-  background: var(--tint);
+  gap: 40px;
+  margin-top: 40px;
 }
 
 .post-nav .post-meta,
@@ -1286,11 +1286,7 @@ html:not(.js) .theme-toggle,
 @media (max-width: 575px) {
   .post-nav {
     grid-template-columns: minmax(0, 1fr);
-    gap: 12px;
-  }
-
-  .post-nav a {
-    padding: 14px 18px;
+    gap: 20px;
   }
 
   .post-nav-next {
@@ -1739,28 +1735,6 @@ html:not(.js) .theme-toggle,
   box-shadow: 1px 1px 0 var(--accent);
   /* Não é botão: o clique passa para a capa, que leva ao artigo */
   pointer-events: none;
-}
-
-/* "Leia também": em celulares a miniatura é pequena demais para a aba;
-   a etiqueta sai da capa e aparece acima do título (_includes/related.html) */
-.related-kicker {
-  display: none;
-}
-
-@media (max-width: 767px) {
-  .related-post .cover-frame .group-tag {
-    display: none;
-  }
-
-  .related-kicker {
-    display: block;
-    margin-bottom: 4px;
-    line-height: 1;
-  }
-
-  .related-kicker .group-tag {
-    margin-right: 0;
-  }
 }
 
 /* Página Nossa pesquisa: cada artigo numa caixa, ao lado do estudo original

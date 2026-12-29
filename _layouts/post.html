@@ -123,8 +123,6 @@ post_class: post-template
       As figuras mantêm os créditos indicados nas legendas; as de outras fontes têm a licença indicada ali.
     </p>
 
-    {% include related.html %}
-
     <!-- Prev/Next -->
     {% if page.previous.url or page.next.url %}
     <nav class="post-nav" aria-label="Artigo anterior e próximo">
@@ -148,6 +146,9 @@ post_class: post-template
   <!-- End Post -->
 
 </div>
+<!-- "Leia também": fora da coluna do texto, na largura da página -->
+{% include related.html %}
+
 <!-- End Article
 ================================================== -->
 
