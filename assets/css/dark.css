@@ -19,6 +19,8 @@
   --focus: #83ccf7;
   --accent-text: #83ccf7;
   --marker: #f0d63c;       /* amarelo menos aceso, para não vibrar no azul */
+  --search-mark: #1f5f8b;
+  --end-mark: #6f86a3;
   color-scheme: dark;
 }
 
@@ -98,7 +100,11 @@
 
 [data-theme="dark"] .search-results mark {
   color: #fff;
-  background: #1f5f8b;
+}
+
+/* Sumário "Neste artigo": sublinhado discreto, claro sobre o fundo escuro */
+[data-theme="dark"] .post-toc a {
+  text-decoration-color: rgba(255, 255, 255, 0.3);
 }
 
 [data-theme="dark"] .post-table td:nth-child(3) {
@@ -143,10 +149,6 @@
 [data-theme="dark"] ::placeholder {
   color: var(--muted);
   opacity: 1;
-}
-
-[data-theme="dark"] .end-mark {
-  color: var(--outline);
 }
 
 /* "Voltar ao topo" */

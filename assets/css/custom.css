@@ -6,6 +6,7 @@
 :root {
   --background: #fff;
   --surface: #f3f6f9;      /* fundo neutro: rodapé, quadros, estudos, tabelas */
+  /* --tint e --highlight são iguais aqui, mas não no modo escuro: não juntar */
   --tint: #e6f5fe;         /* fundo azul claro: caixas de destaque */
   --highlight: #e6f5fe;    /* estudo do grupo e cabeçalho de tabela */
   --text: #333;
@@ -18,7 +19,10 @@
   --accent: #83ccf7;       /* azul do blog */
   --accent-text: #1c6ea4;  /* o mesmo azul, legível como texto */
   --ink: #10223a;          /* texto sobre o azul; igual nos dois modos */
+  --ink-hover: #1d3c63;    /* botões azul-tinta sob o mouse */
   --marker: #ffe51f;       /* amarelo dos links no texto */
+  --search-mark: #b9e2fb;  /* termo buscado nos resultados da busca */
+  --end-mark: #8a9bb0;     /* marca de fim do artigo */
 
   --line: 1px;             /* sublinhado dos links */
   --line-gap: 4px;         /* distância dele ao texto */
@@ -70,8 +74,8 @@ h3, .h3 {
 
 .btn-dark:hover,
 .btn-dark:not(:disabled):not(.disabled):active {
-  border-color: #1d3c63;
-  background: #1d3c63;
+  border-color: var(--ink-hover);
+  background: var(--ink-hover);
 }
 
 /* Foco: um só estilo em links, botões e campos */
@@ -667,7 +671,7 @@ summary:focus-visible {
 /* Marca de fim do artigo */
 .end-mark {
   margin: 2rem 0 0;
-  color: #8a9bb0;
+  color: var(--end-mark);
   text-align: center;
 }
 
@@ -860,7 +864,7 @@ summary:focus-visible {
 .search-results mark {
   padding: 0;
   color: inherit;
-  background: #b9e2fb;
+  background: var(--search-mark);
 }
 
 /* Authors */
@@ -1434,10 +1438,6 @@ html:not(.js) .theme-toggle,
   margin-top: 6px;
 }
 
-[data-theme="dark"] .post-toc a {
-  text-decoration-color: rgba(255, 255, 255, 0.3);
-}
-
 @media (max-width: 575px) {
   .post-toc summary {
     padding: 12px 16px;
@@ -1492,7 +1492,7 @@ html:not(.js) .theme-toggle,
 }
 
 .back-to-top:hover {
-  background: #1d3c63;
+  background: var(--ink-hover);
 }
 
 .back-to-top:focus-visible {
