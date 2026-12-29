@@ -209,6 +209,11 @@ figcaption,
   scroll-margin-top: 110px;
 }
 
+/* Endereços longos quebram de linha, em vez de passar da borda do celular */
+.article-post {
+  overflow-wrap: break-word;
+}
+
 /* Listas dos artigos: um respiro entre itens de várias linhas */
 .article-post li + li {
   margin-top: 0.4em;
