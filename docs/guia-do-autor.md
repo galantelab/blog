@@ -141,7 +141,8 @@ Na conversão:
 - **As linhas para os editores** viram o cabeçalho da página e somem do
   texto: "Autor" liga o artigo ao seu perfil; os temas aparecem no topo e
   escolhem os "Artigos relacionados"; a descrição vai para os cartões e as
-  prévias de links; o endereço vira `.../blog/gene-xxx-dos-ets/`.
+  prévias de links; o endereço vira
+  `blog.galanteslab.com.br/gene-xxx-dos-ets/`.
 - **O DOI do estudo do grupo** acrescenta o quadro "Este artigo explica um
   estudo do nosso grupo". Por isso a conversão pode sugerir encurtar "Nosso
   grupo, em parceria com a NASA, sequenciou...", que repete o que o quadro
@@ -187,8 +188,8 @@ o leitor vai aprender. Ela aparece nos cartões do blog, nas prévias de links
 **Endereço curto:** o nome do artigo no endereço da página. São de 2 a 5
 palavras, em minúsculas, sem acentos e separadas por hífens. Exemplo:
 `genoma-de-uma-ave-canora`, que vira
-`.../blog/genoma-de-uma-ave-canora/`. **Ele não muda depois de publicado**,
-porque links compartilhados e citações apontam para ele.
+`blog.galanteslab.com.br/genoma-de-uma-ave-canora/`. **Ele não muda depois
+de publicado**, porque links compartilhados e citações apontam para ele.
 
 ## 4. Temas
 
@@ -502,6 +503,9 @@ ajuste a capa para 730 × 383.
   `_bibliography/references.bib`, sempre com `tags: [ "nossa-pesquisa" ]`,
   que põe o artigo na página Nossa pesquisa. Crédito da capa: `image_own: true`,
   `image_ai: [ ... ]` ou `image_source` com `image_license`.
+- **Estudo do grupo no .bib:** além da revista abreviada (`journal`), a
+  entrada leva `journal_full`, o nome completo da revista (o `container-title`
+  do Crossref), que aparece na página Nossa pesquisa.
 - **Imagens:** a capa como `cover.jpg` (730 × 383) e as figuras como
   `fig-1.png`, `fig-2.png`… na ordem do texto, todas em
   `assets/images/posts/<endereço>/`.
@@ -524,5 +528,5 @@ docker run --rm -v "$PWD":/app -w /app ruby:2.7.2 ruby .github/scripts/check_pos
 
 A primeira confere o artigo novo (capa, créditos, licenças, descrição,
 citações, vocabulário); a segunda roda também no GitHub antes de cada
-publicação e confere temas, a chave `paper`, a capa e as figuras de todos os
-posts.
+publicação e confere temas, a capa e as figuras de todos os posts, e se cada
+`paper` tem a tag `nossa-pesquisa` e o `journal_full` no .bib.
