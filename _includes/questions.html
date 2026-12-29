@@ -2,7 +2,7 @@
 <section class="questions" id="perguntas">
   {% assign questions = site.data.questions[page.slug] %}
   {% if questions %}
-  <h2 class="h4">Perguntas dos leitores</h2>
+  <h2>Perguntas dos leitores</h2>
   {% for item in questions %}
   {% assign expert = site.data.authors[item.author] %}
   <div class="question">

@@ -463,7 +463,7 @@ novas histórias, aprendizados e uma nova versão de si mesmo.</mark>
     <tr>
       <td>Planejamento mental, estrutural e financeiro 📑</td>
       <td><ins>≥ 24 meses de antecedência</ins>. Guardar dinheiro</td>
-      <td>Preparo e segurança para o intercâmbion</td>
+      <td>Preparo e segurança para o intercâmbio</td>
       <td>Ansiedade e risco de decepção*</td>
     </tr>
     <tr>

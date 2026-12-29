@@ -84,7 +84,7 @@ pagination:
   {% if paginator.page == 1 %}
   <h2 class="serif-font">Artigos mais recentes</h2>
   {% else %}
-  <h1 class="h2 serif-font">Artigos, página {{ paginator.page }}</h1>
+  <h1 class="serif-font">Artigos, página {{ paginator.page }}</h1>
   {% endif %}
   <p class="home-count">{% if first == last %}{{ first }}{% else %}{{ first }}–{{ last }}{% endif %} de {{ paginator.total_posts }} artigos</p>
   <div class="row">

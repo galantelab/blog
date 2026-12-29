@@ -5,6 +5,9 @@
 
 $green:   #08a057 !default;
 $blue:    #3d61fd !default;
+// Azul-tinta do blog (--ink, em custom.css): botões e texto escuro do Bootstrap
+$dark:    #10223a !default;
+$text-muted: #5c6670 !default;
 
 @import 'bootstrap/bootstrap';
 
@@ -75,24 +78,91 @@ $blue:    #3d61fd !default;
     unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+/* Itálicos desenhados (nomes de genes, espécies e revistas); sem estes arquivos o
+   navegador só inclina a letra normal. Baixados apenas quando a página usa itálico. */
+@font-face {
+    font-family: "PT Sans";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/pt-sans-400-italic-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: "PT Sans";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/pt-sans-400-italic-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "PT Sans";
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/pt-sans-700-italic-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: "PT Sans";
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/pt-sans-700-italic-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "PT Serif";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/pt-serif-400-italic-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: "PT Serif";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url("../fonts/pt-serif-400-italic-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "PT Serif";
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/pt-serif-700-italic-latin-ext.woff2") format("woff2");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+    font-family: "PT Serif";
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/pt-serif-700-italic-latin.woff2") format("woff2");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* add additional CSS rules below */
 html {
     scroll-behavior: smooth;
   }
   
 body {
-    background:#fff;
+    background: var(--background);
     font-size:17px;
     transition: all 200ms linear;
     font-family: "PT Sans",sans-serif;
     line-height:1.7;
-    color: #333;
+    color: var(--text);
     overflow-x:hidden;
     padding-top:116px;
     
 }
 .serif-font {
-    font-family:PT Serif;
+    font-family: "PT Serif", serif;
 }
 @media (max-width: 1366px) {
     .container-xl, .container-lg, .container-md, .container-sm, .container {
@@ -103,10 +173,11 @@ body {
 }
 main {min-height:500px;}
 .h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6, .navbar-light .navbar-brand, .text-dark, .dropdown-item {
-    color: #000;
+    color: var(--heading);
 }
 h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
-    font-weight:600;
+    font-family: "PT Serif", serif;
+    font-weight: 700;
 }
 h4, .h4, h5, .h5 {
     line-height:1.4;
@@ -175,7 +246,7 @@ small, .small {
 	-webkit-transition : all 0.3s ease-out;
 	transition : all 0.3s ease-out;
     position:fixed;
-    background:#fff;
+    background: var(--background);
 }
 .social-icon {
     display: inline-block !important;
@@ -347,31 +418,32 @@ span.post-name a,span.post-read-more a:hover {
 .article-post {
     font-size: 1.18em;
     line-height: 1.64;
-	color:rgba(0,0,0,.8);
+	color: var(--text);
     code {
         font-size:15px;
     }
     a {
         color:inherit; 
         text-decoration:underline;
-        text-decoration-color:rgba(255, 229, 31,1);
+        text-decoration-color: var(--marker);
         text-decoration-thickness:4px;
         text-decoration-skip-ink:none;
         text-underline-offset:3px;
     }
     a:hover {
-        background:rgba(255, 229, 31,1);
+        color: var(--ink);
+        background: var(--marker);
     }
     img, iframe {
-        border-radius: 0.25rem !important;
+        border-radius: var(--radius) !important;
     }
 }
 
 blockquote {
-	border-left:4px solid #222;
+	border-left:4px solid var(--accent);
 	padding:0 0 0 20px;
 	font-style:italic;
-	color:rgba(0,0,0,.5);
+	color: var(--muted);
     margin-left:30px;
     font-size: .9em;
 }
@@ -572,8 +644,6 @@ background-color: #fff;
 .sidebar-right .sidebar {max-width:inherit;}
 
 .article-post .h1, .article-post .h2, .article-post .h3, .article-post .h4, .article-post .h5, .article-post .h6, .article-post h1, .article-post h2, .article-post h3, .article-post h4, .article-post h5, .article-post h6 {
-    font-weight: 600;
-    font-family: PT Sans;
     margin-top: 3rem;
 }
 

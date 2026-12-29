@@ -1,9 +1,100 @@
 /*
-Don't want to use sass and simply modify the stylesheet in the old css fashion?
-Just customize your theme here.
-================================================== */
+ * Cores, cantos e tamanhos de título do blog, num lugar só. As regras deste
+ * arquivo usam sempre estes nomes; o modo escuro (dark.css) dá a eles outros
+ * valores. Para mudar uma cor do blog, mude aqui e lá.
+ */
+:root {
+  --background: #fff;
+  --surface: #f3f6f9;      /* fundo neutro: rodapé, quadros, estudos, tabelas */
+  --tint: #e6f5fe;         /* fundo azul claro: caixas de destaque */
+  --highlight: #e6f5fe;    /* estudo do grupo e cabeçalho de tabela */
+  --text: #333;
+  --heading: #10223a;
+  --muted: #5c6670;        /* datas, legendas, texto de apoio */
+  --border: #d5dee7;       /* linhas e contorno das caixas */
+  --outline: #10223a;      /* contorno das pílulas (temas, páginas, redes) */
+  --field: #8a949e;        /* contorno dos campos de formulário */
+  --focus: #10223a;        /* foco do teclado e cartão sob o mouse */
+  --accent: #83ccf7;       /* azul do blog */
+  --accent-text: #1c6ea4;  /* o mesmo azul, legível como texto */
+  --ink: #10223a;          /* texto sobre o azul; igual nos dois modos */
+  --marker: #ffe51f;       /* amarelo dos links no texto */
 
-body {}
+  --line: 1px;             /* sublinhado dos links */
+  --line-gap: 4px;         /* distância dele ao texto */
+
+  --radius: 8px;           /* caixas, capas e figuras */
+  --radius-small: 4px;     /* botões e campos */
+
+  /* Títulos: PT Serif. Menu, botões, legendas e texto de apoio: PT Sans. */
+  --display: 2.6rem;       /* frase de abertura: página inicial e Quem somos */
+  --h1: 2.25rem;
+  --h2: 1.75rem;
+  --h3: 1.4rem;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --display: 1.8rem;
+    --h1: 1.8rem;
+    --h2: 1.5rem;
+    --h3: 1.25rem;
+  }
+}
+
+/* Evita uma palavra sozinha na última linha */
+h1, h2, h3, h4 {
+  text-wrap: pretty;
+}
+
+h1, .h1 {
+  font-size: var(--h1);
+}
+
+h2, .h2 {
+  font-size: var(--h2);
+}
+
+h3, .h3 {
+  font-size: var(--h3);
+}
+
+.rounded {
+  border-radius: var(--radius) !important;
+}
+
+/* Botões: sempre em PT Sans, também dentro do texto dos artigos */
+.btn {
+  font-family: "PT Sans", sans-serif;
+}
+
+.btn-dark:hover,
+.btn-dark:not(:disabled):not(.disabled):active {
+  border-color: #1d3c63;
+  background: #1d3c63;
+}
+
+/* Foco: um só estilo em links, botões e campos */
+.btn:focus,
+.btn-dark:not(:disabled):not(.disabled):active:focus,
+.btn-outline-dark:not(:disabled):not(.disabled):active:focus {
+  box-shadow: none;
+}
+
+.form-control:focus {
+  border-color: var(--focus);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+input[type="checkbox"] {
+  accent-color: var(--accent-text);
+}
+
+/* Realce do autor: sem recuo no começo da linha e na cor do texto */
+mark {
+  padding: 0.17em 0; /* fecha o espaço entre as linhas realçadas */
+  color: inherit;
+}
 
 /* Referências (jekyll-scholar): parte final do artigo, separada do texto.
    Formato ABNT: alinhadas à esquerda, sem recuo, separadas por um espaço. */
@@ -14,7 +105,7 @@ ol.bibliography {
   font-family: "PT Sans", sans-serif;
   font-size: 0.85em;
   line-height: 1.55;
-  color: rgba(0, 0, 0, 0.72);
+  color: var(--muted);
 }
 
 ol.bibliography li {
@@ -28,32 +119,25 @@ ol.bibliography li + li {
 /* Título "Referências", gerado (#referencias) ou escrito no artigo: menor, como a lista */
 .article-post h2#referencias,
 .article-post h2:has(+ ol.bibliography) {
+  font-family: "PT Sans", sans-serif;
   font-size: 1.15rem;
   font-weight: 700;
-  color: rgba(0, 0, 0, 0.72);
+  color: var(--muted);
 }
 
-/* Listas com muitos links (Referências): o mesmo
-   sublinhado amarelo do texto, mais fino e interrompido nas letras com
-   perna (g, p, q). No texto corrido ele fica grosso (4px): é o que mostra
-   que é link, porque o amarelo tem pouco contraste com o branco. */
-.article-post ol.bibliography a {
-  text-decoration-thickness: 2px;
-  text-decoration-color: rgba(255, 229, 31, 0.85);
-  text-decoration-skip-ink: auto;
-  text-underline-offset: 2px;
-}
-
-figcaption {
-  text-align: justify;
-  font-style: italic;
-  font-size: 14px;
-  color: inherit;
-  opacity: 0.75;
-  margin-top: 5px;
-  max-width: 80%;
-  margin-left: auto;
-  margin-right: auto;
+/* Legendas: um só estilo em figuras, tabelas, capas e gravuras. Sem itálico, para
+   os nomes de genes e de obras, que são em itálico, se destacarem. */
+figcaption,
+.post-table caption,
+.cover-credit {
+  max-width: 40rem;
+  margin: 8px auto 0;
+  padding: 0;
+  font-family: "PT Sans", sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  text-align: left;
+  color: var(--muted);
 }
 
 .post-table {
@@ -63,39 +147,35 @@ figcaption {
 }
 
 .post-table table {
+  font-family: "PT Sans", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
   overflow-x: auto;
   border-collapse: separate;
   border-spacing: 0;
   width: 100%;
-  background-color: #f8f9fa;
-  border-radius: 8px;
+  background-color: var(--surface);
+  border-radius: var(--radius);
   overflow: hidden;
   margin: 20px 0;
 }
 
 .post-table caption {
   caption-side: top;
-  text-align: justify;
-  font-style: italic;
-  font-size: 14px;
-  color: #555;
-  margin-top: 5px;
-  max-width: 80%;
-  margin-left: auto;
-  margin-right: auto;
+  margin-bottom: 12px;
 }
 
 .post-table th,
 .post-table td {
   padding: 12px 16px;
-  border-bottom: 1px solid #dee2e6;
+  border-bottom: 1px solid var(--border);
   text-align: left;
 }
 
 .post-table th {
-  color: #000000;
+  color: var(--heading);
   font-weight: bold;
-  background-color: #e9ecef;
+  background-color: var(--highlight);
 }
 
 /* Post cards */
@@ -104,7 +184,7 @@ figcaption {
   margin: 0;
   font-size: 0.9rem;
   line-height: 1.5;
-  color: #5c6670;
+  color: var(--muted);
 }
 
 .card img {
@@ -117,6 +197,101 @@ figcaption {
   scroll-margin-top: 110px;
 }
 
+/* Listas dos artigos: um respiro entre itens de várias linhas */
+.article-post li + li {
+  margin-top: 0.4em;
+}
+
+.article-post .post-table table,
+.article-post .citation-box {
+  font-family: "PT Sans", sans-serif;
+}
+
+.article-post code {
+  color: var(--heading);
+}
+
+/*
+ * Links sob o mouse: uma regra só no blog inteiro.
+ * 1. Sem sublinhado (títulos, nomes, menu, rodapé): ganha um traço fino.
+ * 2. Com sublinhado (autores, "Todos os temas", DOI, referências, legendas):
+ *    perde o traço.
+ * 3. Com o amarelo: só no texto corrido; fica com o fundo amarelo (theme.scss).
+ * 4. Botões e pílulas: mudam de fundo.
+ * Um link novo entra em uma destas listas.
+ */
+.home-featured:hover strong,
+.home-start:hover strong,
+.card-title a:hover,
+.related-post:hover strong,
+.post-nav a:hover strong,
+.topic-tile:hover strong,
+.study h2 a:hover,
+.author-list a:hover strong,
+.editor-list a:hover strong,
+.footer-links a:hover,
+.navbar .nav-link:hover {
+  text-decoration: underline;
+  text-decoration-thickness: var(--line);
+  text-underline-offset: var(--line-gap);
+}
+
+.home-link,
+.home-topics .home-topics-all,
+.author-link,
+.author-profiles span,
+.author-box-text p a,
+.post-toc a,
+.topic-all a,
+.study-ref a,
+.study-link a,
+.group-paper-ref a,
+.group-paper-link a,
+.article-post ol.bibliography a,
+.article-post figcaption a,
+.article-post .post-table caption a,
+.about-facts a,
+.footer-license a,
+.cover-credit a,
+.republish-box a,
+.question-form a {
+  text-decoration: underline;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: var(--line);
+  text-underline-offset: var(--line-gap);
+}
+
+.home-link:hover,
+.home-topics .home-topics-all:hover,
+.author-link:hover,
+.author-profiles a:hover span,
+.author-box-text p a:hover,
+.post-toc a:hover,
+.topic-all a:hover,
+.study-ref a:hover,
+.study-link a:hover,
+.group-paper-ref a:hover,
+.group-paper-link a:hover,
+.article-post ol.bibliography a:hover,
+.article-post figcaption a:hover,
+.article-post .post-table caption a:hover,
+.about-facts a:hover,
+.footer-license a:hover,
+.cover-credit a:hover,
+.republish-box a:hover,
+.question-form a:hover {
+  text-decoration: none;
+}
+
+/* Dentro do texto, mas não são texto corrido: sem o amarelo */
+.article-post ol.bibliography a:hover,
+.article-post figcaption a:hover,
+.article-post .post-table caption a:hover,
+.about-facts a:hover {
+  color: inherit;
+  background: none;
+}
+
 /* Home page */
 
 .home-hero {
@@ -125,11 +300,13 @@ figcaption {
   gap: 48px;
   align-items: center;
   padding: 48px;
-  color: #10223a;
+  color: var(--heading);
+  background: var(--accent);
 }
 
 .home-hero h1 {
-  font-size: 2.6rem;
+  margin-bottom: 16px;
+  font-size: var(--display);
   line-height: 1.15;
   color: inherit;
 }
@@ -152,20 +329,17 @@ figcaption {
   font-size: 1.1rem;
 }
 
-.home-link,
-.home-link:hover {
+.home-link {
   padding: 8px 0;
   font-size: 1.1rem;
   font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 4px;
 }
 
 .home-featured {
   display: block;
   overflow: hidden;
-  border-radius: 8px;
-  background: #fff;
+  border-radius: var(--radius);
+  background: var(--background);
 }
 
 .home-featured img {
@@ -190,14 +364,6 @@ figcaption {
   line-height: 1.3;
 }
 
-.home-featured:hover strong,
-.home-start:hover strong,
-.card-title a:hover {
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
-}
-
 .home-section {
   margin-top: 56px;
 }
@@ -205,7 +371,6 @@ figcaption {
 .home-section > h1,
 .home-section > h2 {
   margin-bottom: 20px;
-  font-size: 1.7rem;
 }
 
 .home-start {
@@ -214,14 +379,23 @@ figcaption {
   justify-content: space-between;
   height: 100%;
   padding: 22px;
-  border-radius: 8px;
-  background: #e6f5fe;
+  border-radius: var(--radius);
+  background: var(--tint);
 }
 
 .home-start strong {
   margin-bottom: 12px;
   font-size: 1.25rem;
   line-height: 1.35;
+}
+
+/* Títulos nos cartões: a mesma cor dos outros títulos */
+.home-start strong,
+.home-featured strong,
+.related-post strong,
+.post-nav strong,
+.topic-tile strong {
+  color: var(--heading);
 }
 
 .home-topics {
@@ -236,17 +410,18 @@ figcaption {
 .home-topics a {
   display: block;
   padding: 8px 18px;
-  border: 1px solid #10223a;
+  border: 1px solid var(--outline);
   border-radius: 999px;
 }
 
 .home-topics a:hover {
-  background: #83ccf7;
+  color: var(--ink);
+  background: var(--accent);
 }
 
 .home-topics span {
   margin-left: 4px;
-  color: #5c6670;
+  color: var(--muted);
 }
 
 .home-topics a:hover span {
@@ -258,13 +433,11 @@ figcaption {
   padding-left: 0;
   border-color: transparent;
   font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 4px;
 }
 
 .home-topics .home-topics-all:hover {
+  color: inherit; /* sem o fundo azul das pílulas, o texto não muda de cor */
   background: none;
-  text-decoration-thickness: 2px;
 }
 
 /* Temas acima do título do artigo: mesmo estilo, em tamanho menor */
@@ -278,9 +451,16 @@ figcaption {
   font-size: 0.9rem;
 }
 
+/* O contorno de foco é para quem usa o teclado: sem isto, o do Bootstrap ficava
+   em volta do botão depois de um clique */
+button:focus:not(:focus-visible) {
+  outline: 0;
+}
+
 a:focus-visible,
-.btn:focus-visible {
-  outline: 3px solid #10223a;
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
 
@@ -305,10 +485,6 @@ a:focus-visible,
     padding: 24px 20px 20px;
   }
 
-  .home-hero h1 {
-    font-size: 1.8rem;
-  }
-
   .home-featured strong {
     font-size: 1.2rem;
   }
@@ -321,7 +497,6 @@ a:focus-visible,
     height: auto;
     margin-bottom: 12px;
   }
-}
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -341,8 +516,8 @@ a:focus-visible,
 .share-box {
   margin-top: 16px;
   padding: 16px;
-  border-radius: 8px;
-  background: #e6f5fe;
+  border-radius: var(--radius);
+  background: var(--tint);
 }
 
 .share-links {
@@ -360,17 +535,17 @@ a:focus-visible,
   align-items: center;
   gap: 8px;
   padding: 6px 14px;
-  border: 1px solid #10223a;
+  border: 1px solid var(--outline);
   border-radius: 999px;
-  color: #10223a;
+  color: var(--heading);
   font-size: 0.95rem;
-  background: #fff;
+  background: var(--background);
 }
 
 .share-links a:hover,
 .share-links button:hover {
-  color: #fff;
-  background: #10223a;
+  color: var(--ink);
+  background: var(--accent);
 }
 
 #share-status:not(:empty) {
@@ -383,7 +558,8 @@ a:focus-visible,
   margin-top: 3rem;
 }
 
-.related h2 {
+.related h2,
+.questions > h2 {
   margin-bottom: 16px;
 }
 
@@ -401,11 +577,6 @@ a:focus-visible,
 
 .related-post .post-meta {
   display: block;
-}
-
-.related-post:hover strong {
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 @media (max-width: 767px) {
@@ -426,14 +597,14 @@ a:focus-visible,
 .use-box {
   margin-top: 2.5rem;
   padding: 20px 24px 24px;
-  border: 1px solid #cfdde8;
-  border-radius: 8px;
-  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--background);
 }
 
 .use-box-title {
   margin: 0;
-  font-size: 1.3rem;
+  font-size: var(--h3);
 }
 
 .use-box > .post-meta {
@@ -524,9 +695,10 @@ a:focus-visible,
 
 .citation-box {
   margin-top: 16px;
+  font-size: 17px;
   padding: 20px;
-  border-radius: 8px;
-  background: #e6f5fe;
+  border-radius: var(--radius);
+  background: var(--tint);
 }
 
 .citation-box p {
@@ -549,10 +721,6 @@ a:focus-visible,
 
 .republish-box ul {
   margin-bottom: 1rem;
-}
-
-.republish-box a {
-  text-decoration: underline;
 }
 
 .republish-warning {
@@ -587,8 +755,8 @@ a:focus-visible,
 .question {
   margin-bottom: 24px;
   padding: 20px;
-  border-radius: 8px;
-  background: #e6f5fe;
+  border-radius: var(--radius);
+  background: var(--tint);
 }
 
 .question-text {
@@ -626,8 +794,8 @@ a:focus-visible,
 
 .question-form .form-control,
 .contact-form .form-control {
-  border-color: #8a949e;
-  border-radius: 4px;
+  border-color: var(--field);
+  border-radius: var(--radius-small);
 }
 
 .question-form .question-consent {
@@ -643,10 +811,6 @@ a:focus-visible,
   width: 18px;
   height: 18px;
   margin-top: 4px;
-}
-
-.question-form a {
-  text-decoration: underline;
 }
 
 .question-trap {
@@ -667,8 +831,8 @@ a:focus-visible,
   min-width: 0;
   height: auto;
   padding: 10px 16px;
-  border-color: #8a949e;
-  border-radius: 4px;
+  border-color: var(--field);
+  border-radius: var(--radius-small);
 }
 
 .search-form .btn {
@@ -685,7 +849,7 @@ a:focus-visible,
 
 .search-results li {
   padding: 20px 0;
-  border-bottom: 1px solid #d5dbe0;
+  border-bottom: 1px solid var(--border);
 }
 
 .search-results p {
@@ -701,18 +865,13 @@ a:focus-visible,
 
 /* Authors */
 
-.author-link {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 .author-header {
   display: grid;
   grid-template-columns: 160px minmax(0, 1fr);
   gap: 36px;
   align-items: center;
   padding: 36px 40px;
-  background: #e6f5fe;
+  background: var(--tint);
 }
 
 .author-header img,
@@ -757,15 +916,6 @@ a:focus-visible,
   flex: none;
 }
 
-.author-profiles span {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
-.author-profiles a:hover span {
-  text-decoration-thickness: 2px;
-}
-
 .author-list {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
@@ -786,11 +936,6 @@ a:focus-visible,
   display: block;
 }
 
-.author-list a:hover strong {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 @media (max-width: 767px) {
   .author-header {
     grid-template-columns: minmax(0, 1fr);
@@ -806,6 +951,8 @@ a:focus-visible,
 
 /* Menu */
 
+/* Todos os itens em negrito, sem marcar a página atual: os artigos, que são a
+   maior parte do blog, não têm item no menu e ficariam sem marca */
 .navbar .nav-link {
   white-space: nowrap;
 }
@@ -814,14 +961,14 @@ a:focus-visible,
   align-items: center;
   width: 190px;
   margin-left: 12px;
-  border: 1px solid #8a949e;
+  border: 1px solid var(--field);
   border-radius: 999px;
-  background: #fff;
+  background: var(--background);
 }
 
 .header-search:focus-within {
-  border-color: #10223a;
-  box-shadow: 0 0 0 2px #83ccf7;
+  border-color: var(--focus);
+  box-shadow: 0 0 0 2px var(--accent);
 }
 
 .header-search input {
@@ -839,7 +986,7 @@ a:focus-visible,
   padding: 10px 14px 10px 10px;
   border: 0;
   border-radius: 999px;
-  color: #10223a;
+  color: var(--heading);
   background: none;
 }
 
@@ -902,8 +1049,8 @@ a:focus-visible,
   min-width: 0;
   height: auto;
   padding: 10px 16px;
-  border-color: #8a949e;
-  border-radius: 4px;
+  border-color: var(--field);
+  border-radius: var(--radius-small);
   font-size: 1rem;
 }
 
@@ -1012,20 +1159,6 @@ html:not(.js) .theme-toggle,
 
   .mainheading h1.posttitle {
     margin-bottom: 1.5rem;
-    font-size: 2rem;
-  }
-
-  /* Os subtítulos acompanham o título, para não ficarem maiores que ele */
-  .article-post h2 {
-    font-size: 1.6rem;
-  }
-
-  .article-post h3 {
-    font-size: 1.4rem;
-  }
-
-  .article-post h4 {
-    font-size: 1.2rem;
   }
 
   .article-post ul,
@@ -1037,16 +1170,9 @@ html:not(.js) .theme-toggle,
     margin-left: 0;
   }
 
-  figcaption {
-    max-width: 100%;
-    text-align: left;
-  }
-
   /* A tabela rola para o lado; a legenda cabe inteira na tela */
   .post-table caption {
     max-width: calc(100vw - 40px);
-    margin-left: 0;
-    text-align: left;
   }
 }
 
@@ -1120,8 +1246,8 @@ html:not(.js) .theme-toggle,
 
 .post-nav a {
   padding: 18px 22px;
-  border-radius: 8px;
-  background: #e6f5fe;
+  border-radius: var(--radius);
+  background: var(--tint);
 }
 
 .post-nav .post-meta,
@@ -1132,10 +1258,6 @@ html:not(.js) .theme-toggle,
 .post-nav strong {
   margin-top: 4px;
   line-height: 1.4;
-}
-
-.post-nav a:hover strong {
-  text-decoration: underline;
 }
 
 /* O próximo fica sempre à direita, mesmo sem um anterior */
@@ -1182,8 +1304,8 @@ html:not(.js) .theme-toggle,
   gap: 4px 24px;
   margin-top: 48px;
   padding: 24px;
-  border-radius: 8px;
-  background: #e6f5fe;
+  border-radius: var(--radius);
+  background: var(--tint);
 }
 
 .author-box img {
@@ -1216,8 +1338,6 @@ html:not(.js) .theme-toggle,
 
 .author-box-text p a {
   font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 3px;
   white-space: nowrap;
 }
 
@@ -1250,8 +1370,8 @@ html:not(.js) .theme-toggle,
 
 .post-toc {
   margin: -0.5rem 0 2rem;
-  border-radius: 8px;
-  background: #e6f5fe;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
 }
 
 .post-toc summary {
@@ -1299,13 +1419,7 @@ html:not(.js) .theme-toggle,
 }
 
 .post-toc a {
-  text-decoration: underline;
   text-decoration-color: rgba(0, 0, 0, 0.25);
-  text-underline-offset: 3px;
-}
-
-.post-toc a:hover {
-  text-decoration-color: currentColor;
 }
 
 .post-toc ul {
@@ -1336,16 +1450,12 @@ html:not(.js) .theme-toggle,
 
 /* Crédito da capa do artigo (image_source no cabeçalho) */
 .cover-credit {
-  text-align: left;
-  font-style: italic;
-  font-size: 13px;
-  opacity: 0.75;
-  margin: 6px 0 1.5rem;
+  max-width: none;
+  margin-bottom: 1.5rem;
 }
 
 .cover-credit a {
   color: inherit;
-  text-decoration: underline;
 }
 
 /* Com crédito, o espaço abaixo da capa fica depois do crédito */
@@ -1366,7 +1476,7 @@ html:not(.js) .theme-toggle,
   font-size: 15px;
   line-height: 1.2;
   color: #fff;
-  background: #343a40;
+  background: var(--ink);
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
   cursor: pointer;
   opacity: 0;
@@ -1382,12 +1492,12 @@ html:not(.js) .theme-toggle,
 }
 
 .back-to-top:hover {
-  background: #23272b;
+  background: #1d3c63;
 }
 
 .back-to-top:focus-visible {
-  outline: 3px solid rgba(255, 229, 31, 0.9);
-  outline-offset: 2px;
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1401,7 +1511,7 @@ html:not(.js) .theme-toggle,
   max-width: 46rem;
   margin-bottom: 1.5rem;
   font-size: 1.1rem;
-  color: #3d4852;
+  color: var(--text);
 }
 
 .topic-index {
@@ -1419,16 +1529,16 @@ html:not(.js) .theme-toggle,
   height: 100%;
   padding: 18px 20px;
   color: inherit;
-  border: 1px solid #c9d3dd;
-  border-radius: 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
 }
 
 .topic-tile:hover,
 .topic-tile:focus {
   color: inherit;
   text-decoration: none;
-  border-color: #10223a;
-  box-shadow: inset 0 0 0 1px #10223a;
+  border-color: var(--focus);
+  box-shadow: inset 0 0 0 1px var(--focus);
 }
 
 .topic-tile strong {
@@ -1436,23 +1546,17 @@ html:not(.js) .theme-toggle,
   line-height: 1.3;
 }
 
-.topic-tile:hover strong {
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
-}
-
 .topic-tile-count {
   margin: 2px 0 8px;
   font-size: 0.9rem;
   font-weight: 600;
-  color: #1c6ea4;
+  color: var(--accent-text);
 }
 
 .topic-tile-description {
   font-size: 0.95rem;
   line-height: 1.5;
-  color: #5c6670;
+  color: var(--muted);
 }
 
 /* Glifo do tema (_includes/topic_glyph.html): traço na cor de color e um
@@ -1463,13 +1567,13 @@ html:not(.js) .theme-toggle,
   height: 60px;
   margin-bottom: 14px;
   overflow: visible;
-  color: #10223a;
+  color: var(--heading);
   fill: none;
   stroke: currentColor;
   stroke-width: 2.4;
   stroke-linecap: round;
   stroke-linejoin: round;
-  --glyph-accent: #83ccf7;
+  --glyph-accent: var(--accent);
 }
 
 .topic-page .topic-glyph {
@@ -1486,11 +1590,6 @@ html:not(.js) .theme-toggle,
   font-weight: 600;
 }
 
-.topic-all a {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
 .topic-page-number {
   font-weight: 400;
 }
@@ -1500,7 +1599,7 @@ html:not(.js) .theme-toggle,
   margin: 0 0 12px;
   padding: 10px 14px;
   border: 2px solid #c0392b;
-  border-radius: 6px;
+  border-radius: var(--radius);
   font-family: "PT Sans", sans-serif;
   font-size: 15px;
   color: #7b1e14;
@@ -1511,10 +1610,10 @@ html:not(.js) .theme-toggle,
 .group-paper {
   margin: 4px 0 24px;
   padding: 16px 20px;
-  border-left: 4px solid #83ccf7;
-  border-radius: 6px;
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
   font-family: "PT Sans", sans-serif;
-  background: #eaf5fd;
+  background: var(--highlight);
 }
 
 .group-paper p {
@@ -1523,14 +1622,14 @@ html:not(.js) .theme-toggle,
 
 .group-paper .group-paper-label {
   font-weight: 700;
-  color: #10223a;
+  color: var(--heading);
 }
 
 .group-paper .group-paper-ref {
   margin-top: 6px;
   font-size: 0.9rem;
   line-height: 1.5;
-  color: rgba(0, 0, 0, 0.72);
+  color: var(--muted);
 }
 
 .group-paper .group-paper-link {
@@ -1539,19 +1638,15 @@ html:not(.js) .theme-toggle,
 
 .group-paper-link a {
   font-weight: 700;
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-decoration-color: rgba(255, 229, 31, 0.85);
-  text-underline-offset: 3px;
 }
 
 /* Quadro: texto à parte dentro do artigo (_includes/box_start.html) */
 .article-box {
   margin: 32px 0;
   padding: 20px 24px;
-  border-left: 4px solid #83ccf7;
-  border-radius: 6px;
-  background: #f3f6f9;
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
 }
 
 .article-box > :last-child {
@@ -1563,16 +1658,16 @@ html:not(.js) .theme-toggle,
   font-family: "PT Sans", sans-serif;
   font-size: 0.85rem;
   font-weight: 700;
-  color: #1c6ea4;
+  color: var(--accent-text);
 }
 
 .article-box .article-box-title {
   margin-bottom: 14px;
-  font-family: "PT Sans", sans-serif;
-  font-size: 1.4rem;
+  font-family: "PT Serif", serif;
+  font-size: var(--h3);
   font-weight: 700;
   line-height: 1.3;
-  color: #10223a;
+  color: var(--heading);
 }
 
 /* No celular, o quadro ocupa a largura da tela: o texto fica tão largo quanto o do artigo */
@@ -1582,10 +1677,6 @@ html:not(.js) .theme-toggle,
     margin-left: -20px;
     padding: 18px 20px 18px 16px;
     border-radius: 0;
-  }
-
-  .article-box .article-box-title {
-    font-size: 1.25rem;
   }
 }
 
@@ -1601,11 +1692,11 @@ html:not(.js) .theme-toggle,
   white-space: nowrap;
   /* Cores do quadro "Este artigo explica um estudo do nosso grupo" (não as
      dos botões, para não parecer clicável); modo escuro em dark.css */
-  color: #10223a;
-  background: #eaf5fd;
+  color: var(--heading);
+  background: var(--tint);
   /* Contorno azul de 1px (sem mudar o tamanho): o formato aparece sobre o
      fundo branco; vale também no modo escuro. Na capa, .cover-frame troca. */
-  box-shadow: inset 0 0 0 1px #83ccf7;
+  box-shadow: inset 0 0 0 1px var(--accent);
 }
 
 /* Sobre a capa. A moldura corta capa e aba juntas no mesmo canto arredondado (o mesmo
@@ -1614,7 +1705,7 @@ html:not(.js) .theme-toggle,
   position: relative;
   display: block;
   overflow: hidden;
-  border-top-left-radius: 0.25rem;
+  border-top-left-radius: var(--radius);
 }
 
 .cover-frame img {
@@ -1632,7 +1723,7 @@ html:not(.js) .theme-toggle,
   font-size: 0.75rem;
   /* Contorno só nas bordas internas (baixo e direita), no azul do quadro:
      a aba não se confunde com capas claras nem escuras */
-  box-shadow: 1px 1px 0 #83ccf7;
+  box-shadow: 1px 1px 0 var(--accent);
   /* Não é botão: o clique passa para a capa, que leva ao artigo */
   pointer-events: none;
 }
@@ -1674,8 +1765,8 @@ html:not(.js) .theme-toggle,
 .study {
   display: grid;
   grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
-  border: 1px solid #dee2e6;
-  border-radius: 6px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
   overflow: hidden;
 }
 
@@ -1696,31 +1787,25 @@ html:not(.js) .theme-toggle,
   color: inherit;
 }
 
-.study h2 a:hover {
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
-}
-
 .study-meta {
   padding: 0 18px 20px;
 }
 
 .study-papers {
   padding: 18px;
-  background: #f3f6f9;
+  background: var(--surface);
 }
 
 .study-paper + .study-paper {
   margin-top: 16px;
   padding-top: 16px;
-  border-top: 1px solid #dee2e6;
+  border-top: 1px solid var(--border);
 }
 
 .study-label,
 .study-ref {
   font-size: 0.875rem;
-  color: #5c6670;
+  color: var(--muted);
 }
 
 .study-label {
@@ -1732,18 +1817,13 @@ html:not(.js) .theme-toggle,
   font-size: 1rem;
   font-weight: 700;
   line-height: 1.35;
-  color: #1c6ea4;
+  color: var(--accent-text);
 }
 
 .study-ref {
   margin: 0;
   line-height: 1.5;
   overflow-wrap: anywhere;
-}
-
-.study-ref a {
-  text-decoration: underline;
-  text-underline-offset: 2px;
 }
 
 .study-link {
@@ -1753,10 +1833,6 @@ html:not(.js) .theme-toggle,
 
 .study-link a {
   font-weight: 700;
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-decoration-color: #83ccf7;
-  text-underline-offset: 3px;
 }
 
 @media (max-width: 1199px) {
@@ -1779,18 +1855,19 @@ html:not(.js) .theme-toggle,
 
 .about-title {
   margin: 0 0 12px;
+  font-family: "PT Sans", sans-serif;
   font-size: 1.05rem;
   font-weight: 700;
-  color: #5c6670;
+  color: var(--muted);
 }
 
 .about-statement {
   max-width: 28ch;
   margin: 0;
-  font-size: 2.6rem;
+  font-size: var(--display);
   line-height: 1.2;
   font-weight: 700;
-  color: #10223a;
+  color: var(--heading);
 }
 
 /* Linha entre as seções; editores e autores ficam na mesma seção, sem linha */
@@ -1798,7 +1875,7 @@ html:not(.js) .theme-toggle,
 .about-people {
   margin: 0;
   padding: 48px 0;
-  border-top: 1px solid #dee2e6;
+  border-top: 1px solid var(--border);
 }
 
 .about-row {
@@ -1829,9 +1906,6 @@ html:not(.js) .theme-toggle,
 .about-people h2,
 .about .home-section > h2 {
   margin: 0 0 16px;
-  font-family: "PT Serif", serif;
-  font-size: 1.7rem;
-  font-weight: 700;
 }
 
 /* A figura tem a largura da imagem, e a legenda acompanha essa largura */
@@ -1852,14 +1926,6 @@ html:not(.js) .theme-toggle,
 }
 
 .about-figure figcaption {
-  margin: 8px 0 0;
-  padding: 0;
-  font-family: "PT Sans", sans-serif;
-  font-size: 0.9rem;
-  font-style: normal;
-  text-align: left;
-  color: #5c6670;
-  opacity: 1;
   width: 0;
   min-width: 100%;
   max-width: none;
@@ -1905,21 +1971,16 @@ html:not(.js) .theme-toggle,
   font-size: 1.15rem;
 }
 
-.editor-list a:hover strong {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 .editor-role {
   font-size: 1rem;
-  color: #5c6670;
+  color: var(--muted);
 }
 
 .editor-affiliation {
   margin-top: 4px;
   font-size: 0.9rem;
   line-height: 1.4;
-  color: #5c6670;
+  color: var(--muted);
 }
 
 /* Expediente: ficha da publicação (o que o CBISSN pede) */
@@ -1934,19 +1995,11 @@ html:not(.js) .theme-toggle,
 
 .about-facts dt {
   font-weight: 700;
-  color: #5c6670;
+  color: var(--muted);
 }
 
 .about-facts dd {
   margin: 0;
-}
-
-.about-facts a {
-  color: inherit;
-  text-decoration: underline;
-  text-decoration-color: rgba(255, 229, 31, 0.85);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 2px;
 }
 
 @media (max-width: 991px) {
@@ -1958,9 +2011,6 @@ html:not(.js) .theme-toggle,
 /* Expediente: "Como citar" o blog (_includes/blog_citation.html) */
 .blog-citation-title {
   margin: 32px 0 0;
-  font-family: "PT Serif", serif;
-  font-size: 1.25rem;
-  font-weight: 700;
 }
 
 .blog-citation {
@@ -1983,10 +2033,6 @@ html:not(.js) .theme-toggle,
 
 /* Celulares: foto sempre acima do texto, uma coluna */
 @media (max-width: 767px) {
-  .about-statement {
-    font-size: 1.7rem;
-  }
-
   .about-row {
     grid-template-columns: minmax(0, 1fr);
     gap: 24px;
@@ -2014,19 +2060,19 @@ html:not(.js) .theme-toggle,
 /* Menu ao rolar a página: linha fina embaixo, como no tema escuro (no
    lugar da sombra larga do tema original) */
 .start-header.scroll-on {
-  box-shadow: 0 1px 0 #dee2e6;
+  box-shadow: 0 1px 0 var(--border);
 }
 
 /* Rodapé (_layouts/default.html): marca à esquerda, colunas de links e,
    embaixo, licença e ISSN. Fundo próprio, sem linhas: a cor marca o fim da
    página (a página Quem somos já tem uma linha entre cada seção). */
 .site-footer {
-  background: #f3f6f9;
+  background: var(--surface);
   margin-top: 72px;
   padding: 48px 0 28px;
   font-family: "PT Sans", sans-serif;
   font-size: 0.95rem;
-  color: #5c6670;
+  color: var(--muted);
 }
 
 .footer-main {
@@ -2041,19 +2087,18 @@ html:not(.js) .theme-toggle,
   gap: 10px;
   font-size: 1.25rem;
   font-weight: 700;
-  color: #10223a;
+  color: var(--heading);
 }
 
 .footer-title:hover {
-  color: #10223a;
-  text-decoration: none;
+  color: var(--heading);
 }
 
 .footer-subtitle {
   max-width: 34ch;
   margin: 14px 0 8px;
   font-size: 1.05rem;
-  color: #10223a;
+  color: var(--heading);
 }
 
 .footer-note {
@@ -2072,7 +2117,7 @@ html:not(.js) .theme-toggle,
   font-family: "PT Sans", sans-serif;
   font-size: 0.95rem;
   font-weight: 700;
-  color: #10223a;
+  color: var(--heading);
 }
 
 .footer-links ul {
@@ -2086,13 +2131,11 @@ html:not(.js) .theme-toggle,
 }
 
 .footer-links a {
-  color: #5c6670;
+  color: var(--muted);
 }
 
 .footer-links a:hover {
-  color: #10223a;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  color: var(--heading);
 }
 
 .footer-bottom {
@@ -2104,7 +2147,7 @@ html:not(.js) .theme-toggle,
   margin-top: 40px;
   padding-top: 20px;
   /* Um pouco mais escura que as outras linhas: o fundo do rodapé é cinza */
-  border-top: 1px solid #d3d9df;
+  border-top: 1px solid var(--border);
 }
 
 .footer-bottom p {
@@ -2114,8 +2157,6 @@ html:not(.js) .theme-toggle,
 .footer-license a {
   display: inline-block;
   color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 .footer-license img {
@@ -2144,7 +2185,18 @@ html:not(.js) .theme-toggle,
   }
 }
 
-/* Página 404: gravura com legenda */
+/* Página 404: aviso e gravura com legenda */
+.not-found {
+  max-width: 560px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.not-found p {
+  margin-bottom: 24px;
+  font-size: 1.1rem;
+}
+
 .not-found-figure {
   max-width: 560px;
   margin: 0 auto 48px;
@@ -2158,19 +2210,12 @@ html:not(.js) .theme-toggle,
 
 .not-found-figure figcaption {
   max-width: none;
-  margin: 8px 0 0;
-  font-family: "PT Sans", sans-serif;
-  font-size: 0.9rem;
-  font-style: normal;
-  text-align: left;
-  color: #5c6670;
-  opacity: 1;
 }
 
 /* Contagem sob o título "Artigos" da página inicial (ex.: 1–12 de 22 artigos) */
 .home-count {
   margin: -0.5rem 0 1.5rem;
-  color: #5c6670;
+  color: var(--muted);
   font-size: 0.95rem;
 }
 
@@ -2202,26 +2247,26 @@ html:not(.js) .theme-toggle,
 }
 
 .pagination-link {
-  color: #10223a;
-  border: 1px solid #10223a;
+  color: var(--heading);
+  border: 1px solid var(--outline);
 }
 
 a.pagination-link:hover,
 a.pagination-link:focus {
-  color: #10223a;
+  color: var(--ink);
   text-decoration: none;
-  background: #83ccf7;
+  background: var(--accent);
 }
 
 .pagination-link.is-current {
   color: #fff;
-  background: #10223a;
+  background: var(--ink);
 }
 
 .pagination-gap {
   min-width: 24px;
   padding: 0;
-  color: #5c6670;
+  color: var(--muted);
 }
 
 /* No celular, pílulas menores para caber « 1 … 4 5 6 … 12 » em uma linha */

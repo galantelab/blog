@@ -83,8 +83,18 @@
           <div class="collapse navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav ml-auto font-weight-bold d-flex align-items-center">
               {% for item in site.data.menus.topmenu %}
+              {%- comment %} Informa a leitores de tela a página atual ("page") ou a seção dela ("true"), como Temas em /temas/cancer/; não muda a aparência {% endcomment %}
+              {%- assign item_path = "/" | append: item.url -%}
+              {%- assign page_path = page.url | remove: "index.html" -%}
+              {%- assign page_start = page_path | slice: 0, item_path.size -%}
+              {%- assign current = "" -%}
+              {%- if page_path == item_path -%}
+                {%- assign current = "page" -%}
+              {%- elsif item.url != "" and page_start == item_path -%}
+                {%- assign current = "true" -%}
+              {%- endif %}
               <li class="nav-item">
-                <a class="nav-link px-3 {% if item.class %}{{item.class}}{% endif %}" href="{% unless item.external %}{{site.baseurl}}/{% endunless %}{{item.url}}">{{item.title}}</a>
+                <a class="nav-link px-3 {% if item.class %}{{item.class}}{% endif %}" href="{% unless item.external %}{{site.baseurl}}/{% endunless %}{{item.url}}"{% if current != "" %} aria-current="{{ current }}"{% endif %}>{{item.title}}</a>
               </li>
               {% endfor %}
             </ul>

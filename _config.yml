@@ -55,6 +55,8 @@ sass:
   sass_dir: _sass
   style: :compressed
 scholar:
+  # Idioma das referências ("Disponível em", "v.", "jan."), sem depender do padrão do plugin
+  locale: pt-BR
   style: associacao-brasileira-de-normas-tecnicas
   sort_by: author,year,title
   bibliography_template: '{{reference}}{% if entry.doi %} DOI: <a href="https://doi.org/{{ entry.doi }}">{{ entry.doi }}</a>.{% endif %}'
