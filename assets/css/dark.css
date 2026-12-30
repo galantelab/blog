@@ -26,17 +26,6 @@
   color-scheme: dark;
 }
 
-[data-theme="dark"] .text-dark,
-[data-theme="dark"] a.text-dark:hover,
-[data-theme="dark"] a.text-dark:focus {
-  color: var(--heading) !important;
-}
-
-[data-theme="dark"] .text-muted,
-[data-theme="dark"] a.text-muted:hover {
-  color: var(--muted) !important;
-}
-
 [data-theme="dark"] .border-bottom,
 [data-theme="dark"] .search-results li,
 [data-theme="dark"] blockquote,

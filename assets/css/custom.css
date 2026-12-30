@@ -5,7 +5,8 @@
  *
  * Modo claro: títulos e textos em preto e cinza, sem azul. Cada cor
  * tem um papel:
- *   --heading  títulos, menu, nome da revista de um estudo
+ *   --heading  títulos e nome da revista de um estudo
+ *   --menu     itens do menu: como os títulos aqui, mais suave no modo escuro
  *   --text     texto corrido
  *   --muted    apoio: datas, contagens, legendas, rótulos
  *   --ink      botões, contornos e o texto sobre o azul
@@ -21,7 +22,7 @@
   --highlight: #e6f5fe;    /* estudo do grupo e cabeçalho de tabela */
   --text: #383838;
   --heading: #1a1a1a;
-  --menu: var(--heading);
+  --menu: var(--heading);  /* itens do menu e botão de abrir o menu */
   --muted: #646464;        /* datas, legendas, texto de apoio */
   --border: #dcdcdc;       /* linhas e contorno das caixas */
   --outline: var(--ink);   /* contorno das pílulas (temas, páginas, redes) */
@@ -113,7 +114,8 @@ a.text-dark:focus {
   color: var(--heading) !important;
 }
 
-.text-muted {
+.text-muted,
+a.text-muted:hover {
   color: var(--muted) !important;
 }
 
@@ -1022,13 +1024,14 @@ summary:focus-visible {
 
 /* Menu */
 
-/* Todos os itens em negrito, sem marcar a página atual: os artigos, que são a
-   maior parte do blog, não têm item no menu e ficariam sem marca */
+/* Cor dos itens e do botão de abrir o menu (o desenho usa currentColor) */
 .navbar,
 .navbar .navbar-toggler {
   color: var(--menu);
 }
 
+/* Todos os itens em negrito, sem marcar a página atual: os artigos, que são a
+   maior parte do blog, não têm item no menu e ficariam sem marca */
 .navbar .nav-link {
   white-space: nowrap;
 }
