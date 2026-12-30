@@ -165,6 +165,18 @@ errors << "tem a tag nossa-pesquisa mas não tem paper:" if has_tag && !data["pa
 Array(data["paper"]).each do |k|
   next errors << "paper \"#{k}\" não está em _bibliography/references.bib" unless keys.include?(k.to_s)
   errors << "o estudo \"#{k}\" precisa de journal_full (nome completo da revista) em _bibliography/references.bib" unless entries[k.to_s].to_s =~ /^\s*journal_full\s*=/
+  # A caixa do estudo mostra o primeiro nome por extenso ("por Ester S. Brust"):
+  # avisa se os autores que ela mostra (o primeiro; os dois, se forem só dois)
+  # estão só com iniciais ("Brust, E. S.")
+  authors = entries[k.to_s].to_s[/^\s*author\s*=\s*["{](.*?)["}],?\s*\n\s*(?:\w+\s*=|\})/m, 1].to_s.gsub(/\s+/, " ").split(" and ")
+  shown = authors.size == 2 ? authors : authors.first(1)
+  shown.each do |name|
+    given = name.split(",", 2)[1].to_s.strip
+    next if given.empty?
+    if given.split(/[\s.]+/).reject(&:empty?).all? { |w| w.gsub(/[{}\\'"`~^]/, "").size <= 1 }
+      warnings << "o estudo \"#{k}\" tem \"#{name.strip}\" só com iniciais: a caixa do estudo mostra o primeiro nome por extenso; use o nome do Crossref (ex.: \"Brust, Ester Saraiva\")"
+    end
+  end
 end
 dups = bib.scan(/doi\s*=\s*["{]([^"}]+)["}]/i).flatten.map(&:downcase).tally.select { |_, n| n > 1 }.keys
 warnings << "DOI repetido em references.bib: #{dups.join(', ')}" unless dups.empty?
