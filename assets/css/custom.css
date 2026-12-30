@@ -2,27 +2,37 @@
  * Cores, cantos e tamanhos de título do blog, num lugar só. As regras deste
  * arquivo usam sempre estes nomes; o modo escuro (dark.css) dá a eles outros
  * valores. Para mudar uma cor do blog, mude aqui e lá.
+ *
+ * Modo claro: títulos e textos em preto e cinza, sem azul. Cada cor
+ * tem um papel:
+ *   --heading  títulos, menu, nome da revista de um estudo
+ *   --text     texto corrido
+ *   --muted    apoio: datas, contagens, legendas, rótulos
+ *   --ink      botões, contornos e o texto sobre o azul
+ *   --accent   azul do blog: só preenche, contorna e realça (caixas, desenhos dos
+ *              temas, o que está sob o mouse). Nunca é cor de texto no modo claro
+ *   --marker   links no texto dos artigos
  */
 :root {
   --background: #fff;
-  --surface: #f3f6f9;      /* fundo neutro: rodapé, quadros, estudos, tabelas */
+  --surface: #f5f5f5;      /* fundo neutro: rodapé, quadros, estudos, tabelas */
   /* --tint e --highlight são iguais aqui, mas não no modo escuro: não juntar */
   --tint: #e6f5fe;         /* fundo azul claro: caixas de destaque */
   --highlight: #e6f5fe;    /* estudo do grupo e cabeçalho de tabela */
-  --text: #333;
-  --heading: #10223a;
-  --muted: #5c6670;        /* datas, legendas, texto de apoio */
-  --border: #d5dee7;       /* linhas e contorno das caixas */
-  --outline: #10223a;      /* contorno das pílulas (temas, páginas, redes) */
-  --field: #8a949e;        /* contorno dos campos de formulário */
-  --focus: #10223a;        /* foco do teclado e cartão sob o mouse */
+  --text: #383838;
+  --heading: #1a1a1a;
+  --menu: var(--heading);
+  --muted: #646464;        /* datas, legendas, texto de apoio */
+  --border: #dcdcdc;       /* linhas e contorno das caixas */
+  --outline: var(--ink);   /* contorno das pílulas (temas, páginas, redes) */
+  --field: #919191;        /* contorno dos campos de formulário */
+  --focus: var(--ink);     /* foco do teclado e caixa de tema sob o mouse */
   --accent: #83ccf7;       /* azul do blog */
-  --accent-text: #1c6ea4;  /* o mesmo azul, legível como texto */
-  --ink: #10223a;          /* texto sobre o azul; igual nos dois modos */
-  --ink-hover: #1d3c63;    /* botões azul-tinta sob o mouse */
+  --ink: #1a1a1a;          /* botões e texto sobre o azul */
+  --ink-hover: #404040;    /* botões sob o mouse */
   --marker: #ffe51f;       /* amarelo dos links no texto */
   --search-mark: #b9e2fb;  /* termo buscado nos resultados da busca */
-  --end-mark: #8a9bb0;     /* marca de fim do artigo */
+  --end-mark: #9c9c9c;     /* marca de fim do artigo */
 
   --line: 1px;             /* sublinhado dos links */
   --line-gap: 4px;         /* distância dele ao texto */
@@ -80,6 +90,33 @@ h4 {
   font-family: "PT Sans", sans-serif;
 }
 
+.btn-dark {
+  border-color: var(--ink);
+  background: var(--ink);
+}
+
+.btn-outline-dark {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.btn-outline-dark:hover,
+.btn-outline-dark:not(:disabled):not(.disabled):active {
+  color: #fff;
+  border-color: var(--ink);
+  background: var(--ink);
+}
+
+.text-dark,
+a.text-dark:hover,
+a.text-dark:focus {
+  color: var(--heading) !important;
+}
+
+.text-muted {
+  color: var(--muted) !important;
+}
+
 .btn-dark:hover,
 .btn-dark:not(:disabled):not(.disabled):active {
   border-color: var(--ink-hover);
@@ -93,13 +130,19 @@ h4 {
   box-shadow: none;
 }
 
+.form-control,
+.form-control:focus,
+.header-search input {
+  color: var(--text);
+}
+
 .form-control:focus {
   border-color: var(--focus);
   box-shadow: 0 0 0 2px var(--accent);
 }
 
 input[type="checkbox"] {
-  accent-color: var(--accent-text);
+  accent-color: var(--focus);
 }
 
 /* Realce do autor: sem recuo no começo da linha e na cor do texto */
@@ -981,6 +1024,11 @@ summary:focus-visible {
 
 /* Todos os itens em negrito, sem marcar a página atual: os artigos, que são a
    maior parte do blog, não têm item no menu e ficariam sem marca */
+.navbar,
+.navbar .navbar-toggler {
+  color: var(--menu);
+}
+
 .navbar .nav-link {
   white-space: nowrap;
 }
@@ -1554,6 +1602,10 @@ html:not(.js) .theme-toggle,
 .topic-tile:focus {
   color: inherit;
   text-decoration: none;
+}
+
+/* Sob o mouse: só o contorno, na cor dos botões (azul no modo escuro) */
+.topic-tile:hover {
   border-color: var(--focus);
   box-shadow: inset 0 0 0 1px var(--focus);
 }
@@ -1567,7 +1619,7 @@ html:not(.js) .theme-toggle,
   margin: 2px 0 8px;
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--accent-text);
+  color: var(--muted);
 }
 
 .topic-tile-description {
@@ -1675,7 +1727,7 @@ html:not(.js) .theme-toggle,
   font-family: "PT Sans", sans-serif;
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--accent-text);
+  color: var(--muted);
 }
 
 .article-box .article-box-title {
@@ -1812,7 +1864,7 @@ html:not(.js) .theme-toggle,
   font-size: 1rem;
   font-weight: 700;
   line-height: 1.35;
-  color: var(--accent-text);
+  color: var(--heading);
 }
 
 .study-ref {
