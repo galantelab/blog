@@ -1,0 +1,49 @@
+{% comment %}
+  Um estudo do .bib em linguagem simples, para o leitor leigo: título, autores,
+  revista e ano, e o link para o estudo na revista. Usado na caixa do topo dos
+  artigos (group_paper.html) e em Nossa pesquisa. A referência completa, em
+  ABNT, fica em "Referências", no fim do artigo.
+
+    {% include study_summary.html key="brust2027" %}
+
+  key: chave do estudo em _bibliography/references.bib
+
+  Autores: "por Ester S. Brust" (um), "por A e B" (dois) ou "por A e
+  colaboradores" (três ou mais); o primeiro nome por extenso, os outros como
+  iniciais. "por", e não "de", que aparece em nomes (Pereira de Souza).
+  Revista: journal_full ou, se faltar, journal. O título vai com o idioma do
+  .bib (language), para os leitores de tela.
+
+  O jekyll-scholar só aceita, depois de --template, Liquid sem tags (if, for):
+  o modelo apenas tira os campos do .bib, separados por §, e a lógica fica aqui.
+{% endcomment %}
+{%- capture study_data %}{% bibliography --query @*[key={{ include.key }}] --prefix summary --template {{ entry.title | normalize_whitespace }}§{{ entry.author_array.size }}§{{ entry.author_0_first }}§{{ entry.author_0_prefix }}§{{ entry.author_0_last }}§{{ entry.author_1_first }}§{{ entry.author_1_prefix }}§{{ entry.author_1_last }}§{{ entry.journal_full | default: entry.journal }}§{{ entry.year }}§{{ entry.doi }}§{{ entry.language }}§ %}{% endcapture -%}
+{%- assign study = study_data | split: "<li>" | last | split: "</li>" | first | strip | split: "§" -%}
+{%- assign study_count = study[1] | plus: 0 -%}
+{%- capture study_authors -%}
+  {%- for i in (0..1) -%}
+    {%- if i == 1 and study_count != 2 %}{% break %}{% endif -%}
+    {%- if i == 1 %} e {% endif -%}
+    {%- assign base = i | times: 3 | plus: 2 -%}
+    {%- assign first_names = study[base] | split: " " -%}
+    {%- for word in first_names -%}
+      {%- if forloop.first and word.size > 1 -%}
+        {{ word }}
+      {%- else -%}
+        {{ word | slice: 0 }}.
+      {%- endif %} {% endfor -%}
+    {%- assign prefix_at = base | plus: 1 -%}
+    {%- assign last_at = base | plus: 2 -%}
+    {%- if study[prefix_at] != "" %}{{ study[prefix_at] }} {% endif -%}
+    {{ study[last_at] }}
+  {%- endfor -%}
+  {%- if study_count > 2 %} e colaboradores{% endif -%}
+{%- endcapture -%}
+{%- assign study_authors = study_authors | normalize_whitespace | strip -%}
+<p class="study-title"{% if study[11] != "" %} lang="{{ study[11] }}"{% endif %}>{{ study[0] }}</p>
+<p class="study-byline">
+  {%- if study_authors != "" %}por {{ study_authors }}, {% endif %}publicado
+  {%- if study[8] != "" %} na revista <cite>{{ study[8] }}</cite>{% endif %} em {{ study[9] }}</p>
+{%- if study[10] != "" %}
+<p class="study-links"><a href="https://doi.org/{{ study[10] }}">Ler o estudo na revista</a></p>
+{%- endif %}

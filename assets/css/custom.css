@@ -333,10 +333,7 @@ figcaption,
 .author-box-text p a,
 .post-toc a,
 .topic-all a,
-.study-ref a,
-.study-link a,
-.group-paper-ref a,
-.group-paper-link a,
+.study-links a,
 .article-post ol.bibliography a,
 .article-post figcaption a,
 .article-post .post-table a,
@@ -359,10 +356,7 @@ figcaption,
 .author-box-text p a:hover,
 .post-toc a:hover,
 .topic-all a:hover,
-.study-ref a:hover,
-.study-link a:hover,
-.group-paper-ref a:hover,
-.group-paper-link a:hover,
+.study-links a:hover,
 .article-post ol.bibliography a:hover,
 .article-post figcaption a:hover,
 .article-post .post-table a:hover,
@@ -1724,23 +1718,44 @@ html:not(.js) .theme-toggle,
   margin: 0;
 }
 
-.group-paper .group-paper-label {
+/* Rótulo das caixas de estudo: em negrito, como o link no fim; o estudo, entre
+   os dois, sem negrito */
+.group-paper .group-paper-label,
+.study-label {
+  font-size: 1rem;
   font-weight: 700;
   color: var(--heading);
 }
 
-.group-paper .group-paper-ref {
-  margin-top: 6px;
+.group-paper .study-summary + .study-summary {
+  margin-top: 14px;
+}
+
+/* Um estudo em linguagem simples (_includes/study_summary.html), no topo dos
+   artigos e em Nossa pesquisa: título, autores e revista, e os links */
+/* O título do estudo, em itálico e sem negrito: costuma ser o texto mais
+   longo da caixa */
+.study-summary .study-title {
+  margin: 4px 0 0;
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--heading);
+}
+
+.study-summary .study-byline {
+  margin: 4px 0 0;
   font-size: 0.9rem;
   line-height: 1.5;
   color: var(--muted);
 }
 
-.group-paper .group-paper-link {
-  margin-top: 10px;
+.study-summary .study-links {
+  margin: 10px 0 0;
+  font-size: 0.9rem;
 }
 
-.group-paper-link a {
+.study-links a {
   font-weight: 700;
 }
 
@@ -1872,37 +1887,8 @@ html:not(.js) .theme-toggle,
   border-top: 1px solid var(--border);
 }
 
-.study-label,
-.study-ref {
-  font-size: 0.875rem;
-  color: var(--muted);
-}
-
 .study-label {
-  margin: 0 0 4px;
-}
-
-.study-source {
-  margin: 0 0 8px;
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1.35;
-  color: var(--heading);
-}
-
-.study-ref {
   margin: 0;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
-
-.study-link {
-  margin: 10px 0 0;
-  font-size: 0.9rem;
-}
-
-.study-link a {
-  font-weight: 700;
 }
 
 @media (max-width: 1199px) {

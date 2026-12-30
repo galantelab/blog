@@ -19,11 +19,8 @@ paged_title: Nossa pesquisa
   para o mais antigo. Nada a editar aqui; basta o post ter "paper: chave"
   (chave do _bibliography/references.bib) e tags: [ "nossa-pesquisa" ]. Um não
   vai sem o outro: .github/scripts/check_posts.rb confere antes de publicar.
-  Capa, título, autor e data vêm do post; revista, ano, referência e DOI, do
-  .bib. A revista aparece com o nome completo (journal_full no .bib) ou, se
-  ele faltar, com a abreviação (journal). O modelo depois de --template é lido
-  pelo jekyll-scholar para cada estudo, com os campos em entry. Prefixos
-  diferentes (src, pub) evitam ids repetidos na página.
+  Capa, título, autor e data vêm do post; o estudo (título, autores, revista,
+  ano e link), do .bib, em linguagem simples (_includes/study_summary.html).
 {% endcomment %}
 {% assign first = paginator.page | minus: 1 | times: paginator.per_page | plus: 1 %}
 {% assign last = first | plus: paginator.posts.size | minus: 1 %}
@@ -51,18 +48,9 @@ aqui no blog.</p>
     </div>
     <div class="study-papers">
       {%- for paper_key in paper_keys %}
-      {%- capture paper_source %}{% bibliography --query @*[key={{ paper_key }}] --prefix src --template <cite>{{ entry.journal_full | default: entry.journal }}</cite>, {{ entry.year }} %}{% endcapture %}
-      {%- capture paper_ref %}{% bibliography --query @*[key={{ paper_key }}] --prefix pub %}{% endcapture %}
-      {%- assign paper_ref = paper_ref | split: "<li>" | last | split: "</li>" | first | strip %}
-      <div class="study-paper">
+      <div class="study-paper study-summary">
         <p class="study-label">Estudo original</p>
-        <p class="study-source">{{ paper_source | split: "<li>" | last | split: "</li>" | first | strip }}</p>
-        <p class="study-ref">{{ paper_ref }}</p>
-        {%- comment %} Link para o estudo, pelo DOI da referência (como em group_paper.html) {% endcomment %}
-        {%- if paper_ref contains 'href="https://doi.org/' %}
-        {%- assign paper_doi = paper_ref | split: 'href="https://doi.org/' | last | split: '"' | first %}
-        <p class="study-link"><a href="https://doi.org/{{ paper_doi }}">Ler o estudo na revista</a></p>
-        {%- endif %}
+        {% include study_summary.html key=paper_key %}
       </div>
       {%- endfor %}
     </div>
