@@ -1,9 +1,9 @@
 # Verifica o cabeçalho de todos os posts antes de publicar:
 # - temas (categories:) contra _data/topics.yml;
 # - estudo do grupo (paper:): cada chave precisa existir em _bibliography/references.bib;
-#   a entrada precisa do nome completo da revista (journal_full), que a página
-#   Nossa pesquisa mostra; paper: e tags: [ "nossa-pesquisa" ] andam juntos (a
-#   página lista os posts pela tag);
+#   a entrada precisa do nome completo da revista (journal_full), que a caixa
+#   do topo do artigo e a página Nossa pesquisa mostram; paper: e
+#   tags: [ "nossa-pesquisa" ] andam juntos (a página lista os posts pela tag);
 # - imagens: a capa (image:) e as figuras (img="...") precisam existir e ficar na
 #   pasta do artigo, assets/images/posts/<nome do arquivo sem a data>/.
 # Roda no GitHub Actions; se houver erro, o site não é publicado.

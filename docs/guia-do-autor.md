@@ -505,7 +505,11 @@ ajuste a capa para 730 × 383.
   `image_ai: [ ... ]` ou `image_source` com `image_license`.
 - **Estudo do grupo no .bib:** além da revista abreviada (`journal`), a
   entrada leva `journal_full`, o nome completo da revista (o `container-title`
-  do Crossref), que aparece na página Nossa pesquisa.
+  do Crossref). A caixa do topo do artigo e a página Nossa pesquisa mostram o
+  estudo em palavras simples a partir do .bib: título, "por Ester S. Brust e
+  colaboradores, publicado na revista … em 2027" e o link do DOI. Por isso os
+  autores vão com o primeiro nome por extenso, como o Crossref os dá
+  (`Brust, Ester Saraiva`, e não `Brust, E. S.`).
 - **Imagens:** a capa como `cover.jpg` (730 × 383) e as figuras como
   `fig-1.png`, `fig-2.png`… na ordem do texto, todas em
   `assets/images/posts/<endereço>/`.

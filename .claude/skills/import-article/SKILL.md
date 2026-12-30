@@ -184,8 +184,15 @@ curl -s https://api.crossref.org/works/<DOI>
   Then the text needs no link to the full study. Add the
   journal's full name to that `.bib` entry as `journal_full` (Crossref's
   `message.container-title`, e.g. `journal_full = "Molecular and Cellular
-  Endocrinology"`): the page Nossa pesquisa shows it, and the check fails
-  without it. `journal` keeps the ISO 4 abbreviation for the reference.
+  Endocrinology"`), and the check fails without it. `journal` keeps the ISO 4
+  abbreviation for the reference.
+- The box at the top of the article and the page Nossa pesquisa describe that
+  study in plain words, from its `.bib` entry (`_includes/study_summary.html`):
+  the title, "por Ester S. Brust e colaboradores, publicado na revista
+  Molecular and Cellular Endocrinology em 2027" and the link to the DOI. So the
+  entry needs, besides `journal_full`, the authors with their given names in
+  full, as Crossref gives them (`Brust, Ester Saraiva`, not `Brust, E. S.`),
+  or the box shows only initials; the `doi`, for the link; and `language`.
 
 ### 6. Front matter
 
