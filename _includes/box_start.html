@@ -13,7 +13,8 @@
   n:     número do quadro. Dá o endereço #quadro1, para links no texto:
          (veja o [Quadro 1](#quadro1)).
   title: título do quadro. Ele não entra em "Neste artigo".
+
+  "Quadro 1: título" sai acima da caixa, como a legenda de uma tabela.
 {% endcomment %}
-<aside class="article-box"{% if include.n %} id="quadro{{ include.n }}" aria-labelledby="quadro{{ include.n }}-title"{% endif %} markdown="1">
-<p class="article-box-label">Quadro{% if include.n %} {{ include.n }}{% endif %}</p>
-{% if include.title %}<p class="article-box-title"{% if include.n %} id="quadro{{ include.n }}-title"{% endif %}>{{ include.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
+<p class="box-caption"{% if include.n %} id="quadro{{ include.n }}"{% endif %}><b>Quadro{% if include.n %} {{ include.n }}{% endif %}</b>{% if include.title %}: {{ include.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}</p>
+<aside class="article-box"{% if include.n %} aria-labelledby="quadro{{ include.n }}"{% endif %} markdown="1">

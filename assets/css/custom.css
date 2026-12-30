@@ -182,19 +182,48 @@ ol.bibliography li + li {
   color: var(--muted);
 }
 
-/* Legendas: um só estilo em figuras, tabelas, capas e gravuras. Sem itálico, para
-   os nomes de genes e de obras, que são em itálico, se destacarem. */
+/* Legendas: um só estilo em figuras, tabelas, quadros, capas e gravuras. Sem
+   itálico, para os nomes de genes e de obras, que são em itálico, se destacarem.
+   A legenda tem a largura do objeto: começa e termina nas bordas dele.
+   Figuras: legenda abaixo. Tabelas e quadros: legenda acima. Fonte: sempre abaixo. */
 figcaption,
 .post-table caption,
+.article-post .box-caption,
 .cover-credit {
-  max-width: 40rem;
-  margin: 8px auto 0;
+  margin: 8px 0 0;
   padding: 0;
   font-family: "PT Sans", sans-serif;
   font-size: 0.9rem;
   line-height: 1.5;
   text-align: left;
   color: var(--muted);
+}
+
+.cover-credit {
+  max-width: 40rem;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+/* Figuras (_includes/figure.html e Quem somos): a figura tem a largura da imagem
+   (ou a de width=), e a legenda, com largura 0 e mínima de 100%, acompanha */
+.post-figure,
+.about-figure {
+  width: fit-content;
+  max-width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.post-figure img {
+  display: block;
+  margin: 0 auto;
+}
+
+.post-figure figcaption,
+.about-figure figcaption {
+  width: 0;
+  min-width: 100%;
 }
 
 .post-table {
@@ -310,7 +339,8 @@ figcaption,
 .group-paper-link a,
 .article-post ol.bibliography a,
 .article-post figcaption a,
-.article-post .post-table caption a,
+.article-post .post-table a,
+.article-post .box-caption a,
 .about-facts a,
 .footer-license a,
 .cover-credit a,
@@ -335,7 +365,8 @@ figcaption,
 .group-paper-link a:hover,
 .article-post ol.bibliography a:hover,
 .article-post figcaption a:hover,
-.article-post .post-table caption a:hover,
+.article-post .post-table a:hover,
+.article-post .box-caption a:hover,
 .about-facts a:hover,
 .footer-license a:hover,
 .cover-credit a:hover,
@@ -347,7 +378,8 @@ figcaption,
 /* Dentro do texto, mas não são texto corrido: sem o amarelo */
 .article-post ol.bibliography a:hover,
 .article-post figcaption a:hover,
-.article-post .post-table caption a:hover,
+.article-post .post-table a:hover,
+.article-post .box-caption a:hover,
 .about-facts a:hover {
   color: inherit;
   background: none;
@@ -1712,9 +1744,14 @@ html:not(.js) .theme-toggle,
   font-weight: 700;
 }
 
-/* Quadro: texto à parte dentro do artigo (_includes/box_start.html) */
+/* Quadro: texto à parte dentro do artigo (_includes/box_start.html). A legenda
+   "Quadro 1: título" fica acima da caixa */
+.article-post .box-caption {
+  margin: 32px 0 8px;
+}
+
 .article-box {
-  margin: 32px 0;
+  margin: 0 0 32px;
   padding: 20px 24px;
   border-left: 4px solid var(--accent);
   border-radius: var(--radius);
@@ -1723,23 +1760,6 @@ html:not(.js) .theme-toggle,
 
 .article-box > :last-child {
   margin-bottom: 0;
-}
-
-.article-box .article-box-label {
-  margin-bottom: 2px;
-  font-family: "PT Sans", sans-serif;
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--muted);
-}
-
-.article-box .article-box-title {
-  margin-bottom: 14px;
-  font-family: "PT Serif", serif;
-  font-size: var(--h3);
-  font-weight: 700;
-  line-height: 1.3;
-  color: var(--heading);
 }
 
 /* No celular, o quadro ocupa a largura da tela: o texto fica tão largo quanto o do artigo */
@@ -1958,11 +1978,9 @@ html:not(.js) .theme-toggle,
   margin: 0 0 16px;
 }
 
-/* A figura tem a largura da imagem, e a legenda acompanha essa largura */
 .about-figure {
-  width: fit-content;
-  max-width: 100%;
-  margin: 0 auto;
+  margin-top: 0;
+  margin-bottom: 0;
 }
 
 /* Imagens em pé (como a de "Seguro") não passam de 540px de altura */
@@ -1973,12 +1991,6 @@ html:not(.js) .theme-toggle,
   height: auto;
   max-height: 540px;
   margin: 0 auto;
-}
-
-.about-figure figcaption {
-  width: 0;
-  min-width: 100%;
-  max-width: none;
 }
 
 /* Autores em três colunas nesta página */
@@ -2256,10 +2268,6 @@ html:not(.js) .theme-toggle,
   display: block;
   width: 100%;
   height: auto;
-}
-
-.not-found-figure figcaption {
-  max-width: none;
 }
 
 /* Contagem sob o título "Artigos" da página inicial (ex.: 1–12 de 22 artigos) */

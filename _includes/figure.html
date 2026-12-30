@@ -103,7 +103,7 @@
 {%- capture fig_licence %}{% include license.html license=include.license license_url=include.license_url %}{% endcapture -%}
 {%- capture fig_end -%}{{ fig_source }}{{ fig_licence | strip }}{%- endcapture -%}
 {%- assign fig_last = fig_end | strip_html | slice: -1 -%}
-<figure{% if include.n %} id="fig{{ include.n }}"{% endif %} style="text-align: center;{% if include.width %} width: {{ include.width | remove: "%" | strip }}%; min-width: min(100%, 320px); margin-right: auto; margin-left: auto;{% endif %}">
+<figure class="post-figure"{% if include.n %} id="fig{{ include.n }}"{% endif %}{% if include.width %} style="width: {{ include.width | remove: "%" | strip }}%; min-width: min(100%, 320px);"{% endif %}>
   <img src="{{ site.baseurl }}/assets/images/{{ include.img }}" alt="{{ include.alt | default: "" | escape }}">
   {%- if include.n or include.caption or fig_source != "" %}
   <figcaption>

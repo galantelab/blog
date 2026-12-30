@@ -123,7 +123,8 @@ pre {
 
 h2,
 h3,
-h4 {
+h4,
+.box-caption {
   break-after: avoid;
 }
 
