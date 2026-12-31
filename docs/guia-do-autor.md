@@ -35,7 +35,7 @@ que a conversão saia certa, siga as recomendações da
    documento.
 4. Os editores convertem o documento. A conversão corrige a formatação, erros
    de gramática e de digitação e repetições (por exemplo, dizer no começo que o
-   estudo é do grupo, o que o quadro do estudo já informa). Ela não reescreve o
+   estudo é do grupo, o que a caixa do estudo já informa). Ela não reescreve o
    seu texto: toda mudança fica listada, e dúvidas sobre o conteúdo voltam para
    você como perguntas.
 5. Você revisa a página antes da publicação.
@@ -63,7 +63,7 @@ O documento segue esta ordem:
    ```
 
    Essas linhas não aparecem no blog: elas viram o cabeçalho da página.
-4. **O texto**, com as figuras e os quadros nos seus lugares.
+4. **O texto**, com as figuras e os boxes nos seus lugares.
 5. **As referências**, sob um título "Referências", com o DOI de cada uma.
 
 Para a conversão sair certa:
@@ -79,7 +79,7 @@ Para a conversão sair certa:
   juntas, monte uma só.
 - **Tabelas:** use as tabelas do Google Docs, não uma imagem de tabela.
 - **Cores:** só duas têm significado. Realce **amarelo** marca uma frase
-  importante; realce **azul-claro** marca um quadro (seção 6). Não use outras
+  importante; realce **azul-claro** marca um box (seção 6). Não use outras
   cores de texto ou de fundo.
 - **Comentários** do Google Docs são bem-vindos para conversar com os
   editores: eles não vão para o blog.
@@ -122,14 +122,13 @@ h3[id="12-um-exemplo-completo"] { break-before: page; }
 <p class="gd-note">↑ estilo "Título 2"</p>
 <p>Em 1996, moradores de Varginha (MG) contaram ter visto uma criatura de pele marrom e olhos vermelhos. Anos depois, o ET Bilu ficou famoso ao pedir que a humanidade "busque conhecimento". Nosso grupo, em parceria com a NASA, sequenciou amostras atribuídas aos dois (Bilu et al., 2026). <span class="gd-yellow">Os dois genomas têm o mesmo gene, que chamamos de <i>XXX</i>.</span></p>
 <p class="gd-note">↑ realce amarelo: uma frase importante</p>
-<p>Veja no Quadro 1 o que são genes ortólogos.</p>
 <div class="gd-img">[imagem da Figura 1]</div>
 <p>Figura 1: Árvore evolutiva com o ET de Varginha e o ET Bilu no mesmo ramo, longe dos humanos. Fonte: elaboração própria.</p>
 <div class="gd-blue">
-<p>Quadro: O que é um gene ortólogo?</p>
+<p>Box: O que é um gene ortólogo?</p>
 <p>Genes ortólogos são versões de um mesmo gene em espécies diferentes, herdadas de um ancestral comum.</p>
 </div>
-<p class="gd-note">↑ realce azul-claro em todo o quadro, do título ao fim</p>
+<p class="gd-note">↑ realce azul-claro em todo o box, do título ao fim</p>
 <p class="gd-h2">Referências</p>
 <p>Bilu, E. T. et al. Shared XXX gene in two extraterrestrial genomes. Journal of Imaginary Genomics, 2026. DOI: 10.0000/exemplo.2026.001</p>
 </div>
@@ -143,14 +142,14 @@ Na conversão:
   escolhem os "Artigos relacionados"; a descrição vai para os cartões e as
   prévias de links; o endereço vira
   `blog.galanteslab.com.br/gene-xxx-dos-ets/`.
-- **O DOI do estudo do grupo** acrescenta o quadro "Este artigo explica um
+- **O DOI do estudo do grupo** acrescenta a caixa "Este artigo explica um
   estudo do nosso grupo". Por isso a conversão pode sugerir encurtar "Nosso
-  grupo, em parceria com a NASA, sequenciou...", que repete o que o quadro
+  grupo, em parceria com a NASA, sequenciou...", que repete o que a caixa
   já diz.
 - **(Bilu et al., 2026)** vira uma citação com link para a referência
   completa, no padrão da ABNT, gerada a partir do DOI.
-- **A frase em amarelo** aparece realçada; **o bloco em azul-claro** vira o
-  Quadro 1; **a Figura 1** ganha a legenda e o crédito "Elaboração própria".
+- **A frase em amarelo** aparece realçada; **o bloco em azul-claro** vira um
+  box, com o título em negrito; **a Figura 1** ganha a legenda e o crédito "Elaboração própria".
 
 ## 2. Antes de escrever
 
@@ -213,7 +212,7 @@ gene: eles ficam no texto e na busca.
 ## 5. Artigo sobre um estudo do grupo
 
 Se o artigo explica um estudo publicado pelo nosso grupo, informe o **DOI**
-desse estudo nas informações para os editores (seção 1.1). O artigo ganha então o quadro "Este artigo explica um
+desse estudo nas informações para os editores (seção 1.1). O artigo ganha então a caixa "Este artigo explica um
 estudo do nosso grupo", com o link para a revista, e passa a aparecer na
 página [Nossa pesquisa](https://blog.galanteslab.com.br/nossa-pesquisa/).
 Não é preciso colocar no texto um link para o estudo completo.
@@ -230,11 +229,14 @@ Não é preciso colocar no texto um link para o estudo completo.
   termos estrangeiros, e **negrito** com moderação, para ideias-chave. Para
   marcar uma frase importante como se fosse com marca-texto, use o realce
   **amarelo** do Google Docs: ela aparece realçada no blog.
-- **Quadros:** uma explicação à parte, que o leitor pode pular sem perder o
+- **Box:** uma explicação à parte, que o leitor pode pular sem perder o
   fio do texto (por exemplo, "O que são organoides cerebrais?"). No Google
-  Docs, comece com uma linha "Quadro: título do quadro" e realce o bloco
-  inteiro em **azul-claro**. No texto, cite-o como "veja o Quadro 1". No blog, ele aparece em
-  uma caixa cinza com o título "Quadro 1".
+  Docs, comece com uma linha "Box: título do box" e realce o bloco inteiro em
+  **azul-claro**. Coloque-o logo depois do trecho que ele complementa. O box
+  é curto e trata de um só assunto: se precisar separar partes, use uma linha
+  em negrito; se precisar de seções com subtítulos, o assunto merece uma
+  seção do artigo. O box não tem número, e o texto não precisa apontar para
+  ele. No blog, ele aparece em uma caixa cinza, com o título em negrito.
 - **Links:** escreva o link sobre as palavras que o descrevem ("veja a
   [página do projeto](https://...)"), não "clique aqui".
 - **Tamanho:** a maioria dos artigos do blog leva de 3 a 10 minutos de
@@ -466,7 +468,7 @@ blog.
 A ferramenta (`.claude/skills/import-article/`) cria um ramo com o post,
 copia as imagens para `assets/images/posts/<endereço>/`, gera as referências
 a partir dos DOIs, confere licenças e autoria no Crossref, monta as figuras e
-os quadros e entrega um relatório: erros, avisos, sugestões (descrição,
+os boxes e entrega um relatório: erros, avisos, sugestões (descrição,
 endereço, temas), cada mudança no texto (antes e depois) e perguntas para o
 autor, prontas para encaminhar. Ela não faz commit nem publica: o editor
 revisa e decide. As regras que ela segue estão em `SKILL.md`, na mesma pasta.
@@ -515,7 +517,7 @@ ajuste a capa para 730 × 383.
   `assets/images/posts/<endereço>/`.
 - **Figuras:** `{% include figure.html %}`, com as opções explicadas no
   começo de `_includes/figure.html`.
-- **Quadros:** `{% include box_start.html n="1" title="..." %}` … `{% include
+- **Box:** `{% include box_start.html title="..." %}` … `{% include
   box_end.html %}`, explicados no começo de `_includes/box_start.html`.
 - **Citações:** `{% cite chave %}`, com a entrada em
   `_bibliography/references.bib` (gerada do DOI com `curl -LH "Accept:

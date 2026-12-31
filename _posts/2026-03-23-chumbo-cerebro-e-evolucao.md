@@ -167,8 +167,7 @@ profundamente a arquitetura e o funcionamento do cérebro.**
 
 Para investigar como a exposição ao chumbo pode afetar o desenvolvimento
 cerebral humano, os pesquisadores utilizaram <mark>organoides cerebrais</mark>,
-modelos experimentais cada vez mais importantes na biologia moderna
-(para saber mais, veja o [Quadro 1](#quadro1)).
+modelos experimentais cada vez mais importantes na biologia moderna.
 
 Esses elegantes “mini-cérebros” permitem aos investigadores observar os efeitos
 diretos da exposição ambiental em tecidos semelhantes \- tanto molecularmente
@@ -190,7 +189,7 @@ aprendizado e tomada de decisão, enquanto o tálamo atua como uma central de
 retransmissão, regulando e modulando as informações sensoriais e motoras que
 chegam ao córtex.
 
-{% include box_start.html n="1" title="O que são organoides cerebrais e por que eles são tão importantes?" %}
+{% include box_start.html title="O que são organoides cerebrais e por que eles são tão importantes?" %}
 
 Organoides cerebrais são estruturas tridimensionais cultivadas em laboratório a
 partir de células-tronco pluripotentes. Em condições controladas, essas células

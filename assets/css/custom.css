@@ -185,10 +185,10 @@ ol.bibliography li + li {
 /* Legendas: um só estilo em figuras, tabelas, quadros, capas e gravuras. Sem
    itálico, para os nomes de genes e de obras, que são em itálico, se destacarem.
    A legenda tem a largura do objeto: começa e termina nas bordas dele.
-   Figuras: legenda abaixo. Tabelas e quadros: legenda acima. Fonte: sempre abaixo. */
+   Figuras: legenda abaixo. Tabelas e quadros: legenda acima. Fonte: sempre abaixo.
+   O box (_includes/box_start.html) não tem legenda: o título fica dentro dele. */
 figcaption,
 .post-table caption,
-.article-post .box-caption,
 .cover-credit {
   margin: 8px 0 0;
   padding: 0;
@@ -337,7 +337,6 @@ figcaption,
 .article-post ol.bibliography a,
 .article-post figcaption a,
 .article-post .post-table a,
-.article-post .box-caption a,
 .about-facts a,
 .footer-license a,
 .cover-credit a,
@@ -360,7 +359,6 @@ figcaption,
 .article-post ol.bibliography a:hover,
 .article-post figcaption a:hover,
 .article-post .post-table a:hover,
-.article-post .box-caption a:hover,
 .about-facts a:hover,
 .footer-license a:hover,
 .cover-credit a:hover,
@@ -373,7 +371,6 @@ figcaption,
 .article-post ol.bibliography a:hover,
 .article-post figcaption a:hover,
 .article-post .post-table a:hover,
-.article-post .box-caption a:hover,
 .about-facts a:hover {
   color: inherit;
   background: none;
@@ -1759,14 +1756,10 @@ html:not(.js) .theme-toggle,
   font-weight: 700;
 }
 
-/* Quadro: texto à parte dentro do artigo (_includes/box_start.html). A legenda
-   "Quadro 1: título" fica acima da caixa */
-.article-post .box-caption {
-  margin: 32px 0 8px;
-}
-
+/* Box: texto à parte dentro do artigo (_includes/box_start.html), sem número
+   nem legenda. O título, em negrito, é a primeira linha da caixa */
 .article-box {
-  margin: 0 0 32px;
+  margin: 32px 0;
   padding: 20px 24px;
   border-left: 4px solid var(--accent);
   border-radius: var(--radius);
@@ -1777,7 +1770,7 @@ html:not(.js) .theme-toggle,
   margin-bottom: 0;
 }
 
-/* No celular, o quadro ocupa a largura da tela: o texto fica tão largo quanto o do artigo */
+/* No celular, o box ocupa a largura da tela: o texto fica tão largo quanto o do artigo */
 @media (max-width: 575px) {
   .article-box {
     margin-right: -20px;

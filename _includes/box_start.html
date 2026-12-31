@@ -1,20 +1,25 @@
 {% comment %}
-  Quadro: um texto à parte, que explica um conceito sem interromper o artigo.
+  Box: um texto à parte, que explica um conceito sem interromper o artigo.
+  O leitor pode pulá-lo sem perder o fio do texto. Não tem número, legenda nem
+  endereço: fica perto do trecho que complementa, e o texto não precisa
+  apontar para ele. (Quadro e tabela, numerados e com fonte, são outra coisa.)
   Abre com box_start.html e fecha com box_end.html; entre os dois, Markdown normal.
 
-    {% include box_start.html n="1" title="O que é transição epitélio-mesênquima?" %}
-    Texto do quadro, com listas, **negrito**, links e citações.
+    {% include box_start.html title="O que é transição epitélio-mesênquima?" %}
+    Texto do box, com listas, **negrito**, links e citações.
 
-    **Subtítulo dentro do quadro**
+    **Uma linha em negrito, se precisar separar partes**
 
     Mais texto.
     {% include box_end.html %}
 
-  n:     número do quadro. Dá o endereço #quadro1, para links no texto:
-         (veja o [Quadro 1](#quadro1)).
-  title: título do quadro. Ele não entra em "Neste artigo".
-
-  "Quadro 1: título" sai acima da caixa, como a legenda de uma tabela.
+  title: título do box (opcional), em negrito na primeira linha da caixa.
+  Dentro do box, o texto é igual ao do artigo. O box é curto e trata de um só
+  assunto: não tem subtítulos (##, ###...). Se precisar separar partes, use uma
+  linha em negrito; se precisar de seções, o assunto pede uma seção do artigo.
+  O título também dá nome ao <aside> (aria-label): leitores de tela anunciam o
+  box como um conteúdo complementar com esse nome.
 {% endcomment %}
-<p class="box-caption"{% if include.n %} id="quadro{{ include.n }}"{% endif %}><b>Quadro{% if include.n %} {{ include.n }}{% endif %}</b>{% if include.title %}: {{ include.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}</p>
-<aside class="article-box"{% if include.n %} aria-labelledby="quadro{{ include.n }}"{% endif %} markdown="1">
+<aside class="article-box"{% if include.title %} aria-label="{{ include.title | markdownify | strip_html | strip | escape }}"{% endif %} markdown="1">
+{% if include.title %}<p class="box-title"><strong>{{ include.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</strong></p>
+{% endif %}

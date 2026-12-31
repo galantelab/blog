@@ -193,8 +193,8 @@ leftovers = {
   /!\[\]\[image\d+\]|\[image\d+\]/ => "marcador de imagem do Google Docs ([imageN])",
   %r{google\.com/url\?q=} => "link com redirecionamento do Google",
   /\*\*\s+\*\*|\*\* \*\*/ => "negrito quebrado palavra por palavra",
-  /\bBOX\b|\bBox \d/ => "\"Box\": use o Quadro (box_start.html e box_end.html)",
-  /class="alert/ => "caixa com alert do Bootstrap: use o Quadro",
+  /\bBOX\b|\b[Bb]ox \d/ => "\"Box\" numerado: o box não tem número; use box_start.html com title",
+  /class="alert/ => "caixa com alert do Bootstrap: use o box (box_start.html)",
   /docs\.google\.com/ => "link para um documento do Google Docs"
 }
 leftovers.each do |re, what|
@@ -209,14 +209,15 @@ body.each_line.with_index(1) do |line, i|
   warnings << "linha #{i} do texto: \"artigo\" parece se referir a um trabalho publicado; no blog, use \"estudo\""
 end
 
-# Quadro: número e link
-boxes = body.scan(/box_start\.html[^%]*\bn="(\d+)"/).flatten
-body.scan(/\]\(#quadro(\d+)\)/).flatten.each do |n|
-  errors << "link para #quadro#{n}, mas não há Quadro #{n}" unless boxes.include?(n)
+# Box: sem número e sem link (o texto não aponta para ele)
+errors << "box_start.html com n=: o box não tem número; deixe só o title" if body =~ /box_start\.html[^%]*\bn="/
+warnings << "link para um box (#box...): o box não tem endereço; tire o link" if body =~ /\]\(#box/
+body.scan(/box_start\.html.*?box_end\.html/m).each do |box|
+  warnings << "título (#...) dentro de um box: o box não tem subtítulos; use uma linha em negrito" if box =~ /^#+ /
 end
 opened = body.scan(/box_start\.html/).size
 closed = body.scan(/box_end\.html/).size
-errors << "#{opened} box_start.html e #{closed} box_end.html: cada Quadro precisa abrir e fechar" if opened != closed
+errors << "#{opened} box_start.html e #{closed} box_end.html: cada box precisa abrir e fechar" if opened != closed
 
 errors.each { |e| puts "ERRO: #{e}" }
 warnings.each { |w| puts "AVISO: #{w}" }

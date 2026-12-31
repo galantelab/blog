@@ -7,7 +7,7 @@ Usage:
 Writes <out_dir>/draft.md and <out_dir>/manifest.json. Uses only the
 standard library. The draft is a starting point: the skill still turns
 figures into figure.html includes, citations into {% cite %}, boxes into
-a Quadro, and writes the front matter.
+box_start.html, and writes the front matter.
 
 What it does:
 - reads bold, italic, superscript, subscript and highlight from both the

@@ -111,7 +111,7 @@ a,
   content: none;
 }
 
-/* Quadro: o fundo não sai na impressão, então ganha uma borda */
+/* Box: o fundo não sai na impressão, então ganha uma borda */
 .article-box {
   margin-right: 0;
   margin-left: 0;
@@ -132,7 +132,7 @@ pre {
 h2,
 h3,
 h4,
-.box-caption {
+.box-title {
   break-after: avoid;
 }
 

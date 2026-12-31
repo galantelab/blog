@@ -108,7 +108,7 @@ temas. Mark each one as a suggestion in the report, with a short reason.
 - Highlights come in the draft as `<mark data-bg="#colour">` and in the
   manifest by colour. Authors use colour two ways: to shade a box (one
   colour over several consecutive paragraphs, often starting with "Box")
-  and to highlight key sentences. A shaded box becomes a Quadro (step 8),
+  and to highlight key sentences. A shaded box becomes a box (step 8),
   without the marks. Highlighted sentences become plain `<mark>…</mark>`,
   which other posts use for the author's emphasis. Say in the report what
   you did with each colour.
@@ -257,23 +257,30 @@ image_ai: [ "Gemini" ]
 
 ### 8. Boxes
 
-A box becomes a Quadro. The author's guide (`docs/guia-do-autor.md`,
-section 6) asks for a line "Quadro: título" and a light blue background
-over the block; older drafts use "Box", "BOX", another shading colour, or a
-one-cell table. The Quadro is documented at the top of
-`_includes/box_start.html`:
+A block set apart from the text, which the reader can skip, becomes a box.
+The author's guide (`docs/guia-do-autor.md`, section 6) asks for a line
+"Box: título" and a light blue background over the block; older drafts use
+"Quadro", "BOX", another shading colour, or a one-cell table. The box is
+documented at the top of `_includes/box_start.html`:
 
 ```liquid
-{% include box_start.html n="1" title="Título do quadro" %}
+{% include box_start.html title="Título do box" %}
 Markdown normal.
 
-**Subtítulo dentro do quadro**
+**Uma linha em negrito, se precisar separar partes**
 
 Mais texto.
 {% include box_end.html %}
 ```
 
-A mention in the text links to it: `(veja o [Quadro 1](#quadro1))`.
+Inside a box the text is ordinary article text. A box is short and on one
+subject, so it has no headings (`##`, `###`...): a subheading in the draft
+becomes a bold line on its own. If a box needs real sections, say in the
+report that it may work better as a section of the article. A box has no number, caption or anchor, and the text doesn't
+point to it. A
+mention like "veja o Quadro 1" or "veja o box" pointing to a box comes out;
+list the change. Real quadros and tables (a grid of text or numbers) are
+not boxes.
 
 ### 9. Check
 
@@ -291,7 +298,7 @@ the post appears only from its date. If Firefox is available,
 serve the built site (`python3 -m http.server 8765 --bind 127.0.0.1 -d
 <folder>/site`) and take screenshots at 390 and 1200 px wide
 (`firefox --headless --screenshot <absolute path> --window-size W,H <url>`);
-look at them for broken figures, captions and the Quadro.
+look at them for broken figures, captions and boxes.
 
 ### 10. Report
 

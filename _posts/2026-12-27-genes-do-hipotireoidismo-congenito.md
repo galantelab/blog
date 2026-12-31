@@ -197,10 +197,9 @@ raras em *DUOX2* também carregavam polimorfismos de risco em *FOXE1*.**
 Como variantes em um gene ligado à produção de hormônios poderiam afetar o
 desenvolvimento anatômico da glândula? Para responder a essa pergunta, o grupo
 combinou experimentos funcionais em células humanas (HEK293A) com modelagem
-estrutural tridimensional de proteínas (para entender o pano de fundo, veja o
-[Quadro 1](#quadro1)).
+estrutural tridimensional de proteínas.
 
-{% include box_start.html n="1" title="O que é transição epitélio-mesênquima (EMT) e o que ela tem a ver com a tireoide?" %}
+{% include box_start.html title="O que é transição epitélio-mesênquima (EMT) e o que ela tem a ver com a tireoide?" %}
 Durante o desenvolvimento embrionário, órgãos não surgem prontos no lugar
 final: suas células precisam se desprender, migrar e depois se reorganizar em
 tecidos estruturados. Esse processo depende de dois movimentos celulares
