@@ -1,7 +1,8 @@
 # Template
 #- title: My title
 #  url: https://address.com
-#  external: true
+#  external: true   (endereço de outro site; no rodapé, abre em outra aba)
+#  icon: x          (só no rodapé: x, github ou rss; veja _includes/footer_icon.html)
 
 # Top Menu
 topmenu:
@@ -32,12 +33,19 @@ footermenu:
   - title: Expediente
     url: "quem-somos/#expediente"
 
-- title: Contato
+- title: Siga-nos
   links:
-  - title: Fale conosco
-    url: "fale-conosco/"
+  - title: X
+    url: "https://x.com/GalanteLab"
+    external: true
+    icon: x
+  - title: GitHub
+    url: "https://github.com/galantelab"
+    external: true
+    icon: github
   - title: Feed (RSS)
     url: "feed/"
+    icon: rss
 
 - title: Políticas
   links:
@@ -45,3 +53,5 @@ footermenu:
     url: "termos-de-uso/"
   - title: Política de privacidade
     url: "politica-de-privacidade/"
+  - title: Fale conosco
+    url: "fale-conosco/"

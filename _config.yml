@@ -77,10 +77,7 @@ exclude:
 
 # Autores: veja _data/authors.yml
 
-# Social
-social:
-  x: https://x.com/GalanteLab
-  github: https://github.com/galantelab
+# Redes sociais: no rodapé, coluna "Siga-nos" (_data/menus.yml)
 
 # Plugins
 plugins:

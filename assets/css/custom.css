@@ -1147,20 +1147,8 @@ summary:focus-visible {
     padding: 8px;
   }
 
-  .navbar .social-icon {
-    margin-right: 0;
-    margin-left: 10px;
-  }
-
   .navbar .navbar-brand img {
     margin-right: 6px !important;
-  }
-}
-
-/* Telas muito estreitas: a busca e o menu têm prioridade */
-@media (max-width: 359px) {
-  .navbar .social-icon {
-    display: none !important;
   }
 }
 
@@ -1323,13 +1311,6 @@ html:not(.js) .theme-toggle,
     max-width: 730px;
     padding-right: 0;
     padding-left: 0;
-  }
-}
-
-@media (max-width: 991px) {
-  /* Ícones sociais ao lado do logo; a lupa e o menu ficam à direita */
-  .navbar .navbar-brand + div {
-    margin-right: auto;
   }
 }
 
@@ -2284,6 +2265,14 @@ html:not(.js) .theme-toggle,
 
 .footer-links a:hover {
   color: var(--heading);
+}
+
+/* Ícone antes do nome (redes sociais e feed), na cor do link */
+.footer-icon {
+  width: 1em;
+  height: 1em;
+  margin-right: 8px;
+  vertical-align: -0.125em;
 }
 
 .footer-bottom {
