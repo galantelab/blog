@@ -1863,9 +1863,13 @@ html:not(.js) .theme-toggle,
     line-height: 1.5;
   }
 
-  /* Uma nova seção começa abaixo do que estiver ao lado */
-  .article-post h2,
-  .article-post h3 {
+  /* Títulos e texto correm ao lado de um elemento lateral, como na
+     Pesquisa FAPESP. Figuras, quadros, tabelas e boxes começam abaixo dele:
+     um largo o cobriria, um centralizado ficaria espremido, e dois laterais
+     espremeriam o texto entre eles */
+  .article-post .post-figure,
+  .article-post .post-table,
+  .article-post .article-box {
     clear: both;
   }
 }
