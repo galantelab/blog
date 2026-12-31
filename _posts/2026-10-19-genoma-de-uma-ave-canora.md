@@ -38,7 +38,7 @@ caminho.
 
 ## Por que o diamante-mandarim?
 
-{% include figure.html n="1" img="posts/genoma-de-uma-ave-canora/fig-1.png" layout="right"
+{% include figure.html n="1" img="posts/genoma-de-uma-ave-canora/fig-1.png"
    alt="Representação do pássaro diamante-mandarim (Taeniopygia guttata)"
    caption="Representação do pássaro diamante-mandarim (Taeniopygia guttata)."
    ai="Claude" %}
@@ -137,7 +137,7 @@ extremamente repetitivo e historicamente o mais difícil de montar em qualquer
 ave. Você pode acompanhar as figuras do próprio paper, [clicando
 aqui](https://doi.org/10.1016/j.cell.2026.07.018).
 
-{% include figure.html n="3" img="posts/genoma-de-uma-ave-canora/fig-3.png" layout="wide"
+{% include figure.html n="3" img="posts/genoma-de-uma-ave-canora/fig-3.png"
    alt="Comparação esquemática do genoma anterior e o novo genoma T2T"
    caption="Comparação esquemática do genoma anterior (com lacunas) e o novo genoma T2T (completo)."
    ai="Claude" %}
@@ -170,7 +170,7 @@ eucromatina e termina em outro telômero, sempre na mesma ordem.
    caption="Representação do satélite centromérico Tgut716A e o complexo do cinetocoro."
    ai="Claude" %}
 
-{% include figure.html n="5" img="posts/genoma-de-uma-ave-canora/fig-5.png" layout="full"
+{% include figure.html n="5" img="posts/genoma-de-uma-ave-canora/fig-5.png"
    alt="O modelo TCHEST de organização dos cromossomos-ponto"
    caption="Representação do modelo TCHEST de organização dos cromossomos-ponto."
    ai="Claude" %}

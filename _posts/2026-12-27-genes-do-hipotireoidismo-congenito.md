@@ -74,7 +74,7 @@ obrigatório por lei, o exame viabiliza o início imediato do tratamento
 hormonal, garantindo o desenvolvimento físico e neurológico adequado da
 criança.
 {% endcapture %}
-{% include figure.html n="1" img="posts/genes-do-hipotireoidismo-congenito/fig-1.jpg" layout="wide"
+{% include figure.html n="1" img="posts/genes-do-hipotireoidismo-congenito/fig-1.jpg"
    alt="Infográfico do Teste do Pezinho: quando fazer, o que o teste detecta, as etapas de coleta, análise e tratamento, e o aviso de que é gratuito no SUS"
    caption=caption cite="brasil_triagem" based_on=true ai="Gemini" %}
 
@@ -259,7 +259,7 @@ posicionamento espacial e nos padrões de interação com sua parceira DUOXA2 em
 comparação ao modelo DUOX2-WT/DUOXA2 — sendo que, no caso de p.F966SfsX29,
 foi necessária reorientação espacial para visualização adequada.
 {% endcapture %}
-{% include figure.html n="3" img="posts/genes-do-hipotireoidismo-congenito/fig-3.jpg" layout="full"
+{% include figure.html n="3" img="posts/genes-do-hipotireoidismo-congenito/fig-3.jpg"
    alt="Modelos 3D coloridos da proteína DUOX2 normal e das cinco variantes, sozinhas (A) e ligadas à proteína DUOXA2, em laranja (B)"
    caption=caption cite="brust2027" fig="5" license="CC BY 4.0" %}
 
