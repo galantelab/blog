@@ -66,19 +66,19 @@ território ribossomal {% cite alberts2017 %}. Além de poder ser degradado,
 sobretudo após ser traduzido, existe a possibilidade de esse RNA mensageiro
 ser abduzido no citoplasma pelas proteínas de um outro gene, mais precisamente
 um **elemento móvel** (transponível) do genoma. O gene responsável por tal crime
-se chama **LINE1** (ou apenas **L1** para os íntimos) {% cite kaessmann2009 %}.
+se chama **LINE-1** (ou apenas **L1** para os íntimos) {% cite kaessmann2009 %}.
 
 {% include figure.html n="1" img="posts/espelhos-do-genoma/fig-1.jpg"
    alt="Esquema da transcrição e tradução de genes codificadores"
-   caption="O RNA mensageiro (RNAm) é transcrito a partir do DNA
+   caption="O RNA mensageiro (mRNA) é transcrito a partir do DNA
             no núcleo da célula. Em seguida, ele é transportado para o citoplasma,
             onde nos ribossomos será realizada a sua tradução em proteína."
    source="[National Human Genome Research Institute, NIH]
           (https://commons.wikimedia.org/wiki/File:MRNA-interaction.svg),
-          via Wikimedia Commons" ai="Claude, Gemini"
+          via Wikimedia Commons" ai="Gemini"
    adapted=true license="CC BY-SA 4.0" %}
 
-O LINE1, da abreviatura em inglês *Long Interspersed Nuclear Element-1*
+O LINE-1, da abreviatura em inglês *Long Interspersed Nuclear Element-1*
 (Elemento nuclear intercalado longo-1) é um gene que possui a capacidade de
 criar **cópias de si mesmo** e espalhá-las pelo genoma de seu hospedeiro. Ocorre
 que o L1 codifica a informação genética para a produção de pelo menos
@@ -99,7 +99,7 @@ outros genes codificadores , o L1 é transcrito para o seu RNA mensageiro no
 núcleo e este, ao se transladar para o citoplasma, poderá ser traduzido nas
 proteínas supracitadas.
 
-{% include figure.html n="2" img="posts/espelhos-do-genoma/fig-2.png"
+{% include figure.html n="2" img="posts/espelhos-do-genoma/fig-2.png" layout="full"
    alt="Esquema do ciclo de duplicação do L1"
    caption="Ciclo de duplicação do L1. (A) O gene de L1 é transcrito
             num RNA mensageiro bicistrônico (L1 RNA). (B) L1 RNA é transportado para
@@ -140,7 +140,7 @@ Os olhos mais atentos devem ter percebido a similaridade que há entre L1 e os
 integrar ao genoma do hospedeiro, mas fazem isso com objetivos diferentes em
 termos evolutivos. Os vírus têm ciclos de vida que envolvem a infecção de
 novas células e novos organismos, o que os torna **parasitas completos**
-{% cite telesnitsky1997 %}, enquanto os LINE1 “viajam” apenas dentro de um
+{% cite telesnitsky1997 %}, enquanto os LINE-1 “viajam” apenas dentro de um
 organismo, inserindo-se em novos locais no DNA da célula hospedeira e nas
 células descendentes. Mesmo assim, ambos utilizam a maquinaria celular para
 sua replicação e dispersão. Esse comportamento "autônomo" alinha-se à
@@ -174,13 +174,13 @@ específicos, como a cognição e o aprendizado.
 
 ## Retrocópia – o duplo ambulante de um gene codificador
 
-O gene de LINE1, como visto, possui a capacidade ímpar de criar cópias de si
+O gene de LINE-1, como visto, possui a capacidade ímpar de criar cópias de si
 mesmo e espalhá-las pelo genoma. Esse ato de se auto copiar é chamado de
 **reação em cis**, porém acontece também de a maquinaria de duplicação
-oriunda de LINE1, ocasionalmente, interseptar o RNA mensageiro de um outro gene
+oriunda de LINE-1, ocasionalmente, interseptar o RNA mensageiro de um outro gene
 e, consequentemente, gerar uma cópia dele, sendo esse ato nominado de **reação
 em trans** {% cite kaessmann2009 %}. As cópias gênicas produzidas
-pela atividade de LINE1 são carinhosamente conhecidas como **retrocópias**.
+pela atividade de LINE-1 são carinhosamente conhecidas como **retrocópias**.
 
 Assim como um **doppelgänger** pode surgir inesperadamente na vida de uma pessoa,
 carregando sua imagem, mas sem sua essência completa, as retrocópias são
@@ -233,7 +233,7 @@ significativo na vida de seu original, as retrocópias podem permanecer como
 pseudogenes silenciosos ou adquirir funções inovadoras, influenciando a
 evolução e a regulação da expressão gênica.
 
-A atividade de LINE1 é a força motriz por trás da geração dessas cópias
+A atividade de LINE-1 é a força motriz por trás da geração dessas cópias
 gênicas, tornando o genoma um ambiente dinâmico e sujeito a constantes
 remodelações. Embora muitas retrocópias sejam elementos neutros ou
 disfuncionais, algumas desempenham papéis essenciais, seja na origem de novos

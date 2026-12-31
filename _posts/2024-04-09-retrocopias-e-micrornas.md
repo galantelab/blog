@@ -60,9 +60,14 @@ tempo na comunidade científica como “sem função” ou
 “mortos-a-chegada”, mas um conjunto crescente de evidências {% cite kaessmann2009 navarro2015 %}
 sugere que uma grande fração das retrocópias é funcional.
 
+{% include figure.html n="1" img="posts/retrocopias-e-micrornas/fig-1.jpg" layout="right"
+   alt="Esquema das classes de retro-miRs"
+   caption="Classes de *retro-miRs* identificadas no estudo."
+   cite="mercuri2023" fig="1" adapted=true license="CC BY 4.0" %}
+
 O grupo de pesquisa do Dr. Galante segue uma forte linha de pesquisa
 investigando as retrocópias em humanos e diversas outras espécies. Em
-Setembro de 2023, publicamos um artigo na revista científica Mobile DNA, no
+Setembro de 2023, publicamos um estudo na revista científica *Mobile DNA*, no
 qual identificamos que as retrocópias são fontes de  novos miRNAs no genoma
 humano {% cite mercuri2023 %}. Esses miRNAs derivados de retrocópia foram denominados retro-miRs, uma
 nomenclatura inédita na literatura científica. Este trabalho revelou a
@@ -72,13 +77,8 @@ específicos de primatas.
 Desses 17 retro-miRNAs, 4 foram originados de mutações frequentes na
 sequência das retrocópias, 6 são originados de miRNAs exônicos que foram
 retroduplicados de carona com o gene em que eles se localizavam e 7 vieram de
-uma sequência que só existe através das junções de exons. Como na figura
-esquemática abaixo:
-
-{% include figure.html n="1" img="posts/retrocopias-e-micrornas/fig-1.png"
-   alt="Esquema das classes de retro-miRs"
-   caption="Classes de *retro-miRs* identificadas no estudo."
-   cite="mercuri2023" fig="1" adapted=true license="CC BY 4.0" %}
+uma sequência que só existe através das junções de exons, como mostra a
+[Figura 1](#fig1).
 
 Com essas informações, conduzimos um estudo abrangente dos retro-miRs no
 genoma humano. Nossas descobertas demonstraram que esses retro-miRs são
