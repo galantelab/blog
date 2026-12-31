@@ -1799,8 +1799,10 @@ html:not(.js) .theme-toggle,
    25% da largura do texto (mais 7,5px), e os elementos avançam sobre elas:
      wide:  mais largo que o texto, até a metade das colunas laterais
      full:  a largura da página, de uma coluna lateral à outra
-     left, right: ao lado do texto, quase todo na coluna lateral, com o texto
-            correndo ao lado (como o box-lateral da Pesquisa FAPESP)
+     left, right: ao lado do texto, com o texto correndo ao lado. A figura
+            tem metade da largura do texto mais a coluna lateral inteira, e
+            ocupa um quarto do texto (como as fotos da Pesquisa FAPESP); o box
+            tem 250px e fica quase todo na coluna lateral (como o box-lateral)
    Abaixo de 1200px e na impressão, tudo volta para a coluna de texto. */
 @media screen and (min-width: 1200px) {
   .article-post .layout-wide {
@@ -1829,6 +1831,16 @@ html:not(.js) .theme-toggle,
     max-width: none;
     margin-top: 6px;
     margin-bottom: 16px;
+  }
+
+  .article-post .post-figure.layout-left,
+  .article-post .post-figure.layout-right {
+    width: calc(50% + 7.5px);
+  }
+
+  .article-post .post-figure.layout-left img,
+  .article-post .post-figure.layout-right img {
+    width: 100%;
   }
 
   .article-post .layout-left {

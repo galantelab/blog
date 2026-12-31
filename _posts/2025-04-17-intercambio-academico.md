@@ -258,7 +258,7 @@ com ele)! Essa experiência me mostrou claramente o **poder da convicção**;
 <mark>portanto, confie em seus instintos, mas sempre tenha a humildade de ouvir e
 aprender</mark>.
 
-{% include figure.html n="2" img="posts/intercambio-academico/fig-2.jpg"
+{% include figure.html n="2" img="posts/intercambio-academico/fig-2.jpg" layout="left"
    alt="Autor em frente ao seu prédio de estágio"
    caption="Um feliz estudante de graduação em seu local de estágio."
    source="Arquivo pessoal" %}
@@ -309,7 +309,7 @@ namorada para pontos turísticos de San Diego e da Califórnia, como Los
 Angeles - uma tradição que repetimos desde a primeira viagem, quando fomos
 juntos a Chicago e Nova York ([Figura 3](#fig3)). Em paralelo a tudo isso, também.
 
-{% include figure.html n="3" img="posts/intercambio-academico/fig-3.jpg"
+{% include figure.html n="3" img="posts/intercambio-academico/fig-3.jpg" layout="right"
    alt="Foto do autor no estilo Studio Ghibli"
    caption="Um feliz estudante de pós-graduação com sua namorada na Geisel Library
             ponto turístico da UCSD e de San Diego."
@@ -453,7 +453,7 @@ Quadro resumindo brevemente todas as etapas (com seus prós e contras) que
 envolvem um intercâmbio acadêmico, desde os primeiros passos no Brasil até
 o retorno, passando pela experiência internacional.
 {% endcapture %}
-{% include table_start.html kind="quadro" n="1" title=caption own=true
+{% include table_start.html kind="quadro" n="1" title=caption own=true layout="full"
    note="\* “contras” que são totalmente evitáveis, a depender de diversos fatores como fase da vida, orientação e as diferenças naturais entre os indivíduos." %}
 | Etapa 📆 | Observações ⚠️ | Prós ✅ | Contras ❌ |
 |---|---|---|---|
