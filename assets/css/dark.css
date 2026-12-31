@@ -98,14 +98,6 @@
   text-decoration-color: rgba(255, 255, 255, 0.3);
 }
 
-[data-theme="dark"] .post-table td:nth-child(3) {
-  color: #81c995;
-}
-
-[data-theme="dark"] .post-table td:nth-child(4) {
-  color: #ff9c94;
-}
-
 /* Gráficos e desenhos: moldura clara, para linhas e textos pretos aparecerem */
 [data-theme="dark"] .article-post img[src$=".png"] {
   padding: 10px;

@@ -438,7 +438,7 @@ para você desfrutar mais sua jornada.
 
 ## Afinal, vale a pena?
 
-<ins>Como tudo na vida, um intercâmbio tem seus prós e contras</ins> - veja a [Tabela 1](#tb1)
+<ins>Como tudo na vida, um intercâmbio tem seus prós e contras</ins> - veja o [Quadro 1](#quadro1)
 abaixo. É um processo que exige planejamento, dedicação e paciência,
 demandando um alto grau de foco, resiliência e tempo. Por outro lado, os
 benefícios são inegáveis, e espero que isso tenha ficado claro ao longo da
@@ -447,75 +447,26 @@ certamente contribuem para o seu crescimento profissional e pessoal**. <mark>Se 
 está pensando em embarcar nessa jornada, vá em frente! Você voltará com
 novas histórias, aprendizados e uma nova versão de si mesmo.</mark>
 
-<div id="tb1" class="post-table">
-  <table>
-    <caption>
-      <b>Tabela 1</b>:
-      Intercâmbio acadêmico. Tarefas, prós vs. contras e informações importantes.
-      Tabela resumindo brevemente todas as etapas (com seus prós e contras) que
-      envolvem um intercâmbio acadêmico, desde os primeiros passos no Brasil até
-      o retorno, passando pela experiência internacional.
-      <br>
-      * “contras” que são totalmente evitáveis, a depender de diversos fatores
-      como fase da vida, orientação e as diferenças naturais entre os indivíduos.
-    </caption>
-    <tr><th>Etapa 📆</th><th>Observações ⚠️</th><th>Prós ✅</th><th>Contras ❌</th></tr>
-    <tr>
-      <td>Planejamento mental, estrutural e financeiro 📑</td>
-      <td><ins>≥ 24 meses de antecedência</ins>. Guardar dinheiro</td>
-      <td>Preparo e segurança para o intercâmbio</td>
-      <td>Ansiedade e risco de decepção*</td>
-    </tr>
-    <tr>
-      <td>Escolha do destino, instituição e PI ✈️ </td>
-      <td><ins>≥ 18 meses de antecedência.</ins> Lugares "tops": mais difíceis; PIs "tops": alunos orientam</td>
-      <td>Alinhamento de expectativas e realidade</td>
-      <td>Excesso de opções e deslumbramento*</td>
-    </tr>
-    <tr>
-      <td>Financiamento e bolsas 💰</td>
-      <td>Editais/notícias na universidade (BEPE / Print). Adiantar docs</td>
-      <td>Estabilidade financeira e currículo</td>
-      <td>Competição</td>
-    </tr>
-    <tr>
-      <td>Processo de candidatura 📝</td>
-      <td>Atenção as regras, requisitos, docs e prazos</td>
-      <td>Amadurecimento e experiência</td>
-      <td>Burocracia e prazos</td>
-    </tr>
-    <tr>
-      <td>Documentação e logística 💻</td>
-      <td><ins>≥ 1 ano de antecedência</ins>. Dependência de terceiros. Começar pelos demorados</td>
-      <td>Autonomia e organização</td>
-      <td>Rotina* e custos</td>
-    </tr>
-    <tr>
-      <td>Adaptação ao novo país 😄</td>
-      <td>Pesquisar sobre o destino e adiantar burocracias <ins>≥ 6 meses antes</ins> (ex: moradia). Rotina</td>
-      <td>Crescimento pessoal, rotina e resiliência</td>
-      <td>Solidão*, saudade e choque cultural</td>
-    </tr>
-    <tr>
-      <td>Experiência científica 🎓</td>
-      <td>Foco, mas aberto a colaborações. <ins>Saia da zona de conforto</ins> (reuniões e eventos)</td>
-      <td>Networking, metodologias, papers e eventos</td>
-      <td>Novos processos* e pressão</td>
-    </tr>
-    <tr>
-      <td>Experiência cultural 🎉</td>
-      <td><ins>Não tenha medo</ins> e se organize para ter lazer, mas mantendo o foco nos deveres</td>
-      <td>Cultura, diversão e aprendizado</td>
-      <td>Produtividade* e gastos extras</td>
-    </tr>
-    <tr>
-      <td>Retorno ao Brasil 🇧🇷</td>
-      <td><ins>Auto-reflexão</ins> (sem arrependimentos; muitas histórias!)</td>
-      <td>Transformação e impacto na vida</td>
-      <td>Rotina e “choque reverso"</td>
-    </tr>
-  </table>
-</div>
+{% capture caption %}
+Intercâmbio acadêmico. Tarefas, prós vs. contras e informações importantes.
+Quadro resumindo brevemente todas as etapas (com seus prós e contras) que
+envolvem um intercâmbio acadêmico, desde os primeiros passos no Brasil até
+o retorno, passando pela experiência internacional.
+{% endcapture %}
+{% include table_start.html kind="quadro" n="1" title=caption own=true
+   note="\* “contras” que são totalmente evitáveis, a depender de diversos fatores como fase da vida, orientação e as diferenças naturais entre os indivíduos." %}
+| Etapa 📆 | Observações ⚠️ | Prós ✅ | Contras ❌ |
+|---|---|---|---|
+| Planejamento mental, estrutural e financeiro 📑 | ≥ 24 meses de antecedência. Guardar dinheiro | Preparo e segurança para o intercâmbio | Ansiedade e risco de decepção\* |
+| Escolha do destino, instituição e PI ✈️ | ≥ 18 meses de antecedência. Lugares "tops": mais difíceis; PIs "tops": alunos orientam | Alinhamento de expectativas e realidade | Excesso de opções e deslumbramento\* |
+| Financiamento e bolsas 💰 | Editais/notícias na universidade (BEPE / Print). Adiantar docs | Estabilidade financeira e currículo | Competição |
+| Processo de candidatura 📝 | Atenção as regras, requisitos, docs e prazos | Amadurecimento e experiência | Burocracia e prazos |
+| Documentação e logística 💻 | ≥ 1 ano de antecedência. Dependência de terceiros. Começar pelos demorados | Autonomia e organização | Rotina\* e custos |
+| Adaptação ao novo país 😄 | Pesquisar sobre o destino e adiantar burocracias ≥ 6 meses antes (ex: moradia). Rotina | Crescimento pessoal, rotina e resiliência | Solidão\*, saudade e choque cultural |
+| Experiência científica 🎓 | Foco, mas aberto a colaborações. Saia da zona de conforto (reuniões e eventos) | Networking, metodologias, papers e eventos | Novos processos\* e pressão |
+| Experiência cultural 🎉 | Não tenha medo e se organize para ter lazer, mas mantendo o foco nos deveres | Cultura, diversão e aprendizado | Produtividade\* e gastos extras |
+| Retorno ao Brasil 🇧🇷 | Auto-reflexão (sem arrependimentos; muitas histórias!) | Transformação e impacto na vida | Rotina e “choque reverso" |
+{% include table_end.html %}
 
 ## Checklist final: preparando as malas com tudo em dia!
 
@@ -561,22 +512,3 @@ novas histórias, aprendizados e uma nova versão de si mesmo.</mark>
 | CSHL     | Cold Spring Harbor Laboratory |
 | CAPES    | Coordenação de Aperfeiçoamento de Pessoal de Nível Superior |
 | PI       | Principal Investigator |
-
-<!--Custom style for this post-->
-<style>
-.post-table td:nth-child(1) {
-  font-weight: bold;
-}
-
-.post-table td:nth-child(3) {
-  color: #2e7d32;
-}
-
-.post-table td:nth-child(4) {
-  color: #d32f2f;
-}
-
-.post-table tr:last-child td {
-  border-bottom: none;
-}
-</style>

@@ -1,0 +1,36 @@
+{% comment %}
+  Quadro ou tabela, numerados, com legenda acima e fonte abaixo (como na ABNT).
+    Quadro: compara textos e rótulos; tem linhas em todos os lados.
+    Tabela: traz números; tem só os traços de cima, do cabeçalho e de baixo.
+  (O box, texto à parte sem número, é outra coisa: box_start.html.)
+  Abre com table_start.html e fecha com table_end.html; entre os dois, uma
+  tabela em Markdown.
+
+    {% include table_start.html kind="quadro" n="1" title="Etapas de um intercâmbio"
+       own=true note="Contras marcados com * podem ser evitados." %}
+    | Etapa | Prós | Contras |
+    |-------|------|---------|
+    | Planejamento | Segurança | Ansiedade* |
+    {% include table_end.html %}
+
+  kind:  "quadro" ou "tabela" (padrão).
+  n:     número. Dá o endereço #quadro1 ou #tabela1, para links no texto:
+         veja o [Quadro 1](#quadro1). Quadros e tabelas têm numeração própria.
+  title: legenda, acima do quadro ou da tabela.
+  note:  texto da linha "Nota", abaixo da fonte (opcional).
+  Fonte: os mesmos parâmetros de figure.html (cite, source, own, ai, adapted,
+         based_on, license), com part no lugar de fig: part="tab. 2" ou
+         part="quadro 1" diz de qual tabela ou quadro do estudo ela veio.
+{% endcomment %}
+{%- assign table_kind = include.kind | default: "tabela" | downcase -%}
+{%- assign table_masculine = false -%}
+{%- if table_kind == "quadro" %}{% assign table_label = "Quadro" %}{% assign table_masculine = true %}{% else %}{% assign table_kind = "tabela" %}{% assign table_label = "Tabela" %}{% endif -%}
+{%- include source_line.html cite=include.cite part=include.part adapted=include.adapted based_on=include.based_on source=include.source own=include.own ai=include.ai license=include.license license_url=include.license_url masculine=table_masculine -%}
+{%- capture table_foot -%}
+  {%- if source_line != "" %}<b>Fonte</b>: {{ source_line }}{% endif -%}
+  {%- if include.note %}{% if source_line != "" %}<br>{% endif %}<b>Nota</b>: {{ include.note | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif -%}
+{%- endcapture -%}
+{%- if include.n %}{% assign table_id = table_kind | append: include.n %}{% else %}{% assign table_id = nil %}{% endif %}
+<div class="post-table post-{{ table_kind }}"{% if table_id %} id="{{ table_id }}"{% endif %} role="figure"{% if table_id %} aria-labelledby="{{ table_id }}-legenda"{% endif %} markdown="1">
+<p class="table-caption"{% if table_id %} id="{{ table_id }}-legenda"{% endif %}><b>{{ table_label }}{% if include.n %} {{ include.n }}{% endif %}</b>{% if include.title %}: {{ include.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}</p>
+

@@ -276,11 +276,19 @@ Mais texto.
 Inside a box the text is ordinary article text. A box is short and on one
 subject, so it has no headings (`##`, `###`...): a subheading in the draft
 becomes a bold line on its own. If a box needs real sections, say in the
-report that it may work better as a section of the article. A box has no number, caption or anchor, and the text doesn't
-point to it. A
-mention like "veja o Quadro 1" or "veja o box" pointing to a box comes out;
-list the change. Real quadros and tables (a grid of text or numbers) are
-not boxes.
+report that it may work better as a section of the article. A box has no
+number, caption or anchor, and the text doesn't point to it: a mention like
+"veja o Quadro 1" or "veja o box" pointing to a box comes out; list the
+change.
+
+A table in the draft is not a box. It becomes a quadro (text and labels,
+closed grid) or a tabela (numbers, open sides), numbered separately, with
+`table_start.html` and `table_end.html` around the Markdown table the
+converter writes. Their options are documented at the top of
+`_includes/table_start.html`: `kind`, `n`, `title` (the caption, above),
+`note`, and the same source options as figures, with `part="tab. 2"`
+instead of `fig`. A mention in the text links to it: `veja o [Quadro
+1](#quadro1)`, `veja a [Tabela 1](#tabela1)`.
 
 ### 9. Check
 

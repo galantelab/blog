@@ -1,0 +1,57 @@
+{% comment %}
+  Linha "Fonte" de figuras, quadros e tabelas (figure.html e table_start.html).
+  Não escreve nada: deixa o texto, com licença e ponto final, em source_line
+  (vazio se não houver fonte). Os parâmetros são os de figure.html:
+    cite, part ("fig. 4", "tab. 2"), adapted, based_on, source, own, ai,
+    license, license_url
+  masculine=true: "Adaptado de" (quadro), em vez de "Adaptada de" (figura, tabela).
+{% endcomment %}
+{%- assign src_source = "" -%}
+{%- if include.masculine %}{% assign src_adapted = "Adaptado de " %}{% else %}{% assign src_adapted = "Adaptada de " %}{% endif -%}
+{%- if include.cite -%}
+  {%- capture src_cite %}{% cite include.cite %}{% endcapture -%}
+  {%- comment -%} "(SMITH et al., 2024)" vira "Smith et al. (2024, fig. 4)" {%- endcomment -%}
+  {%- assign src_plain = src_cite | strip_html | strip | remove_first: "(" | remove: ")" -%}
+  {%- assign src_year = src_plain | split: ", " | last -%}
+  {%- assign src_tail = ", " | append: src_year -%}
+  {%- assign src_people = src_plain | remove: src_tail | split: "; " -%}
+  {%- capture src_names -%}
+    {%- for person in src_people -%}
+      {%- unless forloop.first %}{% if forloop.last %} e {% else %}, {% endif %}{% endunless -%}
+      {%- assign src_words = person | split: " " -%}
+      {%- for word in src_words -%}
+        {%- unless forloop.first %}{{ " " }}{% endunless -%}
+        {%- assign low = word | downcase -%}
+        {%- assign src_start = low | slice: 0, 2 -%}
+        {%- if low == "et" or low == "al." or low == "de" or low == "da" or low == "do" or low == "dos" or low == "das" or low == "e" or low == "of" -%}
+          {{ low }}
+        {%- elsif src_start == "mc" or src_start == "d’" or src_start == "d'" -%}
+          {{ src_start | capitalize }}{{ low | remove_first: src_start | capitalize }}
+        {%- else -%}
+          {%- assign src_parts = word | split: "-" -%}
+          {%- for part in src_parts %}{% unless forloop.first %}-{% endunless %}{{ part | capitalize }}{% endfor -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- capture src_link -%}
+    <a class="citation" href="#{{ include.cite }}">{{ src_names }} ({{ src_year }}{% if include.part %}, {{ include.part }}{% endif %})</a>
+  {%- endcapture -%}
+  {%- if include.based_on -%}
+    {%- comment -%} Obra nova dos autores: "Elaboração própria [com auxílio de IA], baseada em ..." {%- endcomment -%}
+    {%- capture src_own %}{% include credit.html source=include.source ai=include.ai own=true %}{% endcapture -%}
+    {%- assign src_source = src_own | strip | append: ", baseada em " | append: src_link -%}
+  {%- else -%}
+    {%- capture src_source %}{% include credit.html html=src_link ai=include.ai %}{% endcapture -%}
+    {%- if include.adapted %}{% assign src_source = src_adapted | append: src_source %}{% endif -%}
+  {%- endif -%}
+{%- elsif include.source or include.ai or include.own -%}
+  {%- capture src_source %}{% include credit.html source=include.source ai=include.ai own=include.own %}{% endcapture -%}
+  {%- if include.adapted %}{% assign src_source = src_adapted | append: src_source %}{% endif -%}
+{%- endif -%}
+{%- assign src_source = src_source | strip -%}
+{%- capture src_licence %}{% include license.html license=include.license license_url=include.license_url %}{% endcapture -%}
+{%- capture src_end -%}{{ src_source }}{{ src_licence | strip }}{%- endcapture -%}
+{%- assign src_last = src_end | strip_html | slice: -1 -%}
+{%- if src_end != "" and src_last != "." %}{% assign src_end = src_end | append: "." %}{% endif -%}
+{%- assign source_line = src_end -%}

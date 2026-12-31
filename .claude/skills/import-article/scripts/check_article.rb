@@ -209,6 +209,18 @@ body.each_line.with_index(1) do |line, i|
   warnings << "linha #{i} do texto: \"artigo\" parece se referir a um trabalho publicado; no blog, use \"estudo\""
 end
 
+# Quadros e tabelas: número, link e fechamento
+tables = body.scan(/table_start\.html([^%]*)%\}/).flatten.map do |args|
+  kind = args[/\bkind="(quadro|tabela)"/, 1] || "tabela"
+  n = args[/\bn="(\d+)"/, 1]
+  "#{kind}#{n}" if n
+end.compact
+body.scan(/\]\(#((?:quadro|tabela)\d+)\)/).flatten.uniq.each do |id|
+  errors << "link para ##{id}, mas não há #{id.sub(/\d+/, ' \\0').capitalize}" unless tables.include?(id)
+end
+errors << "#{body.scan(/table_start\.html/).size} table_start.html e #{body.scan(/table_end\.html/).size} table_end.html: cada quadro ou tabela precisa abrir e fechar" if body.scan(/table_start\.html/).size != body.scan(/table_end\.html/).size
+warnings << "tabela em HTML (<table>): use table_start.html com uma tabela em Markdown" if body =~ /<table/
+
 # Box: sem número e sem link (o texto não aponta para ele)
 errors << "box_start.html com n=: o box não tem número; deixe só o title" if body =~ /box_start\.html[^%]*\bn="/
 warnings << "link para um box (#box...): o box não tem endereço; tire o link" if body =~ /\]\(#box/
