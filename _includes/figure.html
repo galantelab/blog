@@ -37,6 +37,15 @@
   Tamanho: width="70%" deixa a figura (imagem e legenda) com 70% da largura do
   texto. No celular ela não fica menor que 320px (ou a tela toda), para continuar legível.
 
+  Lugar na página (só no computador; no celular e na impressão a figura fica
+  na coluna de texto):
+    layout="wide"    mais larga que o texto
+    layout="full"    a largura da página (use só imagens grandes, de boa resolução)
+    layout="left"    ao lado do texto, à esquerda, com o texto correndo ao lado;
+    layout="right"   o mesmo, à direita. Coloque o include antes do parágrafo
+                     que a figura acompanha.
+  Com layout, width é ignorado.
+
   Licença: as Creative Commons ganham o link sozinhas, em qualquer versão
   ("CC BY 4.0", "CC BY 2.5", "CC BY-SA 3.0 BR"). Para outras, informe o endereço:
     license="Nome da licença" license_url="https://..."
@@ -47,7 +56,7 @@
     {% endcapture %}
     {% include figure.html n="2" img="posts/nome-do-artigo/fig-2.png" caption=caption cite="smith2024" %}
 
-  n, alt, caption, fig, adapted, based_on, own, ai, license e width são opcionais. Com n="1", a figura
+  n, alt, caption, fig, adapted, based_on, own, ai, license, width e layout são opcionais. Com n="1", a figura
   ganha o endereço #fig1, para links no texto: [Figura 1](#fig1).
   Sem source, cite, own nem ai, a figura fica sem a linha "Fonte".
   Capa do artigo: o crédito vai no cabeçalho do post, do mesmo jeito:
@@ -60,7 +69,9 @@
 {%- assign fig_part = nil -%}
 {%- if include.fig %}{% assign fig_part = "fig. " | append: include.fig %}{% endif -%}
 {%- include source_line.html cite=include.cite part=fig_part adapted=include.adapted based_on=include.based_on source=include.source own=include.own ai=include.ai license=include.license license_url=include.license_url -%}
-<figure class="post-figure"{% if include.n %} id="fig{{ include.n }}"{% endif %}{% if include.width %} style="width: {{ include.width | remove: "%" | strip }}%; min-width: min(100%, 320px);"{% endif %}>
+{%- assign fig_layout = nil -%}
+{%- if include.layout == "wide" or include.layout == "full" or include.layout == "left" or include.layout == "right" %}{% assign fig_layout = include.layout %}{% endif -%}
+<figure class="post-figure{% if fig_layout %} layout-{{ fig_layout }}{% endif %}"{% if include.n %} id="fig{{ include.n }}"{% endif %}{% if include.width and fig_layout == nil %} style="width: {{ include.width | remove: "%" | strip }}%; min-width: min(100%, 320px);"{% endif %}>
   <img src="{{ site.baseurl }}/assets/images/{{ include.img }}" alt="{{ include.alt | default: "" | escape }}">
   {%- if include.n or include.caption or source_line != "" %}
   <figcaption>

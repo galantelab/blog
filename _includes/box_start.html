@@ -17,9 +17,12 @@
   Dentro do box, o texto é igual ao do artigo. O box é curto e trata de um só
   assunto: não tem subtítulos (##, ###...). Se precisar separar partes, use uma
   linha em negrito; se precisar de seções, o assunto pede uma seção do artigo.
+  layout: "left" ou "right" põe o box ao lado do texto, no computador, com
+         letra um pouco menor; o texto corre ao lado. Coloque o include antes
+         do parágrafo que o box acompanha. No celular, ele fica no texto.
   O título também dá nome ao <aside> (aria-label): leitores de tela anunciam o
   box como um conteúdo complementar com esse nome.
 {% endcomment %}
-<aside class="article-box"{% if include.title %} aria-label="{{ include.title | markdownify | strip_html | strip | escape }}"{% endif %} markdown="1">
+<aside class="article-box{% if include.layout == "left" or include.layout == "right" %} layout-{{ include.layout }}{% endif %}"{% if include.title %} aria-label="{{ include.title | markdownify | strip_html | strip | escape }}"{% endif %} markdown="1">
 {% if include.title %}<p class="box-title"><strong>{{ include.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</strong></p>
 {% endif %}

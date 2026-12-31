@@ -18,6 +18,8 @@
          veja o [Quadro 1](#quadro1). Quadros e tabelas têm numeração própria.
   title: legenda, acima do quadro ou da tabela.
   note:  texto da linha "Nota", abaixo da fonte (opcional).
+  layout: "wide" deixa o quadro ou a tabela mais largo que o texto, no
+         computador (para muitas colunas); no celular, ele rola para o lado.
   Fonte: os mesmos parâmetros de figure.html (cite, source, own, ai, adapted,
          based_on, license), com part no lugar de fig: part="tab. 2" ou
          part="quadro 1" diz de qual tabela ou quadro do estudo ela veio.
@@ -31,6 +33,6 @@
   {%- if include.note %}{% if source_line != "" %}<br>{% endif %}<b>Nota</b>: {{ include.note | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif -%}
 {%- endcapture -%}
 {%- if include.n %}{% assign table_id = table_kind | append: include.n %}{% else %}{% assign table_id = nil %}{% endif %}
-<div class="post-table post-{{ table_kind }}"{% if table_id %} id="{{ table_id }}"{% endif %} role="figure"{% if table_id %} aria-labelledby="{{ table_id }}-legenda"{% endif %} markdown="1">
+<div class="post-table post-{{ table_kind }}{% if include.layout == "wide" %} layout-wide{% endif %}"{% if table_id %} id="{{ table_id }}"{% endif %} role="figure"{% if table_id %} aria-labelledby="{{ table_id }}-legenda"{% endif %} markdown="1">
 <p class="table-caption"{% if table_id %} id="{{ table_id }}-legenda"{% endif %}><b>{{ table_label }}{% if include.n %} {{ include.n }}{% endif %}</b>{% if include.title %}: {{ include.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}</p>
 

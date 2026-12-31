@@ -1794,6 +1794,70 @@ html:not(.js) .theme-toggle,
   }
 }
 
+/* Saídas da coluna de texto (layout= em figure.html, table_start.html e
+   box_start.html). No computador, o artigo fica entre duas colunas vazias de
+   25% da largura do texto (mais 7,5px), e os elementos avançam sobre elas:
+     wide:  mais largo que o texto, até a metade das colunas laterais
+     full:  a largura da página, de uma coluna lateral à outra
+     left, right: ao lado do texto, quase todo na coluna lateral, com o texto
+            correndo ao lado (como o box-lateral da Pesquisa FAPESP)
+   Abaixo de 1200px e na impressão, tudo volta para a coluna de texto. */
+@media screen and (min-width: 1200px) {
+  .article-post .layout-wide {
+    width: auto;
+    max-width: none;
+    margin-right: calc(-12.5% - 3.75px);
+    margin-left: calc(-12.5% - 3.75px);
+  }
+
+  .article-post .layout-full {
+    width: auto;
+    max-width: none;
+    margin-right: calc(-25% - 7.5px);
+    margin-left: calc(-25% - 7.5px);
+  }
+
+  .article-post .layout-wide img,
+  .article-post .layout-full img {
+    width: 100%;
+  }
+
+  .article-post .layout-left,
+  .article-post .layout-right {
+    width: 250px;
+    min-width: 0;
+    max-width: none;
+    margin-top: 6px;
+    margin-bottom: 16px;
+  }
+
+  .article-post .layout-left {
+    float: left;
+    margin-right: 24px;
+    margin-left: calc(-25% - 7.5px);
+  }
+
+  .article-post .layout-right {
+    float: right;
+    margin-right: calc(-25% - 7.5px);
+    margin-left: 24px;
+  }
+
+  /* O box ao lado é estreito: letra um pouco menor, mesma fonte do texto */
+  .article-post .article-box.layout-left,
+  .article-post .article-box.layout-right {
+    padding: 16px 18px;
+    font-size: 0.9em;
+    line-height: 1.5;
+  }
+
+  /* Uma nova seção começa abaixo do que estiver ao lado */
+  .article-post h2,
+  .article-post h3 {
+    clear: both;
+  }
+}
+
 /* Etiqueta "Nossa pesquisa" nos cartões (_includes/group_tag.html) */
 .group-tag {
   display: inline-block;
