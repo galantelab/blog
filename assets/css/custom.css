@@ -227,13 +227,24 @@ figcaption,
   min-width: 100%;
 }
 
+/* Espaço acima e abaixo de figuras, quadros, tabelas e boxes: o mesmo que se
+   vê entre dois parágrafos. Ali, o espaço visível é a margem (1,5rem) mais a
+   folga da altura da linha acima e abaixo do texto (cerca de 0,3em de cada
+   lado). Ao lado de uma figura só há a folga de um lado; a figura completa
+   com a outra */
+.article-post .post-figure,
+.article-post .post-table,
+.article-post .article-box {
+  margin-top: calc(1.5rem + 0.3em);
+  margin-bottom: calc(1.5rem + 0.3em);
+}
+
 /* Quadros e tabelas (_includes/table_start.html), como na ABNT: legenda acima,
    fonte e nota abaixo. Quadro (textos): linhas em todos os lados. Tabela
    (números): só os traços de cima, do cabeçalho e de baixo. A tabela larga
    rola para o lado no celular, sem empurrar a página */
 .post-table {
   max-width: 100%;
-  margin: 32px 0;
   overflow-x: auto;
 }
 
@@ -1773,7 +1784,6 @@ html:not(.js) .theme-toggle,
 /* Box: texto à parte dentro do artigo (_includes/box_start.html), sem número
    nem legenda. O título, em negrito, é a primeira linha da caixa */
 .article-box {
-  margin: 32px 0;
   padding: 20px 24px;
   border-left: 4px solid var(--accent);
   border-radius: var(--radius);
@@ -1829,7 +1839,8 @@ html:not(.js) .theme-toggle,
     width: 250px;
     min-width: 0;
     max-width: none;
-    margin-top: 6px;
+    /* começa na altura da primeira linha do parágrafo ao lado */
+    margin-top: 0.3em;
     margin-bottom: 16px;
   }
 
@@ -1863,10 +1874,12 @@ html:not(.js) .theme-toggle,
     line-height: 1.5;
   }
 
-  /* Títulos e texto correm ao lado de um elemento lateral, como na
-     Pesquisa FAPESP. Figuras, quadros, tabelas e boxes começam abaixo dele:
-     um largo o cobriria, um centralizado ficaria espremido, e dois laterais
-     espremeriam o texto entre eles */
+  /* Só o texto corre ao lado de um elemento lateral. Começam abaixo dele:
+     uma nova seção (o elemento não invade a seção seguinte), e figuras,
+     quadros, tabelas e boxes (um largo o cobriria, um centralizado ficaria
+     espremido, e dois laterais espremeriam o texto entre eles) */
+  .article-post h2,
+  .article-post h3,
   .article-post .post-figure,
   .article-post .post-table,
   .article-post .article-box {
