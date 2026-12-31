@@ -254,6 +254,23 @@ image_ai: [ "Gemini" ]
   part, which becomes `cite`/`fig`, `source`, `own`, `ai`, `based_on`,
   `adapted` and `license`. Long captions go in a `{% capture caption %}`
   block. Every figure needs `alt`: describe what the image shows, briefly.
+- **Position (`layout`):** you choose it, as a suggestion listed in the
+  report, following the guide (section 8.1). A comment from the author
+  asking for a position wins, unless it breaks a rule below; then say why.
+  - No `layout` (in the column, optionally smaller with `width`): most
+    figures.
+  - `wide`: charts and diagrams with detail. `full`: panoramas and large
+    diagrams with many labels.
+  - `left` or `right`: photos and figures that are portrait, nearly square
+    or small. Never a diagram with small labels: it would be hard to read.
+    Look at the pixel sizes in the manifest and at the image itself.
+  - A side figure goes right after the section's heading or right before
+    the paragraph it goes with, never right before a heading (a new
+    section starts below it, leaving a gap). It needs enough text beside
+    it: two paragraphs or more before the next heading or the next figure.
+    Move the include if needed and list the move.
+  - Text that says "a figura abaixo", "acima" or "ao lado" becomes "a
+    Figura N" (the position changes with the screen); list the change.
 
 ### 8. Boxes
 
@@ -279,7 +296,9 @@ becomes a bold line on its own. If a box needs real sections, say in the
 report that it may work better as a section of the article. A box has no
 number, caption or anchor, and the text doesn't point to it: a mention like
 "veja o Quadro 1" or "veja o box" pointing to a box comes out; list the
-change.
+change. A short box (up to about 60 words) can take `layout="left"` or
+`layout="right"`, with the same placement rules as side figures; a longer
+one stays in the column.
 
 A table in the draft is not a box. It becomes a quadro (text and labels,
 closed grid) or a tabela (numbers, open sides), numbered separately, with
@@ -288,7 +307,10 @@ converter writes. Their options are documented at the top of
 `_includes/table_start.html`: `kind`, `n`, `title` (the caption, above),
 `note`, and the same source options as figures, with `part="tab. 2"`
 instead of `fig`. A mention in the text links to it: `veja o [Quadro
-1](#quadro1)`, `veja a [Tabela 1](#tabela1)`.
+1](#quadro1)`, `veja a [Tabela 1](#tabela1)`. A table with many columns
+takes `layout="wide"`; tables never go beside the text, and `full` is not
+available. Colours and bold used to highlight columns come out (the blog
+styles the table); list the change.
 
 ### 9. Check
 
@@ -318,7 +340,8 @@ order, leaving out any that are empty:
    author, broken citation).
 3. **Avisos:** what needs a look.
 4. **Sugestões:** the description, the address, the temas, a new tema,
-   alt texts; each with its reason.
+   alt texts, and the position of each figure, box and table (`layout`);
+   each with its reason.
 5. **Edições no texto:** every change, as "antes → depois".
 6. **Perguntas para o autor:** always in Portuguese, ready to forward.
 7. **Próximos passos:** what the editor needs to decide before you commit.

@@ -17,7 +17,7 @@ que a conversão saia certa, siga as recomendações da
 5. [Artigo sobre um estudo do grupo](#5-artigo-sobre-um-estudo-do-grupo)
 6. [O texto](#6-o-texto)
 7. [Citações e referências](#7-citações-e-referências)
-8. [Figuras](#8-figuras)
+8. [Figuras, quadros e tabelas](#8-figuras-quadros-e-tabelas)
 9. [Capa](#9-capa)
 10. [Seu perfil de autor](#10-seu-perfil-de-autor)
 11. [Checklist antes de enviar](#11-checklist-antes-de-enviar)
@@ -27,8 +27,8 @@ que a conversão saia certa, siga as recomendações da
 
 1. Escreva o artigo no Google Docs, seguindo a
    [seção 1.1](#11-como-preparar-o-documento).
-2. Coloque a capa no topo do documento e cada figura no lugar onde ela entra
-   no texto, com a legenda logo abaixo (veja as seções 8 e 9).
+2. Coloque a capa no topo do documento e cada figura, quadro ou tabela no
+   lugar onde ele entra no texto, com a legenda (veja as seções 8 e 9).
 3. Compartilhe o documento com os editores (acesso de edição ou de
    comentário) e envie também os **arquivos originais** da capa e das
    figuras: o Google Docs reduz a qualidade das imagens que ficam dentro do
@@ -76,8 +76,12 @@ Para a conversão sair certa:
 - **Figuras:** insira a imagem no texto (Inserir > Imagem), com a legenda logo
   abaixo, começando por "Figura 1:". Não use caixas de texto, desenhos
   (Inserir > Desenho) nem imagens lado a lado; se precisar de várias imagens
-  juntas, monte uma só.
-- **Tabelas:** use as tabelas do Google Docs, não uma imagem de tabela.
+  juntas, monte uma só. Os editores escolhem onde a figura aparece (na
+  coluna, mais larga ou ao lado do texto); se você tiver uma preferência,
+  diga num comentário (seção 8.1).
+- **Quadros e tabelas:** use as tabelas do Google Docs, não uma imagem de
+  tabela, com a legenda acima, começando por "Tabela 1:" ou "Quadro 1:", e a
+  fonte abaixo (seção 8.2).
 - **Cores:** só duas têm significado. Realce **amarelo** marca uma frase
   importante; realce **azul-claro** marca um box (seção 6). Não use outras
   cores de texto ou de fundo.
@@ -105,6 +109,8 @@ h3[id="12-um-exemplo-completo"] { break-before: page; }
 .gdoc .gd-yellow { background: #fff2cc; }
 .gdoc .gd-blue { background: #c9daf8; padding: 6pt 8pt; margin: 8pt 0; }
 .gdoc .gd-blue p { margin: 0 0 4pt; }
+.gdoc .gd-table { border-collapse: collapse; margin: 4pt 0 6pt; }
+.gdoc .gd-table th, .gdoc .gd-table td { border: 1px solid #9aa0a6; padding: 2pt 6pt; text-align: left; font-weight: normal; }
 .gdoc .gd-note { font: italic 8.5pt/1.3 'Noto Sans', sans-serif; color: #b3261e; margin: -2pt 0 8pt; }
 </style>
 <div class="gdoc">
@@ -129,6 +135,10 @@ h3[id="12-um-exemplo-completo"] { break-before: page; }
 <p>Genes ortólogos são versões de um mesmo gene em espécies diferentes, herdadas de um ancestral comum.</p>
 </div>
 <p class="gd-note">↑ realce azul-claro em todo o box, do título ao fim</p>
+<p>Tabela 1: Genomas dos dois ETs.</p>
+<table class="gd-table"><tr><th>Genoma</th><th>Tamanho (bilhões de pares de bases)</th><th>Genes</th></tr><tr><td>ET de Varginha</td><td>2,8</td><td>19.400</td></tr><tr><td>ET Bilu</td><td>2,9</td><td>19.850</td></tr></table>
+<p>Fonte: Bilu et al. (2026, tab. 1).</p>
+<p class="gd-note">↑ tabela do Google Docs: legenda acima, fonte abaixo</p>
 <p class="gd-h2">Referências</p>
 <p>Bilu, E. T. et al. Shared XXX gene in two extraterrestrial genomes. Journal of Imaginary Genomics, 2026. DOI: 10.0000/exemplo.2026.001</p>
 </div>
@@ -149,7 +159,12 @@ Na conversão:
 - **(Bilu et al., 2026)** vira uma citação com link para a referência
   completa, no padrão da ABNT, gerada a partir do DOI.
 - **A frase em amarelo** aparece realçada; **o bloco em azul-claro** vira um
-  box, com o título em negrito; **a Figura 1** ganha a legenda e o crédito "Elaboração própria".
+  box, com o título em negrito; **a Figura 1** ganha a legenda e o crédito
+  "Elaboração própria"; os editores escolhem a posição dela pelas regras da
+  seção 8.1 (uma árvore com rótulos fica na coluna ou mais larga).
+- **A Tabela 1** traz números, por isso é uma tabela e não um quadro (seção
+  8.2): fica só com os traços de cima, do cabeçalho e de baixo, com a
+  legenda acima e a fonte abaixo.
 
 ## 2. Antes de escrever
 
@@ -236,7 +251,10 @@ Não é preciso colocar no texto um link para o estudo completo.
   é curto e trata de um só assunto: se precisar separar partes, use uma linha
   em negrito; se precisar de seções com subtítulos, o assunto merece uma
   seção do artigo. O box não tem número, e o texto não precisa apontar para
-  ele. No blog, ele aparece em uma caixa cinza, com o título em negrito.
+  ele. No blog, ele aparece em uma caixa cinza, com o título em negrito. Um
+  box curto (até umas 60 palavras) pode ficar ao lado do texto, no
+  computador (seção 8.1). Box, quadro e tabela são coisas diferentes: veja a
+  seção 8.2.
 - **Links:** escreva o link sobre as palavras que o descrevem ("veja a
   [página do projeto](https://...)"), não "clique aqui".
 - **Tamanho:** a maioria dos artigos do blog leva de 3 a 10 minutos de
@@ -256,7 +274,7 @@ endereço.
 Prefira estudos revisados por pares e fontes originais. Toda afirmação
 importante deve ter uma referência.
 
-## 8. Figuras
+## 8. Figuras, quadros e tabelas
 
 Coloque cada figura no documento, no lugar onde ela entra, com a legenda
 logo abaixo, começando por "Figura 1:", "Figura 2:"... Na última frase da
@@ -291,6 +309,75 @@ informações:
 - **Nunca use:** imagens encontradas em buscadores sem licença clara, fotos
   de bancos pagos (iStock, Shutterstock), fotos de imprensa ou capturas de
   tela de sites de terceiros.
+
+### 8.1 Onde a figura aparece
+
+No computador, o artigo tem uma coluna de texto com espaço livre dos dois
+lados, e a figura pode ocupar esse espaço, como numa revista. Há cinco
+posições:
+
+![Cinco esquemas de página: figura centralizada na coluna de texto; figura mais larga que o texto; figura da largura da página; figura à esquerda com o texto à direita; figura à direita com o texto à esquerda](imagens/posicoes-das-figuras.svg)
+
+- **Na coluna** (o padrão): centralizada, na largura do texto ou menor. Serve
+  para a maioria das figuras.
+- **Larga:** mais larga que o texto. Para gráficos e esquemas com detalhes.
+- **Página inteira:** da largura da página. Para imagens panorâmicas e
+  esquemas grandes, com muitos rótulos.
+- **Ao lado, à esquerda ou à direita:** a figura fica ao lado, e o texto
+  corre em volta. Para fotos e figuras em formato retrato, quase quadradas
+  ou pequenas. Ela ocupa a coluna lateral e cerca de um quarto do texto, e
+  esse tamanho é sempre o mesmo, para o blog ter um visual único.
+
+A regra prática: **figura em pé, quase quadrada ou pequena vai ao lado;
+figura deitada, gráfico ou esquema com rótulos pequenos vai na coluna, larga
+ou em página inteira.** Um esquema com rótulos pequenos não vai ao lado:
+ficaria difícil de ler.
+
+Para a figura ao lado:
+
+- Coloque-a logo depois do subtítulo da seção ou logo antes do parágrafo que
+  ela acompanha, nunca logo antes de um subtítulo: uma seção nova sempre
+  começa abaixo da figura.
+- Deixe texto suficiente para correr ao lado dela, de preferência dois
+  parágrafos ou mais.
+
+No texto, escreva "veja a Figura 1", e não "a figura abaixo" ou "ao lado": a
+posição muda com o tamanho da tela. No celular e em telas menores, todas as
+figuras ficam na coluna de texto, uma abaixo da outra.
+
+Os editores escolhem a posição de cada figura seguindo estas regras. Se você
+tiver uma preferência, diga num comentário do Google Docs, junto da figura.
+Exemplos no blog:
+[página inteira](https://blog.galanteslab.com.br/genes-do-hipotireoidismo-congenito/#fig3)
+e [larga](https://blog.galanteslab.com.br/genes-do-hipotireoidismo-congenito/#fig1)
+no artigo sobre hipotireoidismo congênito; ao lado, nos artigos sobre
+[retrocópias e microRNAs](https://blog.galanteslab.com.br/retrocopias-e-micrornas/#fig1)
+e sobre [intercâmbio acadêmico](https://blog.galanteslab.com.br/intercambio-academico/#fig3).
+
+### 8.2 Quadros, tabelas e boxes
+
+O blog segue a ABNT e separa três tipos de conteúdo à parte do texto, como
+mostra o quadro a seguir (ele mesmo um quadro):
+
+| | Tabela | Quadro | Box |
+|---|---|---|---|
+| O que traz | Números: dados, resultados, contagens | Textos e rótulos: comparações, etapas, definições | Uma explicação que o leitor pode pular sem perder o fio |
+| Aparência | Só os traços de cima, do cabeçalho e de baixo | Linhas em todos os lados | Caixa cinza, com um título em negrito |
+| Número, legenda e fonte | Sim: "Tabela 1", legenda acima, fonte abaixo | Sim: "Quadro 1", legenda acima, fonte abaixo | Não: só um título, opcional |
+| No Google Docs | Tabela do Google Docs | Tabela do Google Docs | Linha "Box: título" e realce azul-claro (seção 6) |
+| Posição | Na coluna ou larga | Na coluna ou largo | Na coluna ou ao lado, se for curto |
+
+Tabelas e quadros têm numeração própria (Tabela 1, Tabela 2...; Quadro 1,
+Quadro 2...), separada da das figuras. Escreva a legenda acima, começando por
+"Tabela 1:" ou "Quadro 1:", e a fonte abaixo ("Fonte: ..."), como nas
+figuras; uma nota ("Nota: ...") pode vir depois da fonte. No texto, cite-os:
+"veja a Tabela 1". Não use cores nem negrito para destacar colunas: o blog dá
+o visual.
+
+Um quadro ou uma tabela com muitas colunas pode ficar **largo**, mais largo
+que o texto, no computador; no celular, ele rola para o lado. Quadros e
+tabelas nunca ficam ao lado do texto. Exemplo no blog: o
+[Quadro 1 do artigo sobre intercâmbio acadêmico](https://blog.galanteslab.com.br/intercambio-academico/#quadro1).
 
 ## 9. Capa
 
@@ -448,7 +535,9 @@ No primeiro artigo, envie também:
   explicados.
 - [ ] Toda citação no texto está na lista de referências, com DOI.
 - [ ] Cada figura no lugar certo, com legenda, fonte e, se for de terceiros,
-  licença.
+  licença; no texto, "a Figura 1", e não "a figura abaixo".
+- [ ] Quadros e tabelas como tabelas do Google Docs, com legenda acima e
+  fonte abaixo; boxes com a linha "Box: título" e o realce azul-claro.
 - [ ] Capa no topo do documento, no formato certo, com o crédito.
 - [ ] Arquivos originais da capa e das figuras enviados.
 - [ ] Documento compartilhado com os editores.
@@ -516,9 +605,16 @@ ajuste a capa para 730 × 383.
   `fig-1.png`, `fig-2.png`… na ordem do texto, todas em
   `assets/images/posts/<endereço>/`.
 - **Figuras:** `{% include figure.html %}`, com as opções explicadas no
-  começo de `_includes/figure.html`.
+  começo de `_includes/figure.html`. A posição é a opção `layout`: `wide`
+  (larga), `full` (página inteira), `left` ou `right` (ao lado); sem ela, a
+  figura fica na coluna (com `width` para ficar menor).
 - **Box:** `{% include box_start.html title="..." %}` … `{% include
-  box_end.html %}`, explicados no começo de `_includes/box_start.html`.
+  box_end.html %}`, explicados no começo de `_includes/box_start.html`. Um
+  box curto aceita `layout="left"` ou `layout="right"`.
+- **Quadros e tabelas:** `{% include table_start.html kind="tabela" n="1"
+  title="..." %}`, a tabela em Markdown e `{% include table_end.html %}`,
+  explicados no começo de `_includes/table_start.html`. Aceitam
+  `layout="wide"`.
 - **Citações:** `{% cite chave %}`, com a entrada em
   `_bibliography/references.bib` (gerada do DOI com `curl -LH "Accept:
   application/x-bibtex" https://doi.org/<DOI>`).
