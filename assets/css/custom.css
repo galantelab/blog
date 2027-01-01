@@ -1866,6 +1866,13 @@ html:not(.js) .theme-toggle,
     line-height: 1.5;
   }
 
+  /* No box ao lado, o texto começa logo abaixo do título, sem a linha em
+     branco do box na coluna (como no box-lateral da Pesquisa FAPESP) */
+  .article-post .article-box.layout-left .box-title,
+  .article-post .article-box.layout-right .box-title {
+    margin-bottom: 0;
+  }
+
   /* Só o texto corre ao lado de um elemento lateral. Começam abaixo dele:
      uma nova seção (o elemento não invade a seção seguinte), e figuras,
      quadros, tabelas e boxes (um largo o cobriria, um centralizado ficaria
