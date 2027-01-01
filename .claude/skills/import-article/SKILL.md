@@ -179,9 +179,10 @@ curl -s https://api.crossref.org/works/<DOI>
 - `message.author`: if any author is a lab member (compare with the
   `citation_name` entries in `_data/authors.yml`; Pedro A. F. Galante leads
   the group), the article explains a study of the group: set
-  `paper: <key>` and `tags: [ "nossa-pesquisa" ]` (the page Nossa pesquisa
-  lists posts by this tag; the check fails if one comes without the other).
-  Then the text needs no link to the full study. Add the
+  `paper: <key>`. Don't write `tags:`: the plugin `_plugins/auto_tags.rb`
+  adds the `nossa-pesquisa` tag (used by the page Nossa pesquisa) from
+  `paper:`, and an `autor-<id>` tag from `author:`; the check fails on
+  either tag written by hand. Then the text needs no link to the full study. Add the
   journal's full name to that `.bib` entry as `journal_full` (Crossref's
   `message.container-title`, e.g. `journal_full = "Molecular and Cellular
   Endocrinology"`), and the check fails without it. `journal` keeps the ISO 4
@@ -206,7 +207,6 @@ description: >-
 author: fferreira
 categories: [ "Doenças genéticas", "Genômica" ]
 paper: brust2027
-tags: [ "nossa-pesquisa" ]
 image: assets/images/posts/<endereço>/cover.jpg
 image_ai: [ "Gemini" ]
 ---

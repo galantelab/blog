@@ -107,7 +107,7 @@ post_class: post-template
         {%- assign author_text = author.description | strip | truncatewords: 40 -%}
         {%- assign author_last = author_text | slice: -1 -%}
         {%- unless author_last == "." or author_last == "!" or author_last == "?" or author_last == "…" %}{% assign author_text = author_text | append: "." %}{% endunless %}
-        <p>{{ author_text }}{% if author_page %} <a href="{{ author_page.url | relative_url }}">Ver perfil e artigos</a>{% endif %}</p>
+        <p>{{ author_text }}{% if author_page %} <a href="{{ author_page.url | remove: "index.html" | relative_url }}">Ver perfil e artigos</a>{% endif %}</p>
         {% include author_profiles.html %}
       </div>
     </section>

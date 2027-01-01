@@ -2,8 +2,8 @@
 # - temas (categories:) contra _data/topics.yml;
 # - estudo do grupo (paper:): cada chave precisa existir em _bibliography/references.bib;
 #   a entrada precisa do nome completo da revista (journal_full), que a caixa
-#   do topo do artigo e a página Nossa pesquisa mostram; paper: e
-#   tags: [ "nossa-pesquisa" ] andam juntos (a página lista os posts pela tag);
+#   do topo do artigo e a página Nossa pesquisa mostram. A tag nossa-pesquisa
+#   vem sozinha do paper: (_plugins/auto_tags.rb); escrita à mão, é um erro;
 # - imagens: a capa (image:) e as figuras (img="...") precisam existir e ficar na
 #   pasta do artigo, assets/images/posts/<nome do arquivo sem a data>/.
 # Roda no GitHub Actions; se houver erro, o site não é publicado.
@@ -47,9 +47,12 @@ Dir.glob("_posts/*.md").sort.each do |path|
       errors << "#{path}: a figura #{file} não existe"
     end
   end
-  has_tag = Array(data["tags"]).include?("nossa-pesquisa")
-  errors << "#{path}: tem paper: mas falta tags: [ \"nossa-pesquisa\" ]" if data["paper"] && !has_tag
-  errors << "#{path}: tem a tag nossa-pesquisa mas não tem paper:" if has_tag && !data["paper"]
+  # Tags automáticas (_plugins/auto_tags.rb): nunca escritas à mão
+  Array(data["tags"]).each do |tag|
+    if tag == "nossa-pesquisa" || tag.to_s.start_with?("autor-")
+      errors << "#{path}: remova a tag #{tag}: ela vem sozinha do #{tag == "nossa-pesquisa" ? "paper:" : "author:"}"
+    end
+  end
   Array(data["paper"]).each do |key|
     next errors << "#{path}: paper \"#{key}\" não está em _bibliography/references.bib" unless bib_keys.include?(key.to_s)
     errors << "#{path}: o estudo \"#{key}\" precisa de journal_full (nome completo da revista) em _bibliography/references.bib" unless bib_entries[key.to_s].to_s =~ /^\s*journal_full\s*=/

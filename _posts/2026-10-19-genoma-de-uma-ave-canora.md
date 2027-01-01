@@ -8,7 +8,6 @@ description: >-
 author: lcoliveira
 categories: [ "Genômica", "Retrocópia", "Evolução" ]
 paper: formenti2026
-tags: [ "nossa-pesquisa" ]
 image: assets/images/posts/genoma-de-uma-ave-canora/cover.jpg
 image_ai: [ "Claude" ]
 ---

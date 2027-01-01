@@ -8,7 +8,6 @@ description: >-
 author: fferreira
 categories: [ "Evolução", "Neurociência", "Splicing alternativo" ]
 paper: boyau2025
-tags: [ "nossa-pesquisa" ]
 image: assets/images/posts/chumbo-cerebro-e-evolucao/cover.jpg
 image_ai: [ "Gemini" ]
 ---

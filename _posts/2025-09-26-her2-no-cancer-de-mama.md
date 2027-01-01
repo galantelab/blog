@@ -8,7 +8,6 @@ description: >-
 author: gguardia
 categories: [ "Câncer", "Splicing alternativo", "Medicina de precisão" ]
 paper: guardia2025
-tags: [ "nossa-pesquisa" ]
 image: assets/images/posts/her2-no-cancer-de-mama/cover.jpg
 image_ai: [ "ChatGPT" ]
 ---

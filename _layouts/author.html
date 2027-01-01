@@ -3,10 +3,14 @@ layout: default
 ---
 {% comment %}
   Página de autor. Para criar uma nova, copie um arquivo de pages/autores e troque
-  o id (o mesmo de "authors" em _config.yml), o nome e o endereço.
+  o id (o mesmo de _data/authors.yml, nos dois lugares: author_id e a tag
+  autor-<id> da paginação), o nome e o endereço. Os artigos vêm 12 por página
+  (jekyll-paginate-v2), pela tag autor-<id> que _plugins/auto_tags.rb põe nos
+  posts.
 {% endcomment %}
 {% assign author = site.data.authors[page.author_id] %}
-{% assign posts = site.posts | where: "author", page.author_id %}
+{% assign first = paginator.page | minus: 1 | times: paginator.per_page | plus: 1 %}
+{% assign last = first | plus: paginator.posts.size | minus: 1 %}
 
 <header class="author-header rounded">
   <img src="{{ site.baseurl }}/{{ author.avatar }}" alt="" width="160" height="160">
@@ -17,16 +21,20 @@ layout: default
   </div>
 </header>
 
-{% if posts.size > 0 %}
+{% if paginator.total_posts > 0 %}
 <section class="home-section">
-  <h2>Artigos publicados</h2>
+  <h2>Artigos publicados{% if paginator.page > 1 %}<span class="topic-page-number">, página {{ paginator.page }}</span>{% endif %}</h2>
+  <p class="home-count">{% if first == last %}{{ first }}{% else %}{{ first }}–{{ last }}{% endif %} de {{ paginator.total_posts }} {% if paginator.total_posts == 1 %}artigo{% else %}artigos{% endif %}</p>
   <div class="row">
-    {% for post in posts %}
+    {% for post in paginator.posts %}
     <div class="col-md-6 col-lg-4 mb-5">
       {% include postbox.html %}
     </div>
     {% endfor %}
   </div>
+  {% if paginator.total_pages > 1 %}
+  {% include pagination.html %}
+  {% endif %}
 </section>
 {% endif %}
 

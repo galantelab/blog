@@ -1,8 +1,8 @@
-{%- comment -%} Nome do autor, com link se ele tiver página em pages/autores {%- endcomment -%}
+{%- comment -%} Nome do autor, com link se ele tiver página em pages/autores. A página do autor é paginada, e a paginação dá a ela o endereço .../index.html: por isso o remove {%- endcomment -%}
 {%- assign link_author = site.data.authors[include.id] -%}
 {%- assign link_page = site.pages | where: "author_id", include.id | first -%}
 {%- if link_page and include.id -%}
-<a class="author-link" href="{{ link_page.url | relative_url }}">{{ link_author.display_name }}</a>
+<a class="author-link" href="{{ link_page.url | remove: "index.html" | relative_url }}">{{ link_author.display_name }}</a>
 {%- else -%}
 {{ link_author.display_name | default: site.author }}
 {%- endif -%}

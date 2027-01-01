@@ -14,11 +14,11 @@ pagination:
 paged_title: Nossa pesquisa
 ---
 {% comment %}
-  Gerada a partir dos posts com "paper:" e a tag nossa-pesquisa: cada artigo do
-  blog numa caixa, ao lado do estudo do grupo que ele explica, do mais recente
-  para o mais antigo. Nada a editar aqui; basta o post ter "paper: chave"
-  (chave do _bibliography/references.bib) e tags: [ "nossa-pesquisa" ]. Um não
-  vai sem o outro: .github/scripts/check_posts.rb confere antes de publicar.
+  Gerada a partir dos posts com "paper:": cada artigo do blog numa caixa, ao
+  lado do estudo do grupo que ele explica, do mais recente para o mais antigo.
+  Nada a editar aqui; basta o post ter "paper: chave" (chave do
+  _bibliography/references.bib): a tag nossa-pesquisa, que a paginação usa,
+  vem sozinha do paper: (_plugins/auto_tags.rb).
   Capa, título, autor e data vêm do post; o estudo (título, autores, revista,
   ano e link), do .bib, em linguagem simples (_includes/study_summary.html).
 {% endcomment %}

@@ -583,7 +583,6 @@ ajuste a capa para 730 × 383.
   author: lcoliveira
   categories: [ "Genômica", "Retrocópia", "Evolução" ]
   paper: formenti2026
-  tags: [ "nossa-pesquisa" ]
   image: assets/images/posts/genoma-de-uma-ave-canora/cover.jpg
   image_ai: [ "Claude" ]
   ---
@@ -591,8 +590,9 @@ ajuste a capa para 730 × 383.
 
   `author` é o identificador em `_data/authors.yml`; `categories`, os temas
   de `_data/topics.yml`; `paper`, a chave do estudo do grupo em
-  `_bibliography/references.bib`, sempre com `tags: [ "nossa-pesquisa" ]`,
-  que põe o artigo na página Nossa pesquisa. Crédito da capa: `image_own: true`,
+  `_bibliography/references.bib`, que põe o artigo na página Nossa pesquisa
+  (a tag `nossa-pesquisa`, que a paginação usa, vem sozinha do `paper:`, pelo
+  plugin `_plugins/auto_tags.rb`; não escreva tags à mão). Crédito da capa: `image_own: true`,
   `image_ai: [ ... ]` ou `image_source` com `image_license`.
 - **Estudo do grupo no .bib:** além da revista abreviada (`journal`), a
   entrada leva `journal_full`, o nome completo da revista (o `container-title`
@@ -630,5 +630,6 @@ docker run --rm -v "$PWD":/app -w /app ruby:2.7.2 ruby .github/scripts/check_pos
 
 A primeira confere o artigo novo (capa, créditos, licenças, descrição,
 citações, vocabulário); a segunda roda também no GitHub antes de cada
-publicação e confere temas, a capa e as figuras de todos os posts, e se cada
-`paper` tem a tag `nossa-pesquisa` e o `journal_full` no .bib.
+publicação e confere temas, a capa e as figuras de todos os posts, se cada
+`paper` tem o `journal_full` no .bib e se nenhum post escreve à mão as tags
+automáticas (`nossa-pesquisa`, `autor-<id>`).

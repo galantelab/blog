@@ -8,7 +8,6 @@ description: >-
 author: fferreira
 categories: [ "Doenças genéticas", "Genômica", "Bioinformática", "Medicina de precisão" ]
 paper: brust2027
-tags: [ "nossa-pesquisa" ]
 image: assets/images/posts/genes-do-hipotireoidismo-congenito/cover.jpg
 image_ai: [ "Gemini" ]
 ---

@@ -159,9 +159,11 @@ cited.uniq.reject { |k| k.start_with?("-") }.each do |k|
   errors << "citação \"#{k}\" não está em _bibliography/references.bib" unless keys.include?(k)
 end
 entries = bib.split(/^(?=@)/).map { |e| [e[/\A@\w+\{([^,\s]+),/, 1], e] }.to_h
-has_tag = Array(data["tags"]).include?("nossa-pesquisa")
-errors << "tem paper: mas falta tags: [ \"nossa-pesquisa\" ]" if data["paper"] && !has_tag
-errors << "tem a tag nossa-pesquisa mas não tem paper:" if has_tag && !data["paper"]
+# Tags automáticas (_plugins/auto_tags.rb): nunca escritas à mão
+Array(data["tags"]).each do |tag|
+  next unless tag == "nossa-pesquisa" || tag.to_s.start_with?("autor-")
+  errors << "remova a tag #{tag}: ela vem sozinha do #{tag == "nossa-pesquisa" ? "paper:" : "author:"}"
+end
 Array(data["paper"]).each do |k|
   next errors << "paper \"#{k}\" não está em _bibliography/references.bib" unless keys.include?(k.to_s)
   errors << "o estudo \"#{k}\" precisa de journal_full (nome completo da revista) em _bibliography/references.bib" unless entries[k.to_s].to_s =~ /^\s*journal_full\s*=/

@@ -6,7 +6,7 @@
     {% assign author = site.data.authors[item.author_id] %}
     {% assign posts = site.posts | where: "author", item.author_id %}
     <li>
-      <a href="{{ item.url | relative_url }}">
+      <a href="{{ item.url | remove: "index.html" | relative_url }}">
         <img src="{{ site.baseurl }}/{{ author.avatar }}" alt="" width="64" height="64" loading="lazy">
         <span>
           <strong>{{ author.display_name }}</strong>
