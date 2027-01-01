@@ -29,8 +29,6 @@ services:
       GEM_HOME: /srv/blog/.bundle/gems
       PATH: /srv/blog/.bundle/gems/bin:/usr/local/bin:/usr/bin:/bin
       BUNDLE_APP_CONFIG: /srv/blog/.bundle
-      # Evita a consulta à API do GitHub (jekyll-github-metadata)
-      PAGES_REPO_NWO: galantelab/blog
     command: >
       sh -c "bundle install &&
       exec bundle exec jekyll serve

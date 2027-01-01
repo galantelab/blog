@@ -17,10 +17,9 @@ cd "$repo"
 git ls-files -co --exclude-standard -z | xargs -0 cp --parents -t "$work"
 # Ruby 2.7 com o seu usuário, como o docker-compose.yml; as gems ficam em
 # .bundle/gems no blog e são reaproveitadas pelo servidor local.
-# PAGES_REPO_NWO: sem ele o jekyll-github-metadata não acha o repositório
 mkdir -p "$repo/.bundle/gems"
 docker run --rm -u "$(id -u):$(id -g)" -e HOME=/tmp -e GEM_HOME=/gems \
-  -e PATH=/gems/bin:/usr/local/bin:/usr/bin:/bin -e PAGES_REPO_NWO=galantelab/blog \
+  -e PATH=/gems/bin:/usr/local/bin:/usr/bin:/bin \
   -v "$repo/.bundle/gems":/gems -v "$work":/src -v "$out":/o -w /src ruby:2.7 \
   sh -c 'bundle install --quiet && bundle exec jekyll build --future -d /o'
 rm -rf "$work"

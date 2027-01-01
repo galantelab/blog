@@ -1,15 +1,22 @@
 source "https://rubygems.org"
 
-# If you want to use GitHub Pages, remove the "gem "jekyll"" above and
-# uncomment the line below. To upgrade, run `bundle update github-pages`.
-gem "github-pages", "~> 228", group: :jekyll_plugins
+# Jekyll puro, e não a gem github-pages: ela força o modo seguro (safe), que
+# não roda os plugins da pasta _plugins/. O site é gerado pelo nosso próprio
+# workflow (.github/workflows/jekyll.yml), e não pelo GitHub Pages, por isso a
+# lista de plugins permitidos do GitHub não se aplica. As versões são as que a
+# github-pages 228 fixava, para o site sair igual.
+gem "jekyll", "3.9.3"
+gem "kramdown", "2.3.2"
+gem "kramdown-parser-gfm", "1.1.0"
+gem "liquid", "4.0.4"
+gem "rouge", "3.26.0"
+gem "jekyll-sass-converter", "1.5.2"
 
-# If you have any plugins, put them here!
 group :jekyll_plugins do
-  gem "jekyll-feed"
-  gem "jekyll-sitemap"
-  gem "jekyll-paginate-v2"
-  gem "jekyll-seo-tag"
+  gem "jekyll-feed", "0.15.1"
+  gem "jekyll-sitemap", "1.4.0"
+  gem "jekyll-paginate-v2", "3.0.0"
+  gem "jekyll-seo-tag", "2.8.0"
 end
 
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem
