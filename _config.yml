@@ -85,6 +85,14 @@ exclude:
   # Gems instaladas pelo ruby/setup-ruby na publicação
   - vendor
 
+# Arquivo com que o Google Search Console confirma que o site é nosso: fica
+# no site como está, mas fora do sitemap.xml, porque não é uma página
+defaults:
+  - scope:
+      path: googleefc2c23fe5bcaf55.html
+    values:
+      sitemap: false
+
 # Autores: veja _data/authors.yml
 
 # Redes sociais: no rodapé, coluna "Siga-nos" (_data/menus.yml)

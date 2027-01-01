@@ -620,6 +620,12 @@ ajuste a capa para 730 × 383.
   application/x-bibtex" https://doi.org/<DOI>`).
 - **Perguntas dos leitores:** em `_data/questions.yml` (instruções no começo
   do arquivo).
+- **Correção depois de publicar:** se ela muda algo que importa ao leitor
+  (uma citação, um número, uma figura, um fato), acrescente ao cabeçalho
+  `last_modified_at: AAAA-MM-DD`, com a data da correção. O artigo passa a
+  mostrar "(atualizado em …)" ao lado da data, e o feed, o sitemap e os dados
+  para buscadores avisam da mudança. Erros de digitação não pedem a data. O
+  endereço e a data de publicação nunca mudam.
 
 **Antes de publicar**, rode as duas verificações:
 

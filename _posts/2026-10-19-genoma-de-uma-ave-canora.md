@@ -5,6 +5,7 @@ description: >-
   Publicamos o primeiro genoma completo, de ponta a ponta, de uma ave
   canora, o diamante-mandarim, revelando milhares de genes antes
   invisíveis e novas retrocópias.
+last_modified_at: 2027-01-01
 author: lcoliveira
 categories: [ "Genômica", "Retrocópia", "Evolução" ]
 paper: formenti2026
