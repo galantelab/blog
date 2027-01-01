@@ -194,8 +194,7 @@ hospedados dentro de outros genes de actina.
 
 Essa parte da análise foi feita com o
 [**RCPedia**](https://www.rcpediadb.org/), uma ferramenta desenvolvida pelo
-nosso próprio grupo [(Conceição, Mercuri e Galante,
-2024\)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11387616/) para catalogar e
+nosso próprio grupo {% cite conceicao2024 %} para catalogar e
 explorar retrocópias em diferentes espécie, mais um motivo de orgulho de ver um
 pouquinho do trabalho de casa do laboratório ajudando a decifrar esse genoma
 tão importante.
