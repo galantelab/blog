@@ -96,7 +96,7 @@ post_class: post-template
 
     <!-- Author Box -->
     {% if page.author %}
-    {% assign author_page = site.pages | where: "author_id", page.author | first %}
+    {% assign author_page = site.pages | where: "author_id", page.author | where_exp: "p", "p.autogen == nil" | first %}
     <section class="author-box" aria-label="Quem escreveu">
       <img src="{{ site.baseurl }}/{{ author.avatar }}" alt="" width="88" height="88" loading="lazy">
       <div class="author-box-name">

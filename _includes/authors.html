@@ -1,4 +1,6 @@
-{% assign author_pages = site.pages | where: "layout", "author" | sort: "title" %}
+{% comment %} Da página 2 em diante, a paginação cria cópias da página do autor, com
+   o mesmo layout e a marca autogen; só a primeira entra na lista {% endcomment %}
+{% assign author_pages = site.pages | where: "layout", "author" | where_exp: "p", "p.autogen == nil" | sort: "title" %}
 <section class="home-section" id="autores">
   <h2>Quem escreve no blog</h2>
   <ul class="author-list">
