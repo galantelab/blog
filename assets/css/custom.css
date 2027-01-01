@@ -990,6 +990,11 @@ summary:focus-visible,
   overflow-wrap: anywhere;
 }
 
+/* Páginas de resultados (assets/js/search.js), antes de "Ver todos os temas" */
+.search-results + .pagination-nav {
+  margin-bottom: 32px;
+}
+
 /* O termo buscado: as cores do realce (mark), sem a altura extra */
 .search-results mark {
   padding: 0;

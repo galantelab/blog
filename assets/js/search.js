@@ -65,9 +65,20 @@
   var input = form.querySelector('input');
   var list = document.getElementById('search-results');
   var status = document.getElementById('search-status');
+  var pager = document.createElement('nav');
+  pager.className = 'pagination-nav';
+  pager.setAttribute('aria-label', 'Páginas de resultados');
+  pager.hidden = true;
+  list.after(pager);
 
   var STOPWORDS = ' a o as os e é de da do das dos em no na nos nas um uma que quem qual quais como para por com ao se são foi ser sobre ';
+  // Resultados por página e endereço das páginas seguintes: os mesmos da
+  // paginação do blog (pagination, em _config.yml), que search.html repassa
+  var PER_PAGE = parseInt(form.dataset.perPage, 10) || 12;
+  var PAGE_PATH = form.dataset.pagePath || '/pagina/:num/';
+  var PAGE_MATCH = new RegExp('^(.*)' + PAGE_PATH.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(':num', '(\\d+)') + '$');
   var index = null;
+  var page = 1;
 
   // Minúsculas, sem acento e sem pontuação, mantendo o mesmo tamanho do texto
   function fold(text) {
@@ -77,16 +88,19 @@
     }).join('');
   }
 
-  // Cada palavra vale também no plural/singular simples: "genes" encontra "gene"
+  // Cada palavra vale também no plural/singular simples: "genes" encontra "gene".
+  // Palavras como "a", "de" e "para" e letras soltas ficam de fora: sozinhas,
+  // encontrariam todos os artigos.
   function parse(query) {
-    var words = query.normalize('NFC').toLowerCase().split(/\s+/).filter(Boolean);
-    var useful = words.filter(function (w) {
-      return STOPWORDS.indexOf(' ' + w.replace(/[?!.,;:]/g, '') + ' ') < 0;
+    var words = query.normalize('NFC').toLowerCase().split(/\s+/).filter(function (w) {
+      return w && STOPWORDS.indexOf(' ' + w.replace(/[?!.,;:]/g, '') + ' ') < 0;
     });
-    return (useful.length ? useful : words).map(function (w) {
+    return words.map(function (w) {
       w = fold(w).replace(/ +/g, ' ').trim();
       return w.length > 3 ? w.replace(/s$/, '') : w;
-    }).filter(Boolean);
+    }).filter(function (w) {
+      return w.length > 1;
+    });
   }
 
   // Procura no início das palavras. "text" já começa com um espaço.
@@ -153,12 +167,62 @@
     return p;
   }
 
+  // Paginação como a de _includes/pagination.html: « 1 2 3 », e com mais de
+  // 7 páginas a primeira, a última e as vizinhas da atual, com "…" entre elas
+  function pageLink(n, text, label, rel) {
+    var item = document.createElement('li');
+    var link = document.createElement('a');
+    link.className = 'pagination-link';
+    link.href = address(input.value.trim(), n);
+    link.textContent = text;
+    link.setAttribute('aria-label', label);
+    if (rel) link.rel = rel;
+    item.append(link);
+    return item;
+  }
+
+  function renderPager(total) {
+    pager.textContent = '';
+    pager.hidden = total < 2;
+    if (total < 2) return;
+    var ul = document.createElement('ul');
+    ul.className = 'pagination-list';
+    if (page > 1) ul.append(pageLink(page - 1, '«', 'Página anterior', 'prev'));
+    var gap = false;
+    for (var n = 1; n <= total; n++) {
+      if (total <= 7 || n === 1 || n === total || Math.abs(n - page) <= 1) {
+        gap = false;
+        if (n === page) {
+          var item = document.createElement('li');
+          var current = document.createElement('span');
+          current.className = 'pagination-link is-current';
+          current.setAttribute('aria-current', 'page');
+          current.textContent = n;
+          item.append(current);
+          ul.append(item);
+        } else {
+          ul.append(pageLink(n, String(n), 'Página ' + n));
+        }
+      } else if (!gap) {
+        gap = true;
+        var dots = document.createElement('li');
+        dots.innerHTML = '<span class="pagination-gap" aria-hidden="true">…</span>';
+        ul.append(dots);
+      }
+    }
+    if (page < total) ul.append(pageLink(page + 1, '»', 'Próxima página', 'next'));
+    pager.append(ul);
+  }
+
   function render() {
     if (!index) return;
     var terms = parse(input.value);
     list.textContent = '';
+    renderPager(0);
     if (!terms.length) {
-      status.textContent = '';
+      status.textContent = input.value.trim()
+        ? 'Digite uma palavra mais específica: palavras como “a”, “de” e “para” não entram na busca.'
+        : '';
       return;
     }
 
@@ -170,7 +234,11 @@
       return b.score - a.score;
     });
 
-    found.forEach(function (r) {
+    var pages = Math.ceil(found.length / PER_PAGE) || 1;
+    page = Math.min(page, pages);
+    list.start = (page - 1) * PER_PAGE + 1;
+
+    found.slice((page - 1) * PER_PAGE, page * PER_PAGE).forEach(function (r) {
       var item = document.createElement('li');
       var title = document.createElement('h2');
       var link = document.createElement('a');
@@ -187,24 +255,43 @@
 
     status.textContent = found.length === 0
       ? 'Nenhum artigo encontrado. Tente uma palavra mais simples ou veja os temas abaixo.'
-      : found.length === 1 ? '1 artigo encontrado' : found.length + ' artigos encontrados';
+      : found.length === 1 ? '1 artigo encontrado'
+      : found.length + ' artigos encontrados' + (pages > 1 ? ' · página ' + page + ' de ' + pages : '');
+    renderPager(pages);
+  }
+
+  // Endereço da busca: o termo depois de "#" e, da página 2 em diante, a página
+  // como no resto do blog (/busca/#chumbo/pagina/2/). Uma barra digitada no
+  // termo vira %2F, então não se confunde com as do endereço da página.
+  function address(term, n) {
+    if (!term) return location.pathname;
+    return location.pathname + '#' + encodeURIComponent(term) + (n > 1 ? PAGE_PATH.replace(':num', n) : '');
   }
 
   function fromAddress() {
+    var hash = location.hash.slice(1);
+    var match = hash.match(PAGE_MATCH);
+    page = match ? Math.max(1, parseInt(match[2], 10)) : 1;
     try {
-      input.value = decodeURIComponent(location.hash.slice(1));
+      input.value = decodeURIComponent(match ? match[1] : hash);
     } catch (e) {
       input.value = '';
     }
     render();
   }
 
-  // Guarda o termo no endereço, para voltar de um artigo aos mesmos resultados
+  // Guarda o termo no endereço, para voltar de um artigo aos mesmos resultados.
+  // Um termo novo começa na página 1.
   function update() {
-    var term = input.value.trim();
-    history.replaceState(null, '', location.pathname + (term ? '#' + encodeURIComponent(term) : ''));
+    page = 1;
+    history.replaceState(null, '', address(input.value.trim(), 1));
     render();
   }
+
+  // Ao trocar de página, volta ao começo dos resultados
+  pager.addEventListener('click', function (event) {
+    if (event.target.closest('a')) status.scrollIntoView();
+  });
 
   input.addEventListener('input', update);
   form.addEventListener('submit', function (event) {
