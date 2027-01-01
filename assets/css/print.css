@@ -5,16 +5,43 @@
   O modo escuro (dark.css) vale só para a tela, então a impressão sai sempre clara.
 */
 
-/* O papel é o que a pessoa escolher (A4, Carta...): desfaz o A3 que o
-   Bootstrap impõe e a largura mínima de tela (992px) que encolhia a página */
+/* O papel é o que a pessoa escolher (A4, Carta...) */
 @page {
   size: auto;
   margin: 2cm 2cm 2.2cm;
 }
 
-body,
-.container {
-  min-width: 0 !important;
+/* Regras que vinham do Bootstrap 4 (o 5 não tem estilos de impressão) */
+*,
+*::before,
+*::after {
+  text-shadow: none !important;
+  box-shadow: none !important;
+}
+
+a:not(.btn) {
+  text-decoration: underline;
+}
+
+abbr[title]::after {
+  content: " (" attr(title) ")";
+}
+
+pre {
+  white-space: pre-wrap !important;
+}
+
+pre,
+blockquote {
+  border: 1px solid #999;
+}
+
+thead {
+  display: table-header-group;
+}
+
+tr {
+  break-inside: avoid;
 }
 
 html,

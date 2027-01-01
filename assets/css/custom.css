@@ -572,7 +572,8 @@ button:focus:not(:focus-visible) {
 
 a:focus-visible,
 button:focus-visible,
-summary:focus-visible {
+summary:focus-visible,
+.navbar .navbar-toggler:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 3px;
 }

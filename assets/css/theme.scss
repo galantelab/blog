@@ -7,9 +7,78 @@ $green:   #08a057 !default;
 $blue:    #3d61fd !default;
 // Azul-tinta do blog (--ink, em custom.css): botões e texto escuro do Bootstrap
 $dark:    #10223a !default;
-$text-muted: #5c6670 !default;
+// Cinza do texto secundário (.text-muted)
+$body-secondary-color: #5c6670 !default;
+
+// Bootstrap 5.3 com os valores do Bootstrap 4, que o blog usava, onde os
+// padrões mudaram: assim o site continua com a mesma aparência.
+$grid-gutter-width: 30px !default;
+// Sem xxl (1320px no Bootstrap 5): a partir de 1400px continua 1140px
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1140px
+) !default;
+$border-radius: .25rem !default;
+$border-radius-sm: .2rem !default;
+$border-radius-lg: .3rem !default;
+$link-decoration: none !default;
+$link-hover-decoration: underline !default;
+$enable-rfs: false !default;           // títulos com tamanho fixo
+$enable-smooth-scroll: false !default;
+$small-font-size: 80% !default;
+$navbar-padding-x: 1rem !default;
+// Itens e botão do menu na cor do menu (--menu, em custom.css e dark.css)
+$navbar-light-color: var(--menu) !default;
+$navbar-light-hover-color: var(--menu) !default;
+$navbar-light-active-color: var(--menu) !default;
+$navbar-light-toggler-border-color: transparent !default;
+$navbar-toggler-focus-width: 0 !default;
+$card-title-spacer-y: .75rem !default;
+$mark-padding: .2em !default;
+$mark-bg: #fcf8e3 !default;
+$hr-color: #000 !default;
+$hr-opacity: .1 !default;
+// O modo escuro é o nosso (dark.css), e não o do Bootstrap
+$enable-dark-mode: false !default;
 
 @import 'bootstrap/bootstrap';
+
+// Como no Bootstrap 4: com o menu recolhido (telas menores que 992px), o
+// container do menu não tem margem interna; a margem vem do .navbar
+@media (max-width: 991.98px) {
+  .navbar-expand-lg > .container {
+    padding-right: 0;
+    padding-left: 0;
+  }
+}
+
+// Como no Bootstrap 4, que deixava o recuo das listas do navegador (40px)
+// e os ícones SVG na linha de base do texto
+ol,
+ul {
+  padding-left: 40px;
+}
+
+svg {
+  vertical-align: baseline;
+}
+
+// Como no Bootstrap 4 a coluna das páginas (_layouts/page.html), que não fica
+// dentro de uma .row: com margem interna e largura total, limitada a 2/3 a
+// partir de 992px (o custom.css limita a 730px até 1199px)
+.layout-page main > .col-lg-8 {
+  width: 100%;
+  padding-right: $grid-gutter-width * .5;
+  padding-left: $grid-gutter-width * .5;
+}
+
+@include media-breakpoint-up(lg) {
+  .layout-page main > .col-lg-8 {
+    max-width: 66.666667%; // 8 de 12 colunas
+  }
+}
 
 
 /* Fonts hosted with the site, so no visitor data goes to Google */

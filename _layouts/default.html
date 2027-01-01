@@ -45,14 +45,14 @@
     <div class="navigation-wrap start-header start-style">
       <nav class="navbar navbar-expand-lg">
         <div class="container">
-          <a class="navbar-brand text-dark font-weight-bold big d-flex align-items-center" href="{{site.baseurl}}/">
+          <a class="navbar-brand text-dark fw-bold big d-flex align-items-center" href="{{site.baseurl}}/">
           {% if site.logo %}
-          <img class="mr-2" width="40" height="39" src="{{site.baseurl}}/{{site.logo}}" alt="">
+          <img class="me-2" width="40" height="39" src="{{site.baseurl}}/{{site.logo}}" alt="">
           {% endif %}
           <span>{{ site.title }}</span>
           </a>
 
-          <div class="d-flex align-items-center d-lg-none ml-auto">
+          <div class="d-flex align-items-center d-lg-none ms-auto">
             <a class="header-search-icon" href="{{ site.baseurl }}/busca/" aria-label="Buscar no blog">
               <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
               <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
@@ -66,7 +66,7 @@
           </div>
 
           <div class="collapse navbar-collapse" id="navbarResponsive">
-            <ul class="navbar-nav ml-auto font-weight-bold d-flex align-items-center">
+            <ul class="navbar-nav ms-auto fw-bold d-flex align-items-center">
               {% for item in site.data.menus.topmenu %}
               {%- comment %} Informa a leitores de tela a página atual ("page") ou a seção dela ("true"), como Temas em /temas/cancer/; não muda a aparência {% endcomment %}
               {%- assign item_path = "/" | append: item.url -%}
@@ -84,7 +84,7 @@
               {% endfor %}
             </ul>
             <form class="header-search d-none d-lg-flex{% if page.url == "/busca/" %} invisible{% endif %}" role="search" action="{{ site.baseurl }}/busca/">
-              <label class="sr-only" for="search-top">Buscar no blog</label>
+              <label class="visually-hidden" for="search-top">Buscar no blog</label>
               <input type="search" id="search-top" placeholder="Buscar" autocomplete="off">
               <button type="submit" aria-label="Buscar">
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
@@ -104,7 +104,7 @@
       <!-- Busca em telas pequenas: aberta pela lupa -->
       <div class="search-panel d-lg-none" id="search-panel" hidden>
         <form class="container search-panel-form" role="search" action="{{ site.baseurl }}/busca/">
-          <label class="sr-only" for="search-panel-input">Buscar no blog</label>
+          <label class="visually-hidden" for="search-panel-input">Buscar no blog</label>
           <input class="form-control" type="search" id="search-panel-input" placeholder="Ex.: câncer" autocomplete="off" enterkeyhint="search">
           <button class="btn btn-dark" type="submit">Buscar</button>
         </form>
@@ -163,7 +163,6 @@
 
     <!-- JavaScript
     ================================================== -->
-    <script src="{{ site.baseurl }}/assets/js/jquery.min.js"></script>
     <script src="{{ site.baseurl }}/assets/js/bootstrap.min.js"></script>
     <script src="{{ site.baseurl }}/assets/js/theme.js"></script>
     <script src="{{ site.baseurl }}/assets/js/date.js"></script>

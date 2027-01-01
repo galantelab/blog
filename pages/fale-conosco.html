@@ -11,17 +11,17 @@ permalink: "/fale-conosco/"
 
 <form class="contact-form" action="https://formspree.io/f/{{ site.formspree }}" method="POST">
   <input type="hidden" name="_language" value="{{ site.lang }}" />
-  <div class="form-row">
-    <div class="form-group col-md-6">
+  <div class="row gx-2">
+    <div class="mb-3 col-md-6">
       <label for="contact-name">Nome</label>
       <input class="form-control" id="contact-name" type="text" name="name" autocomplete="name" required>
     </div>
-    <div class="form-group col-md-6">
+    <div class="mb-3 col-md-6">
       <label for="contact-email">E-mail</label>
       <input class="form-control" id="contact-email" type="email" name="_replyto" autocomplete="email" required>
     </div>
   </div>
-  <div class="form-group">
+  <div class="mb-3">
     <label for="contact-message">Mensagem</label>
     <textarea class="form-control" id="contact-message" rows="8" name="message" required></textarea>
   </div>

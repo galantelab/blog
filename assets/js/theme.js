@@ -1,41 +1,22 @@
+/*
+ * Menu e links externos, sem jQuery.
+ * - Menu: ganha a classe scroll-on (uma linha fina embaixo, em custom.css)
+ *   quando a página desce mais de 10px, e volta a start-style no topo.
+ * - Links para outros sites abrem em outra aba.
+ */
+(function () {
+  var header = document.querySelector('.start-header');
+  if (header) {
+    var update = function () {
+      var scrolled = window.scrollY >= 10;
+      header.classList.toggle('scroll-on', scrolled);
+      header.classList.toggle('start-style', !scrolled);
+    };
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  }
 
-      (function ($) {"use strict";
-
-      $(function () {
-        var header = $(".start-style");
-        $(window).scroll(function () {
-          var scroll = $(window).scrollTop();
-
-          if (scroll >= 10) {
-            header.removeClass('start-style').addClass("scroll-on");
-          } else {
-            header.removeClass("scroll-on").addClass('start-style');
-          }
-        });
-      });
-
-      //Animation
-
-      $(document).ready(function () {
-        $('body.hero-anime').removeClass('hero-anime');
-      });
-
-      //Menu On Hover
-
-      $('body').on('mouseenter mouseleave', '.nav-item', function (e) {
-        if ($(window).width() > 750) {
-          var _d = $(e.target).closest('.nav-item');_d.addClass('show');
-          setTimeout(function () {
-            _d[_d.is(':hover') ? 'addClass' : 'removeClass']('show');
-          }, 1);
-        }
-      });
-
-
-
-    })(jQuery);
-
-// Blank Target External Links
-$(document.links).filter(function() {
-return this.hostname != window.location.hostname;
-}).attr('target', '_blank');
+  Array.prototype.forEach.call(document.links, function (link) {
+    if (link.hostname !== window.location.hostname) link.target = '_blank';
+  });
+})();

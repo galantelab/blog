@@ -6,9 +6,8 @@ source "https://rubygems.org"
 # lista de plugins permitidos do GitHub não se aplica.
 #
 # Ruby 3.4 (no workflow e no docker-compose.yml). O Jekyll 4 compila o Sass
-# com o Dart Sass, que avisa (cerca de 270 vezes) sobre recursos antigos usados
-# pelo Bootstrap 4.0 em _sass/bootstrap/ (divisão com /, @import, darken()...).
-# Os avisos não mudam o CSS; somem em boa parte com o Bootstrap 5.3.
+# com o Dart Sass; os avisos dele sobre o Bootstrap estão desligados no
+# _config.yml (sass:).
 gem "jekyll", "~> 4.4.1"
 
 # O Liquid 4 precisa da bigdecimal, que deixou de vir com o Ruby a partir do 3.4

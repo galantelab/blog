@@ -61,6 +61,12 @@ kramdown:
     disable: true
 sass:
   sass_dir: _sass
+  # Sem os avisos do Dart Sass sobre recursos antigos que o Bootstrap 5.3 usa
+  # (quiet_deps: os arquivos de _sass/bootstrap/) e sobre o @import com que o
+  # theme.scss carrega o Bootstrap. Avisos sobre o nosso próprio Sass continuam.
+  quiet_deps: true
+  silence_deprecations:
+    - import
   style: :compressed
 scholar:
   # Idioma das referências ("Disponível em", "v.", "jan."), sem depender do padrão do plugin
