@@ -8,7 +8,7 @@
 #   pasta do artigo, assets/images/posts/<nome do arquivo sem a data>/.
 # Roda no GitHub Actions; se houver erro, o site não é publicado.
 # Para rodar no seu computador, na pasta do blog:
-#   docker run --rm -v "$PWD":/app -w /app ruby:2.7.2 ruby .github/scripts/check_posts.rb
+#   docker run --rm -v "$PWD":/app -w /app ruby:3.4 ruby .github/scripts/check_posts.rb
 require "yaml"
 require "date"
 

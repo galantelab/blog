@@ -317,8 +317,8 @@ styles the table); list the change.
 Run all three, from the repository folder:
 
 ```sh
-docker run --rm -v "$PWD":/app -w /app ruby:2.7.2 ruby .claude/skills/import-article/scripts/check_article.rb _posts/<arquivo>.md
-docker run --rm -v "$PWD":/app -w /app ruby:2.7.2 ruby .github/scripts/check_posts.rb
+docker run --rm -v "$PWD":/app -w /app ruby:3.4 ruby .claude/skills/import-article/scripts/check_article.rb _posts/<arquivo>.md
+docker run --rm -v "$PWD":/app -w /app ruby:3.4 ruby .github/scripts/check_posts.rb
 bash .claude/skills/import-article/scripts/build_preview.sh <folder>/site
 ```
 

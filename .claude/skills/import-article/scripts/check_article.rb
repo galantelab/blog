@@ -4,7 +4,7 @@
 # descrição, endereço, citações e vocabulário.
 #
 # Na pasta do blog:
-#   docker run --rm -v "$PWD":/app -w /app ruby:2.7.2 \
+#   docker run --rm -v "$PWD":/app -w /app ruby:3.4 \
 #     ruby .claude/skills/import-article/scripts/check_article.rb _posts/AAAA-MM-DD-endereco.md
 #
 # Saída: linhas "ERRO:" (impedem a publicação) e "AVISO:" (pedem atenção).

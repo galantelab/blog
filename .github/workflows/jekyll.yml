@@ -24,7 +24,7 @@ jobs:
   # Build job
   build:
     # Ubuntu fixo, e não ubuntu-latest (que muda de versão sozinho): as gems
-    # nativas antigas (nokogiri, eventmachine) foram testadas no 24.04.
+    # nativas (eventmachine, sass-embedded) foram testadas no 24.04.
     runs-on: ubuntu-24.04
     env:
       LANG: C.UTF-8
@@ -33,14 +33,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # Ruby 2.7 porque o Jekyll 3.9 (as versões da antiga gem github-pages,
-      # veja o Gemfile) só funciona com o jekyll-scholar 5 e o bibtex-ruby 4,
-      # incompatíveis com Ruby 3.
+      # Ruby 3.4, como no docker-compose.yml: troque nos dois lugares juntos.
       # As gems vêm do Gemfile.lock e ficam em cache entre as execuções.
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "2.7"
+          ruby-version: "3.4"
           bundler-cache: true
 
       - name: Setup Pages

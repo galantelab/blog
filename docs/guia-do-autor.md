@@ -624,8 +624,8 @@ ajuste a capa para 730 × 383.
 **Antes de publicar**, rode as duas verificações:
 
 ```sh
-docker run --rm -v "$PWD":/app -w /app ruby:2.7.2 ruby .claude/skills/import-article/scripts/check_article.rb _posts/<arquivo>.md
-docker run --rm -v "$PWD":/app -w /app ruby:2.7.2 ruby .github/scripts/check_posts.rb
+docker run --rm -v "$PWD":/app -w /app ruby:3.4 ruby .claude/skills/import-article/scripts/check_article.rb _posts/<arquivo>.md
+docker run --rm -v "$PWD":/app -w /app ruby:3.4 ruby .github/scripts/check_posts.rb
 ```
 
 A primeira confere o artigo novo (capa, créditos, licenças, descrição,

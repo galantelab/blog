@@ -65,7 +65,8 @@ sass:
 scholar:
   # Idioma das referências ("Disponível em", "v.", "jan."), sem depender do padrão do plugin
   locale: pt-BR
-  style: associacao-brasileira-de-normas-tecnicas
+  # ABNT (NBR 6023 e 10520:2023), numa cópia local do estilo; veja o começo do arquivo
+  style: _bibliography/abnt.csl
   sort_by: author,year,title
   bibliography_template: '{{reference}}{% if entry.doi %} DOI: <a href="https://doi.org/{{ entry.doi }}">{{ entry.doi }}</a>.{% endif %}'
 exclude:
