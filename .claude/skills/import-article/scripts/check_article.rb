@@ -21,6 +21,18 @@ errors = []
 warnings = []
 
 # Tamanho de PNG, JPEG ou GIF sem bibliotecas externas
+# Peso das imagens: até 1460 px de largura num JPG (o dobro da coluna de
+# texto) e até uns 400 KB em qualquer formato. optimize_image.py, na mesma
+# pasta, deixa a imagem dentro da regra.
+def heavy_image(file, size, label, warnings)
+  kb = File.size(file) / 1024
+  fix = "rode python3 -I .claude/skills/import-article/scripts/optimize_image.py #{file}"
+  warnings << "#{label}: #{kb} KB; o ideal é até 300 KB (#{fix})" if kb > 400
+  if size && size[0] > 1460 && file =~ /\.jpe?g\z/i
+    warnings << "#{label}: #{size[0]} px de largura; acima de 1460 px não se vê diferença (#{fix})"
+  end
+end
+
 def image_size(file)
   File.open(file, "rb") do |f|
     head = f.read(26) || ""
@@ -96,6 +108,7 @@ if !image.empty? && File.file?(image)
       warnings << "capa #{w}×#{h} (proporção #{ratio.round(2)}:1); todas as capas do blog têm 730×383 (1,91:1): ajuste antes de publicar"
     end
   end
+  heavy_image(image, size, "capa", warnings)
 end
 credit = %w[image_own image_ai image_source].any? { |k| data.key?(k) }
 errors << "capa sem crédito (image_own, image_ai ou image_source)" unless credit
@@ -136,6 +149,7 @@ figs.each_with_index do |args, i|
     warnings << "figura #{label}: o arquivo deveria se chamar #{expected}.png ou .jpg" unless File.basename(file, ".*") == expected
     size = image_size(file)
     warnings << "figura #{label}: só #{size[0]} px de largura; peça o original ao autor" if size && size[0] < 800
+    heavy_image(file, size, "figura #{label}", warnings)
   end
   warnings << "figura #{label}: sem texto alternativo (alt=)" if args !~ /\balt=/
   sourced = args =~ /\b(cite|source|own|ai)=/
@@ -202,6 +216,23 @@ leftovers = {
 leftovers.each do |re, what|
   lines = body.each_line.with_index(1).select { |l, _| l =~ re }.map(&:last)
   warnings << "#{what} (linha#{lines.size > 1 ? 's' : ''} #{lines.first(5).join(', ')} do texto)" unless lines.empty?
+end
+
+# Travessão: hífen com espaço dos dois lados (ou no fim da linha) usado no
+# lugar de " — ". Hífen colado a palavras ("faz-se"), marcadores de lista e
+# o que está dentro de {% %}, {{ }} e `código` não contam.
+dash_lines = body.each_line.with_index(1).select do |l, _|
+  l.gsub(/\{%.*?%\}|\{\{.*?\}\}|`[^`]*`/, "") =~ /(?<=\S) -( (?=\S)|$)/
+end.map(&:last)
+unless dash_lines.empty?
+  warnings << "hífen usado como travessão; use \" — \" (linha#{dash_lines.size > 1 ? 's' : ''} #{dash_lines.first(5).join(', ')} do texto)"
+end
+
+# Título e subtítulos separam duas partes com dois-pontos, não com travessão
+warnings << "título com travessão; use dois-pontos para separar as partes" if title =~ /\s(?:—|–|-)\s/
+heading_lines = body.each_line.with_index(1).select { |l, _| l =~ /\A#+ .*\s(?:—|–|-)\s/ }.map(&:last)
+unless heading_lines.empty?
+  warnings << "subtítulo com travessão; use dois-pontos (linha#{heading_lines.size > 1 ? 's' : ''} #{heading_lines.first(5).join(', ')} do texto)"
 end
 
 # Vocabulário: "artigo" é o texto do blog; trabalho publicado é "estudo"

@@ -26,7 +26,10 @@ estudo na revista"). Fix "artigo" used for a paper, and list the fix.
 **Language.** Reader text is in Portuguese. Code, include parameters, front
 matter fields, CSS classes and file names of code are in English. Comments
 in code are in Portuguese. Titles and subheadings use sentence case (only
-the first word, proper names and acronyms capitalised). Dashes in running
+the first word, proper names and acronyms capitalised), and separate two
+parts with a colon, never a dash (the converter already turns a dash in the
+title or a heading into ": "; box and table titles follow the same rule).
+Dashes in running
 text are " — ".
 
 **What you may change in the text.**
@@ -34,6 +37,14 @@ text are " — ".
   split word by word, `[imageN]` markers, google.com/url redirects,
   subscripts and superscripts (H<sub>2</sub>O<sub>2</sub>).
 - Grammar, spelling and punctuation.
+- Dashes: a hyphen or en dash used as a dash becomes " — ". The converter
+  already does this for " - ", " – " and " -- " with a space on both sides,
+  and gives the count as `dashes` in the manifest; in the report, list it as
+  one line ("N travessões: ' - ' → ' — '") instead of one edit each. A
+  hyphen joined to words is spelling and never changes ("faz-se",
+  "estudá-las", "guarda-chuva", "LINE-1", "pós-doutorado"), and neither
+  are list markers, negative numbers or ranges ("10-20"). A proper name
+  keeps its own dash (a journal title, for example).
 - Redundancies. Example: the opening says the study is from our group,
   which the "Este artigo explica um estudo do nosso grupo" box (added by
   `paper:`) already says; or a closing "link para o estudo completo".
@@ -243,6 +254,15 @@ image_ai: [ "Gemini" ]
   type (PNG for charts and diagrams, JPG for photos). Google Docs
   re-compresses images: a figure under about 800 px wide is a warning to ask
   for the original.
+- **Weight:** run every figure (and the cover) through
+  `python3 -I .claude/skills/import-article/scripts/optimize_image.py <files>`.
+  It leaves an image alone if it is already light; otherwise it removes
+  camera metadata, shrinks a JPG wider than 1460 px, and saves at quality
+  82 (lower only to fit in 300 KB, never below 70). Its rules are at the top
+  of the script. A photo that came as PNG goes through `--jpg`, which
+  writes a .jpg next to it (use the .jpg; the PNG stays out of the post).
+  Put its output lines in the report; a line with "AVISO"
+  (still too heavy, or a PNG reduced to 256 colours) is a warning to look at.
 - **Credits the draft doesn't give:** if a figure or the cover has no
   source, or says only "Elaborado pelo autor" but looks AI-generated
   (smooth illustration style, garbled small text), don't guess: leave the

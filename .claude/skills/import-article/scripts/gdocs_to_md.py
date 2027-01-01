@@ -19,7 +19,12 @@ What it does:
 - keeps lists (with nesting), tables, footnotes and images (as
   ![alt](images/imageN.png) on a line of their own);
 - collects document comments and grey text (template instructions) in the
-  manifest instead of the draft.
+  manifest instead of the draft;
+- turns a hyphen or en dash used as a dash (" - ", " – ", " -- ", with a
+  space on both sides) into the blog's " — ". A hyphen joined to words
+  ("faz-se", "LINE-1"), list markers and number ranges are left alone. In
+  the title and headings a dash becomes ": " instead. The count goes in the
+  manifest ("dashes"), for the report.
 """
 import html
 import json
@@ -515,6 +520,18 @@ def main():
     blocks = []
     conv.blocks(body, blocks)
     title, md = to_markdown(blocks, conv)
+    # Em títulos e subtítulos, dois-pontos no lugar do travessão
+    heading_dash = r"\s+(?:--|-|–|—)\s+"
+    md, dashes = re.subn(r"(?m)^(#{1,6} .*?)" + heading_dash + r"(?=\S)", r"\1: ", md)
+    # Travessão: só hífen ou meia-risca com espaço dos dois lados (ou no fim da
+    # linha, onde o wrap quebrou depois dele); hífen colado a palavras fica
+    md, more = re.subn(r"(?<=\S) (?:--|-|–) (?=\S)", " — ", md)
+    dashes += more
+    md, more = re.subn(r"(?<=\S) (?:--|-|–)\n(?=\S)", " —\n", md)
+    dashes += more
+    if title:
+        title, more = re.subn(heading_dash, ": ", title)
+        dashes += more
     if "{{" in md or "{%" in md:
         conv.warnings.append("O texto tem {{ ou {%: o Jekyll trata isso como Liquid.")
     with open(os.path.join(out_dir, "draft.md"), "w", encoding="utf-8") as f:
@@ -529,6 +546,7 @@ def main():
         "grey_text": [g for g in conv.grey if g],
         "highlights": {c: {"count": len(v), "samples": v[:5]} for c, v in conv.highlights.items()},
         "links": sorted(set(conv.links)),
+        "dashes": dashes,
         "warnings": conv.warnings,
     }
     with open(os.path.join(out_dir, "manifest.json"), "w", encoding="utf-8") as f:
@@ -538,7 +556,8 @@ def main():
     print(f"title: {manifest['title']}")
     print(f"images: {len(conv.images)}, tables: {len(conv.tables)}, footnotes: {len(conv.footnotes)}, "
           f"comments: {len(conv.comments)}, grey text: {len(manifest['grey_text'])}, "
-          f"highlights: {sum(len(v) for v in conv.highlights.values())} in {len(conv.highlights)} colour(s)")
+          f"highlights: {sum(len(v) for v in conv.highlights.values())} in {len(conv.highlights)} colour(s), "
+          f"dashes fixed: {dashes}")
 
 
 if __name__ == "__main__":

@@ -185,8 +185,9 @@ Na conversão:
 ## 3. Título, descrição e endereço
 
 **Título:** curto e concreto, dizendo do que o artigo trata. Pode ser uma
-pergunta. No Google Docs, escreva-o na primeira linha de texto, com o estilo
-"Título".
+pergunta. Para separar duas partes, use dois-pontos, e não travessão ("Chumbo,
+cérebro e evolução: como a exposição…"). No Google Docs, escreva-o na
+primeira linha de texto, com o estilo "Título".
 
 A descrição e o endereço curto são opcionais: se você não enviar, os editores
 sugerem os dois e você aprova.
@@ -239,7 +240,12 @@ Não é preciso colocar no texto um link para o estudo completo.
 - **Subtítulos:** divida o texto em seções com subtítulos curtos. Eles viram
   o índice do artigo. No Google Docs, use os estilos "Título 2" para as seções
   e "Título 3" para as subseções, em vez de só aumentar ou negritar a letra.
+  Como no título, use dois-pontos para separar duas partes, e não travessão.
 - **Parágrafos curtos:** de 3 a 5 frases.
+- **Travessão:** use o travessão (—) com um espaço de cada lado ("o chumbo —
+  um metal tóxico — afeta o cérebro"). Se escrever um hífen com espaços
+  ("o chumbo - um metal tóxico - afeta"), tudo bem: o editor troca. O hífen
+  das palavras ("faz-se", "estudá-las", "guarda-chuva") não muda.
 - **Destaques:** use *itálico* para nomes científicos (*Homo sapiens*) e
   termos estrangeiros, e **negrito** com moderação, para ideias-chave. Para
   marcar uma frase importante como se fosse com marca-texto, use o realce
@@ -603,7 +609,10 @@ ajuste a capa para 730 × 383.
   (`Brust, Ester Saraiva`, e não `Brust, E. S.`).
 - **Imagens:** a capa como `cover.jpg` (730 × 383) e as figuras como
   `fig-1.png`, `fig-2.png`… na ordem do texto, todas em
-  `assets/images/posts/<endereço>/`.
+  `assets/images/posts/<endereço>/`. Passe todas por
+  `python3 -I .claude/skills/import-article/scripts/optimize_image.py <arquivos>`:
+  ele tira os dados da câmera, reduz JPG mais largo que 1460 px e deixa cada
+  imagem com até uns 300 KB (as regras estão no começo do script).
 - **Figuras:** `{% include figure.html %}`, com as opções explicadas no
   começo de `_includes/figure.html`. A posição é a opção `layout`: `wide`
   (larga), `full` (página inteira), `left` ou `right` (ao lado); sem ela, a
