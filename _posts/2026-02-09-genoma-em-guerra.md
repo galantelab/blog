@@ -3,8 +3,8 @@ layout: post
 title: "O genoma em guerra: como vírus fósseis ligam o câncer e o envelhecimento"
 description: >-
   Nossa revisão mostra como os retrovírus endógenos humanos, vírus fósseis
-  no nosso DNA, atuam tanto no envelhecimento quanto no câncer, e que
-  caminhos isso abre para tratamentos.
+  no nosso DNA, atuam no envelhecimento e no câncer, e que caminhos isso
+  abre para tratamentos.
 author: ndalessandre
 categories: [ "Retrovírus endógenos", "Elementos transponíveis", "Câncer" ]
 paper: arantes2025

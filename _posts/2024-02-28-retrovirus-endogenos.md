@@ -23,7 +23,7 @@ sutilmente a evolução humana ao longo dos milênios.
 Retrovírus endógenos são como "viajantes do tempo genético", deixando uma
 marca duradoura na herança genética ao longo das gerações.Esses "viajantes
 do tempo genético" não são visitantes transitórios (como os vírus que
-invadem as células para se replicar), mas sim - hoje - residentes permanentes.
+invadem as células para se replicar), mas sim — hoje — residentes permanentes.
 Durante o curso da evolução, os retrovírus endógenos tornaram-se
 integrantes fixos do genoma de uma espécie, representando relíquias
 genéticas de infecções antigas. Sua presença não é resultado de uma

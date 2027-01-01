@@ -17,7 +17,7 @@ ser aliados na luta contra o câncer”]({{ site.url }}{{ site.baseurl }}{% post
 vimos que os transposons (ou elementos
 transponíveis) são conhecidos pela sua capacidade de se mover ou de se
 duplicar de um lugar para outro no genoma. Também vimos que tais movimentos
-ocasionam variações (mutações) genômicas, as quais são - como esperado -
+ocasionam variações (mutações) genômicas, as quais são — como esperado —
 mais frequentes em células tumorais. Por outro lado, esses elementos
 transponíveis também têm características intrínsecas que podem impactar no
 controle dos genes que são expressos em uma célula, condição patológica ou

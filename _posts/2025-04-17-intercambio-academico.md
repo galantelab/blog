@@ -11,7 +11,7 @@ image: assets/images/posts/intercambio-academico/cover.jpg
 image_ai: [ "Claude", "Gemini" ]
 ---
 
-Sua próxima viagem está mais perto do que você imagina - prepare-se para
+Sua próxima viagem está mais perto do que você imagina — prepare-se para
 embarcar! Você, estudante dedicado e sonhador, já deve ter se pegado
 pensando, assim como eu já fizera em diversas ocasiões: “E se eu fizesse um
 intercâmbio?”. Bem, a boa notícia é que não estamos sozinhos! Aliás,
@@ -21,7 +21,7 @@ programas de intercâmbio em 2022, o que representa um aumento de
 cerca de 18% em relação ao nebuloso período pré-pandemia
 ([CNN Brasil](https://www.cnnbrasil.com.br/viagemegastronomia/viagem/canada-e-o-pais-preferido-dos-brasileiros-para-intercambio-confira-ranking/)).
 Por sinal, se a COVID-19 trouxe algum benefício, com certeza um deles
-foi deixar a **ciência ainda mais em evidência** - basta ver, por exemplo, o
+foi deixar a **ciência ainda mais em evidência** — basta ver, por exemplo, o
 impressionante (e empolgante) avanço das vacinas de mRNA, tanto em termos de
 velocidade, quanto de modernismo!
 
@@ -34,7 +34,7 @@ levar? Quais documentos preciso arrumar? Entre muitas outras. Escolher a
 hospedagem, estudar sobre a cultura local, calcular os custos, separar a
 documentação e preparar um roteiro são indiscutivelmente partes essenciais
 do seu planejamento. Agora, e se eu te disser que uma viagem de intercâmbio
-acadêmico se assemelha bastante a isso? <mark>A única - e provavelmente a principal -
+acadêmico se assemelha bastante a isso? <mark>A única — e provavelmente a principal —
 diferença é que, ao invés de “apenas” explorar novas paisagens, você
 se tornará o personagem principal do cenário! Estudando, pesquisando,
 aprendendo e vivendo o dia a dia em um novo país.</mark>
@@ -71,8 +71,8 @@ Mas a aventura começa no Brasil, como acabei de dizer. Primeiramente, é
 essencial que você se sinta preparado, afinal, sua rotina mudará bastante.
 Veja, dificilmente você irá se sentir 100% pronto, por isso é importante que
 você tenha a necessária maturidade suficiente para dar esse importante passo.
-Ter o apoio estrutural e psicológico de sua família e/ou chefe - a depender
-da fase da sua carreira - torna-se bem importante. <mark>Com isso, <b>você precisa ter
+Ter o apoio estrutural e psicológico de sua família e/ou chefe — a depender
+da fase da sua carreira — torna-se bem importante. <mark>Com isso, <b>você precisa ter
 bem claro em sua mente quais são suas metas com a viagem, pois isso vai
 definir absolutamente todas as etapas seguintes</b>. Eu diria que esse é um
 daqueles grandes marcos de todo o processo (<ins>spoiler: idealmente, tente decidir
@@ -83,8 +83,8 @@ um e essa não seria a viagem da sua vida!
 
 ## Documentação e vistos: o que você precisa saber
 
-Certo, você agora já tem tudo o que precisa: apoio - porque ninguém consegue
-tudo sozinho - e metas, com antecedência. Agora você precisa se atentar às
+Certo, você agora já tem tudo o que precisa: apoio — porque ninguém consegue
+tudo sozinho — e metas, com antecedência. Agora você precisa se atentar às
 normas do edital que você olhou, das regras que passam a valer a partir do
 momento que você conseguir a bolsa, entre outros detalhes que estarão
 devidamente explicados nesses documentos, então não se preocupe. <mark>Meu conselho
@@ -124,23 +124,23 @@ quer ir e, como essa decisão não é simples e requer um tempo, a
 <ins>Idealmente, diria que seria perfeito se você começasse a se planejar com 1
 ano e meio de antecedência</ins>. Perfeito, agora que você tem seu passaporte em
 dia, sabe para onde vai e já pediu para a instituição seu DS-2019, <mark>os
-próximos passos para a emissão do visto são bem simples - contudo, <b>prepare o
+próximos passos para a emissão do visto são bem simples — contudo, <b>prepare o
 bolso</b></mark>. Resumidamente:
 
 1. Preencher o formulário online [DS-160](https://ceac.state.gov/genniv/), que você já deve ter ouvido falar
 (obrigatório para qualquer tipo de visto). O “mundo dos vistos” tem um
 [passo a passo](https://www4.mundodosvistos.com.br/p/formulario-ds160/) bacana para te ajudar;
-2. Pagamento de 2 taxas - ~R$2.100 ([conversor de moedas](https://www.bcb.gov.br/conversao) do banco central do
+2. Pagamento de 2 taxas — ~R$2.100 ([conversor de moedas](https://www.bcb.gov.br/conversao) do banco central do
 Brasil no dia 03/04/2025):
-    1. SEVIS (formulário I-901) - ~US$220;
-    2. Agendamento no [CASV](https://ais.usvisa-info.com/pt-br/niv) (SP, RJ, RS, PE e DF) - ~US$160.
+    1. SEVIS (formulário I-901) — ~US$220;
+    2. Agendamento no [CASV](https://ais.usvisa-info.com/pt-br/niv) (SP, RJ, RS, PE e DF) — ~US$160.
 3. Visita ao CASV para coleta de foto e biometria;
 4. Entrevista (em Inglês!) no consulado Americano.
 
 No ato do agendamento você escolhe tanto a data do CASV (primeiro) quanto do
 consulado (segundo), podendo remarcar sem custos adicionais com pelo menos 24
 horas de antecedência (veja o [site oficial da embaixada](https://br.usembassy.gov/pt/visas-pt/vistos-de-nao-imigrantes/) para mais detalhes).
-Após passar na entrevista - você descobre na hora - pode comemorar (agora os
+Após passar na entrevista — você descobre na hora — pode comemorar (agora os
 vistos de estudante J1 valem [até 24 meses](https://br.usembassy.gov/pt/mudancas-no-visto-de-intercambio-j1-e-j2/) com o pagamento de uma taxa extra de
 US$102)! Agora comece a ver:
 
@@ -149,13 +149,13 @@ US$102)! Agora comece a ver:
 estudantis que contemplam ambos);
 - Transporte (passes escolares são uma boa saída, mas é possível tirar uma
 habilitação internacional também);
-- Conta bancária (Bank of America, Wells Fargo, PNC - atenção para as
+- Conta bancária (Bank of America, Wells Fargo, PNC — atenção para as
 modalidades estudantis, mais em conta);
-- Plano de saúde (obrigatório - as universidades têm departamentos
+- Plano de saúde (obrigatório — as universidades têm departamentos
 específicos para isso e podem te ajudar);
 - Plano de celular (T-Mobile, Verizon, AT&T);
 - Taxa de câmbio para levar alguns dólares em espécie (acredite, é
-importante), entre outras burocracias (como pagamento de taxas - equivalente ao
+importante), entre outras burocracias (como pagamento de taxas — equivalente ao
 nosso imposto de renda).
 
 > Nossa Fil, parece incrível mesmo! Mas se for muito complicado, não sei…
@@ -167,13 +167,13 @@ que com alegria, planejamento e paciência, vai dar certo!
 
 ## Minhas experiências com intercâmbios
 
-Dizem que experiência não se compra, se adquire - e intercâmbios são prova
+Dizem que experiência não se compra, se adquire — e intercâmbios são prova
 disso! Cada viagem trouxe desafios e aprendizados distintos, tanto pessoais
 quanto profissionais, e tenho certeza que você vai se identificar com algumas,
 a depender do ponto do processo que você está na sua jornada. Desde a
 empolgação e o frio na barriga de morar sozinho pela primeira vez até a
-adaptação (como moradia, alimentação e transporte) a um novo país -
-facilitada pela presença de outros brasileiros - passando pela burocracia da
+adaptação (como moradia, alimentação e transporte) a um novo país —
+facilitada pela presença de outros brasileiros — passando pela burocracia da
 documentação e o impacto da distância da família, namorada, amigos e
 cultura. Profissionalmente, os objetivos também evoluíram: de aprimorar o
 inglês e explorar a Bioinformática na graduação (através das disciplinas e
@@ -193,7 +193,7 @@ proficiência em Inglês. Na época, fiquei frustrado, mas hoje entendo que foi
 uma bênção disfarçada: nesse intervalo, descobri a Bioinformática, o que
 acabou moldando toda minha trajetória posterior, fazendo Mestrado e, agora,
 Doutorado em Bioinformática no laboratório do Dr. Pedro A.F. Galante. Esse
-revés me ensinou sobre paciência e propósito - Deus (para quem acredita,
+revés me ensinou sobre paciência e propósito — Deus (para quem acredita,
 como eu) “escreve certo por linhas tortas”, já diria o provérbio.
 Portanto, **não desanime se você não conseguir rapidamente atingir seus
 objetivos** (no mundo de hoje, queremos tudo muito rápido, e não é assim que
@@ -207,31 +207,31 @@ edital no TOEFL iBT (agradecimento especial ao professor Jefferson). Portanto,
 bacharelado em [Ciências Biológicas da UNIFESP](https://site.unifesp.br/cb/) e tinha que manter um bom
 desempenho sem nenhuma “DP”. O esforço foi recompensado quando a
 aprovação foi anunciada por email em um belo dia no laboratório da Dra.
-Ileana G.S. de Rubió, onde fazia IC - na hora liguei para os meus pais para
+Ileana G.S. de Rubió, onde fazia IC — na hora liguei para os meus pais para
 contar a boa nova (<mark>dica: trabalhe quieto antes de sair anunciando o que você
 está fazendo. Assim, você não gera à toa expectativas nas pessoas e não se
 coloca ainda mais pressão</mark>). Com o apoio do próprio programa (em conjunto com
-o parceiro americano - IIE) para a obtenção do visto, pude viver no campus da
+o parceiro americano — IIE) para a obtenção do visto, pude viver no campus da
 UC, em moradia estudantil (com outros brasileiros presentes), com refeições,
 transporte interno e um ambiente bem estruturado. Logo no início, fiz outro
 curso intensivo obrigatório de Inglês e aprendi rapidamente o valor da
 pontualidade (chegar 1 minuto atrasado me custou uma aula!). Como disse antes,
 viver “na bolha” da universidade teve suas vantagens, **mas sua experiência
 pode (e deve) ir além!** E a porta de entrada foi o Seth, um estudante americano
-que nos proporcionou maior imersão cultural - de quebra, ele virou amigo de
+que nos proporcionou maior imersão cultural — de quebra, ele virou amigo de
 vários brasileiros e hoje está casado com uma argentina!
 
 Aos poucos, fui me inserindo cada vez mais em atividades acadêmicas e
 culturais. Participei de eventos da [organização H2O](https://h2ocincinnati.com/), do voluntariado no
-[“Relay for Life of University of Cincinnati”](https://secure.acsevents.org/site/STR?pg=entry&fr_id=109760) (da *American Cancer Society* -
-ACS), conheci pessoas de vários países e vivi experiências únicas - como um
+[“Relay for Life of University of Cincinnati”](https://secure.acsevents.org/site/STR?pg=entry&fr_id=109760) (da *American Cancer Society* —
+ACS), conheci pessoas de vários países e vivi experiências únicas — como um
 tradicional *Thanksgiving* (Ação de Graças) com uma família americana
 (obrigado Christian!). <mark>Ou seja, se permita conhecer novas pessoas e ter novas
 experiências, pois você só tem a ganhar com isso!</mark> Ao mesmo tempo, estudei
 disciplinas exigentes com afinco, como programação (sim, de certo modo,
-aprendi outra “linguagem” - Java - em outra língua - Inglês - e com um
+aprendi outra “linguagem” — Java — em outra língua — Inglês — e com um
 “*fun fact*”: meu professor, fã de “Senhor dos Anéis”, era o Gandalf em
-pessoa) e bioquímica (no campus da medicina - o que me permitiu conhecer o
+pessoa) e bioquímica (no campus da medicina — o que me permitiu conhecer o
 incrível professor Dr. Anil G. Menon, que me encorajou muito a seguir na área
 da pesquisa, até me presenteando com um lindo jaleco!). Inclusive, fiz o que
 nunca tinha feito em toda a minha vida: virar noites para resolver os desafios
@@ -242,7 +242,7 @@ momento de sua viagem</ins>!
 
 No final do intercâmbio, uma feira de profissões (ps: tive que comprar meu
 traje a rigor às pressas) e uma outra disciplina me ajudaram bastante a criar
-um perfil efetivo no LinkedIn ([veja aqui](https://www.linkedin.com/in/ferreiradossantosfilipe/) - obrigado professor Aaron Bradley!) e
+um perfil efetivo no LinkedIn ([veja aqui](https://www.linkedin.com/in/ferreiradossantosfilipe/) — obrigado professor Aaron Bradley!) e
 buscar um estágio em Bioinformática. Recusei uma primeira oportunidade que
 não atendia esse critério e fiquei sem apoio da outra responsável pela
 disciplina mencionada. Me desesperei, mas não desisti: encontrei, por conta
@@ -251,7 +251,7 @@ com o Dr. Long (Jason) Lu ([Figura 2](#fig2)). Lá, durante 6 meses, aprendi o b
 de *Linux (bash)*, *Python* (“não usamos *Java* aqui, então aprenda ou *Python* ou
 *Perl*”), análise de enriquecimento e trabalho em grupo em outros projetos. De
 quebra, tive a oportunidade de conhecer melhor a cultura chinesa, já que a
-maioria dos colegas de laboratório eram de lá - inclusive morei na casa de um
+maioria dos colegas de laboratório eram de lá — inclusive morei na casa de um
 deles no último mês. Esse estágio foi fundamental para a minha formação, e
 mantenho contato com o Dr. Lu até hoje (inclusive, quase fiz pós-graduação
 com ele)! Essa experiência me mostrou claramente o **poder da convicção**;
@@ -267,13 +267,13 @@ Essa vivência foi transformadora em todos os sentidos. Mais do que um
 intercâmbio acadêmico, foi um mergulho em novas culturas, desafios e
 descobertas pessoais. Se eu puder deixar um conselho, é este: abrace cada
 oportunidade, esteja disposto a sair da sua zona de conforto e permita-se viver
-intensamente tudo o que um intercâmbio pode proporcionar - você não volta a
+intensamente tudo o que um intercâmbio pode proporcionar — você não volta a
 mesma pessoa!
 
 ### Como pesquisador na pós-graduação
 
 Minha segunda experiência de intercâmbio aconteceu durante o doutorado, entre
-setembro de 2023 e setembro de 2024, quando fui para San Diego, na Califórnia -
+setembro de 2023 e setembro de 2024, quando fui para San Diego, na Califórnia —
 que juntamente com Flórida e Nova Iorque são os estados que mais recebem
 estudantes brasileiros ([Gazeta Brazilian News](https://www.gazetanews.com/imigracao/2024/11/491395-numero-de-brasileiros-em-escolas-e-universidades-dos-eua-atinge-recorde.html)).
 Tive o privilégio de trabalhar no laboratório do Dr. Alysson R. Muotri, na [University of California San Diego (UCSD)](https://www.ucsd.edu/),
@@ -298,7 +298,7 @@ complexidade do autismo, e até conheci a embaixadora do Brasil nos EUA em um
 evento oficial com importantes representantes do governo. Aliás, logo no
 primeiro mês tive a real noção do tamanho do grupo e do impacto do trabalho
 que se fazia ali. No meu primeiro dia, por exemplo, fui surpreendido por uma
-equipe de TV gravando uma entrevista com o Alysson - e lá estava eu, sem
+equipe de TV gravando uma entrevista com o Alysson — e lá estava eu, sem
 querer, aparecendo na matéria. Pouco depois, assisti ao lançamento de um
 foguete da NASA com organoides cerebrais desenvolvidos no nosso laboratório;
 uma experiência simplesmente surreal. Esses encontros e eventos me fizeram
@@ -306,7 +306,7 @@ perceber o **alcance e impacto que a ciência brasileira pode ter**, especialmen
 quando conectada a redes globais de excelência. De quebra, ao longo do ano
 pude explorar praias, restaurantes e viajar no Natal e ano novo com meus pais e
 namorada para pontos turísticos de San Diego e da Califórnia, como Los
-Angeles - uma tradição que repetimos desde a primeira viagem, quando fomos
+Angeles — uma tradição que repetimos desde a primeira viagem, quando fomos
 juntos a Chicago e Nova York ([Figura 3](#fig3)). Em paralelo a tudo isso, também.
 
 {% include figure.html n="3" img="posts/intercambio-academico/fig-3.jpg" layout="right"
@@ -323,20 +323,20 @@ importava e, principalmente, cuidar de mim. **Saber equilibrar dedicação e
 saúde mental, inclusive, virou um mantra desde quando estava no Brasil**. Em
 meio à escrita do projeto BEPE (e a expectativa pela sua aprovação),
 relatório para a FAPESP, qualificação e outras responsabilidades da
-pós-graduação, quase adoeci - uma lição importante sobre os perigos de
+pós-graduação, quase adoeci — uma lição importante sobre os perigos de
 ignorar os próprios limites e, ao mesmo tempo, a importância do apoio
 familiar. Portanto, é vital ter em mente que, por mais que o intercâmbio seja
-uma oportunidade incrível, ele não precisa - e nem deve - ser sinônimo de
+uma oportunidade incrível, ele não precisa — e nem deve — ser sinônimo de
 esgotamento.
 
 A adaptação em território Americano também trouxe seus próprios desafios,
 claro. O fuso horário dificultava a comunicação com minha família e
-encontrar moradia em San Diego quase se tornou um pesadelo - fui vítima de uma
+encontrar moradia em San Diego quase se tornou um pesadelo — fui vítima de uma
 tentativa de golpe *(SCAM)* ainda no Brasil (dica: **não confie em absolutamente
 tudo que você vê em redes sociais!**). Além disso, o laboratório ficava longe
 da minha casa (o bairro de La Jolla é caro), então precisei aprender a me
-virar com o transporte público local (passe “PRONTO” - equivalente ao
-nosso “Bilhete Único” - e apps de horários funcionam bem), além de
+virar com o transporte público local (passe “PRONTO” — equivalente ao
+nosso “Bilhete Único” — e apps de horários funcionam bem), além de
 colocar na conta tarefas diárias como cozinhar e dividir o espaço da casa com
 colegas. Confesso que foi bem diferente da minha primeira experiência, quando
 tudo era mais simples, o que exigiu bastante resiliência. <mark>Por outro lado, é
@@ -360,15 +360,15 @@ em Nova York. Até então eu já tinha ido em diversos congressos científicos,
 mas nada se compara com esse, não somente por ser internacional, mas pela sua
 magnitude. O nível das palestras, dos pesquisadores (até mesmo o Svante
 Pääbo, ganhador do prêmio Nobel de Fisiologia ou Medicina apenas 3 anos
-antes, em 2022, estava presente - [Figura 4](#fig4)), das pesquisas, dos posters, da
+antes, em 2022, estava presente — [Figura 4](#fig4)), das pesquisas, dos posters, da
 estrutura, tudo era de uma qualidade que ainda não tinha experimentado. Isso
 tudo me deixou ainda mais motivado em mostrar meu trabalho (na forma de
 pôster) para a comunidade, como por exemplo a editora assistente sênior da
 revista [*“Genome Research”*](https://genome.cshlp.org/) (a qual conheci no almoço de um dos dias de
-evento - detalhe: na época eu não sabia quem era ela)! Dividir esses momentos
-com meu orientador, que também estava lá, foi ainda mais especial - até
+evento — detalhe: na época eu não sabia quem era ela)! Dividir esses momentos
+com meu orientador, que também estava lá, foi ainda mais especial — até
 dividimos um quarto dentro do campus! <mark>Essa experiência definitivamente me
-moldou como cientista e como pessoa - <b>e é isso que torna o intercâmbio na
+moldou como cientista e como pessoa — <b>e é isso que torna o intercâmbio na
 pós-graduação tão valioso: ele te desafia, mas também te transforma, algo
 que você levará consigo para sempre!</b></mark>
 
@@ -378,7 +378,7 @@ que você levará consigo para sempre!</b></mark>
 será proporcional a quantidade de energia que você investiu antes e durante a
 viagem. Ou seja, a boa notícia, novamente, é que <b>o tamanho desse impacto só
 depende de você!</b></mark> De qualquer modo, pode ter certeza de que fazer um
-intercâmbio acadêmico é muito mais do que mudar de país - é transformar
+intercâmbio acadêmico é muito mais do que mudar de país — é transformar
 profundamente a forma como você enxerga a ciência, conduz sua carreira e vive
 o dia a dia. Tanto na universidade quanto no laboratório, você se vê diante
 de novas pessoas e tecnologias, metodologias e estrutura de ponta e, talvez o
@@ -386,7 +386,7 @@ mais impactante, formas diferentes de pensar e resolver problemas. A
 convivência com alunos e pesquisadores de diversas formações e diferentes
 culturas amplia muito o seu repertório técnico e de relações interpessoais,
 te convidando a sair da zona de conforto constantemente. E são justamente
-nesses momentos de desconforto onde a verdadeira evolução acontece - tanto no
+nesses momentos de desconforto onde a verdadeira evolução acontece — tanto no
 plano acadêmico quanto pessoal. Do mesmo modo, a experiência cultural fora do
 ambiente universitário e laboratorial também enriquece bastante o seu olhar
 sobre o mundo, sobre o Brasil e sobre você mesmo! Aprender a se virar em outro
@@ -438,7 +438,7 @@ para você desfrutar mais sua jornada.
 
 ## Afinal, vale a pena?
 
-<ins>Como tudo na vida, um intercâmbio tem seus prós e contras</ins> - veja o [Quadro 1](#quadro1)
+<ins>Como tudo na vida, um intercâmbio tem seus prós e contras</ins> — veja o [Quadro 1](#quadro1)
 abaixo. É um processo que exige planejamento, dedicação e paciência,
 demandando um alto grau de foco, resiliência e tempo. Por outro lado, os
 benefícios são inegáveis, e espero que isso tenha ficado claro ao longo da
@@ -483,7 +483,7 @@ o retorno, passando pela experiência internacional.
 ☐ Plano de estudo (ex: disciplinas na universidade ou atividades no lab<br/>
 ☐ Atividades extracurriculares (ex: cursos, reuniões e eventos<br/>
 ☐ Participação em eventos científicos (ex: voluntário) e culturais (ex: lazer<br/>
-☐ <ins>Boa viagem - e bons estudos!</ins><br/>
+☐ <ins>Boa viagem — e bons estudos!</ins><br/>
 
 ## Abreviações
 

@@ -68,14 +68,14 @@ ser abduzido no citoplasma pelas proteínas de um outro gene, mais precisamente
 um **elemento móvel** (transponível) do genoma. O gene responsável por tal crime
 se chama **LINE-1** (ou apenas **L1** para os íntimos) {% cite kaessmann2009 %}.
 
-{% include figure.html n="1" img="posts/espelhos-do-genoma/fig-1.jpg"
+{% include figure.html n="1" img="posts/espelhos-do-genoma/fig-1.png"
    alt="Esquema da transcrição e tradução de genes codificadores"
    caption="O RNA mensageiro (mRNA) é transcrito a partir do DNA
             no núcleo da célula. Em seguida, ele é transportado para o citoplasma,
             onde nos ribossomos será realizada a sua tradução em proteína."
    source="[National Human Genome Research Institute, NIH]
           (https://commons.wikimedia.org/wiki/File:MRNA-interaction.svg),
-          via Wikimedia Commons" ai="Gemini"
+          via Wikimedia Commons" ai="Claude, Gemini"
    adapted=true license="CC BY-SA 4.0" %}
 
 O LINE-1, da abreviatura em inglês *Long Interspersed Nuclear Element-1*
@@ -85,15 +85,15 @@ que o L1 codifica a informação genética para a produção de pelo menos
 duas proteínas:
 
 1. a primeira localizada na **Fase de Leitura Aberta 1**, **ORF1** (*Open Reading Frame*),
-quando traduzida dá origem a proteína **ORF1p** – a qual é uma
+quando traduzida dá origem a proteína **ORF1p** — a qual é uma
 proteína ligante de RNA {% cite martin2010 %};
 2. a segunda está localizada na **Fase de Leitura Aberta 2**, **ORF2**, e origina a
-proteína **ORF2p** – que por sua vez é uma proteína com atividades
+proteína **ORF2p** — que por sua vez é uma proteína com atividades
 **endonucleolítica** {% cite sultana2017 %} e **transcriptase reversa** {% cite cost2002 %}.
 
 O habitual em humanos, e outros mamíferos, é o RNA mensageiro conter os
 códigos para a produção de uma única proteína (monocistrônico). Já aqui,
-temos um exemplo de RNA mensageiro **policistrônico** – ou mais precisamente,
+temos um exemplo de RNA mensageiro **policistrônico** — ou mais precisamente,
 **bicistrônico** (por conta das duas proteínas ORF1p, ORF2p). Assim como os
 outros genes codificadores , o L1 é transcrito para o seu RNA mensageiro no
 núcleo e este, ao se transladar para o citoplasma, poderá ser traduzido nas
@@ -119,7 +119,7 @@ proteínas supracitadas.
 
 As proteínas ORF1p e ORF2p, após a sua síntese, conseguem interagir com o
 seu próprio RNA mensageiro no citoplasma, formando um complexo de moléculas
-de  RNA e proteínas – chamado, portanto, de complexo **ribonucleoproteico** {% cite wei2001 %}.
+de  RNA e proteínas — chamado, portanto, de complexo **ribonucleoproteico** {% cite wei2001 %}.
 Um complexo proteico funciona como uma matriz industrial, na
 qual cada setor é responsável por uma parte do processo de produção. Sendo
 assim, o setor da ORF1p é incubido da **estabilização** da molécula de RNA,
@@ -131,7 +131,7 @@ L1 e, ao encontrá-los, **cliva** a molécula de DNA, gerando uma abertura
 (atividade **endonucleolítica**). É nessa abertura que será inserido pela
 atividade de **transcriptase reversa** da ORF2p um clone do RNA mensageiro
 associado ao complexo {% cite martin2010 martin2005 %}. Essa outra atividade
-da ORF2p transcreve de RNA para DNA – até por isso é chamada de
+da ORF2p transcreve de RNA para DNA — até por isso é chamada de
 transcriptase reversa, haja vista que a transcriptase transcreve de DNA para
 RNA, então aqui a ORF2p realiza a **reação reversa**.
 
@@ -172,7 +172,7 @@ complexidade do desenvolvimento cerebral e da plasticidade neural, sugerindo
 que a atividade controlada de L1 pode ter efeitos benéficos em contextos
 específicos, como a cognição e o aprendizado.
 
-## Retrocópia – o duplo ambulante de um gene codificador
+## Retrocópia: o duplo ambulante de um gene codificador
 
 O gene de LINE-1, como visto, possui a capacidade ímpar de criar cópias de si
 mesmo e espalhá-las pelo genoma. Esse ato de se auto copiar é chamado de
@@ -218,8 +218,8 @@ vantagens adaptativas, criando novidades genéticas, influenciando a expressão
 de redes gênicas e contribuindo para a origem de novas características e
 complexidades em diversos organismos.
 
-Em última análise, tanto nos mitos quanto no genoma, os *doppelgängers* –
-sejam eles humanos ou moleculares – são reflexos inesperados da existência
+Em última análise, tanto nos mitos quanto no genoma, os *doppelgängers* —
+sejam eles humanos ou moleculares — são reflexos inesperados da existência
 original. Enquanto alguns podem parecer meras sombras sem propósito, outros se
 tornam protagonistas de novas histórias, redefinindo seu papel no curso da
 evolução das espécies.

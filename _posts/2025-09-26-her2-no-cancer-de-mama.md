@@ -87,14 +87,14 @@ distintas aos ADCs anti-HER2.
 
 Essa descoberta abre novas perspectivas para a prática clínica:
 
-- **Diagnóstico mais refinado** – No futuro, não será suficiente classificar um
+- **Diagnóstico mais refinado** — No futuro, não será suficiente classificar um
 tumor como HER2-positivo; será necessário avaliar quais isoformas de HER2
 estão presentes, já que algumas podem favorecer (ou atrapalhar) a ação dos
 ADCs.
-- **Biomarcadores de resposta** – Isoformas específicas de HER2 podem servir como
+- **Biomarcadores de resposta** — Isoformas específicas de HER2 podem servir como
 marcadores para ajudar a prever se uma paciente responderá bem (ou não) ao
 T-DXd ou a outros ADCs em desenvolvimento, evitando tratamentos ineficazes.
-- **Desenvolvimento de novos ADCs** – Conhecer a diversidade de HER2 abre espaço
+- **Desenvolvimento de novos ADCs** — Conhecer a diversidade de HER2 abre espaço
 para criar ADCs otimizados para isoformas específicas, aumentando a eficácia
 e reduzindo resistência.
 

@@ -3,7 +3,8 @@ layout: post
 title: "Desvendando o mundo surpreendente das retrocópias"
 description: >-
   O que são retrocópias, por que elas importam para a evolução e para as
-  doenças, e como a RCPedia, nosso banco de dados, ajuda a estudá-las.
+  doenças, e como a RCPedia, banco de dados do nosso grupo, ajuda a
+  estudá-las.
 author: hconceicao
 categories: [ "Retrocópia", "Bioinformática" ]
 paper: conceicao2024

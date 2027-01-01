@@ -3,8 +3,8 @@ layout: post
 title: "A importância da bioinformática e biologia computacional nas ciências biológicas"
 description: >-
   Quem é o bioinformata e por que a bioinformática e a biologia
-  computacional se tornaram essenciais para a pesquisa em biologia e
-  saúde.
+  computacional se tornaram essenciais para a pesquisa em biologia e em
+  saúde humana.
 author: garantes
 categories: [ "Bioinformática", "Divulgação científica" ]
 image: assets/images/posts/importancia-da-bioinformatica/cover.jpg

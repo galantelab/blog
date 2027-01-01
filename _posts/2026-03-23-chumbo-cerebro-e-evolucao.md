@@ -22,7 +22,7 @@ Um estudo recentemente {% cite boyau2025 %} publicado na prestigiada revista
 importantes contribuições**, levanta exatamente essa hipótese. Nós
 investigamos como a exposição intermitente ao chumbo, um metal pesado tóxico,
 pode ter influenciado o desenvolvimento cerebral de hominídeos ao longo de
-milhares de anos \- e como essa história ainda pode ecoar no nosso cérebro
+milhares de anos — e como essa história ainda pode ecoar no nosso cérebro
 hoje.
 
 ## Resumo
@@ -58,13 +58,13 @@ enfrentar os desafios modernos de saúde pública.
 O chumbo é conhecido há séculos por seus efeitos nocivos à saúde. Em humanos
 modernos, a exposição a esse metal está associada a déficits cognitivos,
 alterações no desenvolvimento neural, problemas comportamentais e redução da
-capacidade de aprendizado \- como a linguagem \- especialmente quando ocorre
+capacidade de aprendizado — como a linguagem — especialmente quando ocorre
 durante a gestação ou a infância.
 
 <mark>O que nem sempre se lembra é que o chumbo não é um problema exclusivo da
 sociedade industrial</mark>. Ele ocorre naturalmente no ambiente, sendo liberado por
 processos geológicos, como a erosão de rochas e a atividade vulcânica. Assim,
-**populações humanas ancestrais também estavam expostas a este metal** \- ainda
+**populações humanas ancestrais também estavam expostas a este metal** — ainda
 que de forma intermitente e variável, dependendo da região e do período
 histórico.
 
@@ -83,7 +83,7 @@ sapiens*) habitavam determinadas regiões ricas em chumbo no solo ou na água
    alt="Chumbo, evolução e desenvolvimento cerebral"
    caption="Infográfico ilustrando como a exposição ao chumbo não é um fenômeno exclusivo da era
             moderna. Ao longo da evolução, os hominídeos estavam expostos a esse metal por
-            fontes naturais, como solos, água e atividade vulcânica - evidência preservada
+            fontes naturais, como solos, água e atividade vulcânica — evidência preservada
             em dentes fósseis. Por meio de organoides cerebrais, o estudo mostra que
             versões ancestrais do gene <i>NOVA1</i> são mais sensíveis aos efeitos do chumbo, o
             que afeta a regulação do gene <i>FOXP2</i>, essencial para o desenvolvimento da
@@ -94,7 +94,7 @@ sapiens*) habitavam determinadas regiões ricas em chumbo no solo ou na água
 
 <mark>Esses episódios poderiam coincidir com janelas críticas do desenvolvimento
 cerebral, fases em que o cérebro está se formando e organizando suas redes
-neurais, especialmente durante a gestação e a infância - períodos em que o
+neurais, especialmente durante a gestação e a infância — períodos em que o
 cérebro é particularmente sensível a interferências ambientais.</mark>
 
 **Mesmo exposições moderadas, quando ocorrem nesses momentos-chave, podem ter
@@ -169,8 +169,8 @@ cerebral humano, os pesquisadores utilizaram <mark>organoides cerebrais</mark>,
 modelos experimentais cada vez mais importantes na biologia moderna.
 
 Esses elegantes “mini-cérebros” permitem aos investigadores observar os efeitos
-diretos da exposição ambiental em tecidos semelhantes \- tanto molecularmente
-quanto morfologicamente \- ao cérebro humano, <mark>algo até então impossível de ser
+diretos da exposição ambiental em tecidos semelhantes — tanto molecularmente
+quanto morfologicamente — ao cérebro humano, <mark>algo até então impossível de ser
 estudado diretamente em populações ancestrais</mark>.
 
 No trabalho foram mimetizadas (tanto em termos de estrutura quanto de função)
@@ -250,7 +250,7 @@ relação a outros hominídeos.
 
 Embora o artigo trate de eventos ocorridos há milhões de anos, suas implicações
 são extremamente atuais. <mark>Ele reforça uma mensagem importante: o ambiente
-importa - e muito - para o desenvolvimento do cérebro</mark>.
+importa — e muito — para o desenvolvimento do cérebro</mark>.
 
 Se exposições relativamente naturais ao chumbo puderam influenciar a evolução
 dos hominídeos, isso nos ajuda a entender por que a exposição moderna a

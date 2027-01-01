@@ -13,7 +13,7 @@ image_ai: [ "Claude", "Gemini" ]
 
 Em neurodegeneração, o primeiro desafio não é a complexidade do cérebro 
 — é fingir que ela não existe. As doenças neurodegenerativas não se 
-comportam como um defeito único a corrigir – como muitas moléstias que 
+comportam como um defeito único a corrigir — como muitas moléstias que 
 afetam a saúde humana, povoando o imaginário das pessoas e de muitos 
 profissionais –, mas como trajetórias que atravessam genética, 
 epigenética, metabolismo e imunidade, sinapses e redes neurais, tudo isso 
@@ -53,7 +53,7 @@ de medir o que importa, a conhecida lei de Goodhart
 indicador pode coexistir com fracasso em desfechos funcionais. Exemplo claro 
 das terapias anti-amiloide na Doença de Alzheimer, com medicamentos altamente 
 efetivos em diminuição de marcadores, porém com baixo impacto no que 
-realmente importa – cognição e melhora da qualidade de vida. A terceira é 
+realmente importa — cognição e melhora da qualidade de vida. A terceira é 
 a causalidade que evapora: correlações limpas em dados agregados se desfazem 
 quando repomos a temporalidade e o mecanismo; o que hoje compensa, amanhã pode 
 lesar. A boa parcimônia remove excesso de explicação sem cortar o fio causal 
