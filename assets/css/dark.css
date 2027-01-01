@@ -21,7 +21,8 @@
   --ink: #10223a;
   --ink-hover: #1d3c63;
   --marker: #f0d63c;       /* amarelo menos aceso, para não vibrar no azul */
-  --search-mark: #1f5f8b;
+  --mark: #24466b;         /* realce: azul, e não amarelo, para não parecer */
+  --mark-text: #fff;       /* link nem ficar marrom sobre o fundo */
   --end-mark: #6f86a3;
   color-scheme: dark;
 }
@@ -80,17 +81,6 @@
 [data-theme="dark"] .home-topics a:not(.home-topics-all):hover span {
   color: var(--ink);
   background: var(--accent);
-}
-
-/* Textos dos artigos */
-
-[data-theme="dark"] mark {
-  color: #fff3c4;
-  background: #57480f;
-}
-
-[data-theme="dark"] .search-results mark {
-  color: #fff;
 }
 
 /* Sumário "Neste artigo": sublinhado discreto, claro sobre o fundo escuro */

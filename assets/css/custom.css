@@ -13,6 +13,9 @@
  *   --accent   azul do blog: só preenche, contorna e realça (caixas, desenhos dos
  *              temas, o que está sob o mouse). Nunca é cor de texto no modo claro
  *   --marker   links no texto dos artigos
+ *   --mark     realce (<mark>): o do autor nos artigos e o termo buscado na
+ *              busca. Amarelo suave aqui, longe do amarelo forte dos links;
+ *              azul no modo escuro
  */
 :root {
   --background: #fff;
@@ -32,7 +35,7 @@
   --ink: #1a1a1a;          /* botões e texto sobre o azul */
   --ink-hover: #404040;    /* botões sob o mouse */
   --marker: #ffe51f;       /* amarelo dos links no texto */
-  --search-mark: #b9e2fb;  /* termo buscado nos resultados da busca */
+  --mark: #fff3b0;         /* realce: artigos e resultados da busca */
   --end-mark: #9c9c9c;     /* marca de fim do artigo */
 
   --line: 1px;             /* sublinhado dos links */
@@ -147,10 +150,13 @@ input[type="checkbox"] {
   accent-color: var(--focus);
 }
 
-/* Realce do autor: sem recuo no começo da linha e na cor do texto */
+/* Realce (o do autor nos artigos e o termo buscado na busca): sem recuo no
+   começo da linha; o texto fica na cor de sempre, a não ser que o tema
+   defina --mark-text (o modo escuro define) */
 mark {
   padding: 0.17em 0; /* fecha o espaço entre as linhas realçadas */
-  color: inherit;
+  color: var(--mark-text, inherit);
+  background: var(--mark);
 }
 
 /* Referências (jekyll-scholar): parte final do artigo, separada do texto.
@@ -984,10 +990,9 @@ summary:focus-visible,
   overflow-wrap: anywhere;
 }
 
+/* O termo buscado: as cores do realce (mark), sem a altura extra */
 .search-results mark {
   padding: 0;
-  color: inherit;
-  background: var(--search-mark);
 }
 
 /* Authors */
