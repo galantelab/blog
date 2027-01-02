@@ -104,8 +104,8 @@ if !image.empty? && File.file?(image)
     ratio = w.to_f / h
     if ratio < 1.3
       errors << "capa #{w}×#{h}: quadrada ou vertical; precisa ser horizontal (cerca de 1,91:1)"
-    elsif [w, h] != [730, 383]
-      warnings << "capa #{w}×#{h} (proporção #{ratio.round(2)}:1); todas as capas do blog têm 730×383 (1,91:1): ajuste antes de publicar"
+    elsif [w, h] != [1460, 766]
+      warnings << "capa #{w}×#{h} (proporção #{ratio.round(2)}:1); todas as capas do blog têm 1460×766 (1,91:1): ajuste antes de publicar"
     end
   end
   heavy_image(image, size, "capa", warnings)

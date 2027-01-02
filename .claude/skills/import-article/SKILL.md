@@ -67,8 +67,11 @@ temas. Mark each one as a suggestion in the report, with a short reason.
   sites. An image without a clear licence is an error.
 - Figures by the authors carry no licence: the blog is CC BY 4.0.
 - AI tools are named by product, in alphabetical order: ChatGPT (not
-  DALL·E), Claude, Gemini (not Nano Banana or Imagen). Credit Claude when
-  it reshaped or adjusted an image.
+  DALL·E), Claude, Gemini (not Nano Banana or Imagen). Credit an AI tool
+  (Claude included) when it created or changed what the image shows:
+  generated, redrew, recoloured, translated labels or extended the scene.
+  Resizing, upscaling, cropping and compressing are not credited, whatever
+  tool did them.
 - A figure taken from a study can be reused only if the study's licence
   allows it. Look it up on Crossref (below).
 
@@ -242,11 +245,11 @@ image_ai: [ "Gemini" ]
 ### 7. Images
 
 - Folder: `assets/images/posts/<endereço>/`.
-- **Cover:** the editor may send it separately; otherwise it is in the
-  is the first image (the guide puts it before the title). Copy it, unchanged, as
+- **Cover:** the editor may send it separately; otherwise it is the first
+  image (the guide puts it before the title). Copy it, unchanged, as
   `assets/images/posts/<endereço>/cover.jpg` (or `.png` if it is a PNG, and
   say so). Don't crop or resize it: the editor adjusts the cover. Report
-  its size: every cover on the blog is 730×383 (1.91:1), so any other size
+  its size: every cover on the blog is 1460×766 (1.91:1), so any other size
   is a warning, and a square or vertical image is an error (guide section
   9.5 has the Gemini prompt to extend an image to 16:9). Look at it and
   note what a crop to 1.91:1 would cut (faces, text near the edges).

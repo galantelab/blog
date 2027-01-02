@@ -392,10 +392,10 @@ cartões da página inicial, no fim dos outros artigos e nas prévias de links.
 
 ### 9.1 O formato em resumo
 
-- **Tamanho final:** 730 × 383 px (proporção de cerca de 1,91 : 1, um
-  retângulo bem horizontal).
-- **Tamanho de trabalho ideal:** 1460 × 766 px (o dobro) ou maior, na mesma
-  proporção.
+- **Tamanho final:** 1460 × 766 px (proporção de cerca de 1,91 : 1, um
+  retângulo bem horizontal). O blog mostra a capa com até 730 px de largura;
+  o dobro a deixa nítida em telas de alta densidade e nas prévias de links.
+  Se a imagem for menor, os editores a ampliam.
 - **Formato aceito na geração:** 16:9 (por exemplo, 1344 × 756, 1792 × 1024
   ou 1920 × 1080). Ele é ajustado com um corte leve em cima e embaixo.
 - **Arquivo:** JPG para ilustrações e fotos; PNG para imagens com muito texto
@@ -409,7 +409,7 @@ A capa sempre passa por algum ajuste de corte. Para que nada importante se
 perca, mantenha o essencial no centro da imagem e deixe as bordas com fundo,
 céu, textura ou cenário que possa ser sacrificado.
 
-![Zona segura da capa: um retângulo de 730 × 383 px com a margem externa, que pode ser cortada, e a zona segura no centro, para rostos, título e elemento principal](imagens/zona-segura.svg)
+![Zona segura da capa: um retângulo de 1460 × 766 px com a margem externa, que pode ser cortada, e a zona segura no centro, para rostos, título e elemento principal](imagens/zona-segura.svg)
 
 Deixe cerca de 8% de folga nas laterais e 10% em cima e embaixo.
 
@@ -494,7 +494,7 @@ everything else the same".
 
 ![Capa do artigo "A navalha e o labirinto": uma torre com um relógio e engrenagens à esquerda e um rosto fragmentado à direita, sobre um deserto com o céu ao fundo](../assets/images/posts/a-navalha-e-o-labirinto/cover.jpg)
 
-Imagem gerada em 16:9 e ajustada para 730 × 383 sem perder nada importante:
+Imagem gerada em 16:9 e ajustada para 1460 × 766 sem perder nada importante:
 elementos principais no centro, fundo contínuo nas bordas.
 
 ### 9.7 Crédito da capa
@@ -504,7 +504,12 @@ original. Informe como ela foi feita na linha "Capa:" das informações para
 os editores (seção 1.1): por você, com ajuda de IA (diga quais ferramentas)
 ou de terceiros (autor, link e licença). Sem essa
 informação, a capa não pode ser publicada. Os editores fazem o ajuste final
-para 730 × 383.
+para 1460 × 766.
+
+O crédito de IA vale para a ferramenta que criou ou mudou o que a imagem
+mostra: gerou, redesenhou, recoloriu, traduziu os rótulos ou estendeu a cena.
+Ampliar, reduzir, recortar ou comprimir a imagem não entra no crédito, mesmo
+quando feito com IA, porque a imagem continua a mesma.
 
 ### 9.8 Checklist da capa
 
@@ -570,7 +575,9 @@ revisa e decide. As regras que ela segue estão em `SKILL.md`, na mesma pasta.
 
 O .zip vem do Google Docs em Arquivo > Fazer download > Página da Web (.html,
 compactado). Substitua as imagens pelos originais que o autor enviou e
-ajuste a capa para 730 × 383.
+ajuste a capa para 1460 × 766: recorte na proporção 1,91 : 1 e, se ficar
+menor, amplie com o Real-ESRGAN (modelo padrão, `RealESRGAN_x4plus`; o
+modelo para anime alisa texturas) antes do script abaixo.
 
 **À mão**, se precisar:
 
@@ -607,7 +614,7 @@ ajuste a capa para 730 × 383.
   colaboradores, publicado na revista … em 2027" e o link do DOI. Por isso os
   autores vão com o primeiro nome por extenso, como o Crossref os dá
   (`Brust, Ester Saraiva`, e não `Brust, E. S.`).
-- **Imagens:** a capa como `cover.jpg` (730 × 383) e as figuras como
+- **Imagens:** a capa como `cover.jpg` (1460 × 766) e as figuras como
   `fig-1.png`, `fig-2.png`… na ordem do texto, todas em
   `assets/images/posts/<endereço>/`. Passe todas por
   `python3 -I .claude/skills/import-article/scripts/optimize_image.py <arquivos>`:
